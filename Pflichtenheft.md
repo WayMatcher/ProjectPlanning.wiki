@@ -1,4 +1,4 @@
-# **Pflichtenheft WayMatcher**
+# **WayMatcher**
 
 ## **1. Einleitung**
 
