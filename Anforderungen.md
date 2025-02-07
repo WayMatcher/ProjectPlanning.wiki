@@ -1,4 +1,4 @@
-# **WayMatcher - Requirements**
+# **WayMatcher**
 
 ## **Gewünschte Features**
 

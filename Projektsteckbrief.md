@@ -1,12 +1,12 @@
-# **WayMatcher - Projekt-Steckbrief**  
+# **WayMatcher**  
 
 ---
 
 ## **1. Projektsteckbrief / Projektauftrag**  
 
-### **1.1. Projektnummer**  
+### **1.1 Projektnummer**  
 
-**1**  
+- **1**  
 
 ### **1.2. Projektleiter**  
 

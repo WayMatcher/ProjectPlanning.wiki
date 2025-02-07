@@ -1,4 +1,4 @@
-# **Lastenheft - WayMatcher**
+# **WayMatcher**
 
 ![Logo von WayMatcher](https://github.com/user-attachments/assets/8adedaaf-c0af-4437-9f0e-c27311dff6a9)
 
