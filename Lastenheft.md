@@ -32,7 +32,7 @@ Das Projektpraktikum dient dazu, die in der Berufsschule erworbenen Kenntnisse i
 Derzeit existiert keine zentrale und benutzerfreundliche Plattform, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich effizient unterstützt.  
 WayMatcher soll diese Lücke schließen und eine einfache und komfortable Möglichkeit bieten, Mitfahrgelegenheiten anzubieten oder zu finden.  
 
-### **2.2. Beschreibung des Soll-Konzepts**
+### **2.2. Beschreibung des Soll-Konzepts**  
 
 WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine mit detaillierten Informationen zu erstellen und nach passenden Mitfahrgelegenheiten zu suchen.  
 Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung optimiert sein und eine intuitive Benutzeroberfläche bieten.  
@@ -104,56 +104,64 @@ Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung opt
 - **Usability:** Intuitive Bedienung, klare Navigation, übersichtliche Gestaltung, Barrierefreiheit.  
 - **Performance:** Schnelle Ladezeiten, hohe Verfügbarkeit, Skalierbarkeit.  
 - **Sicherheit:** Datenschutz, Datensicherheit, sichere Authentifizierung.  
-- **Zuverlässigkeit**: Stabilität, Fehlertoleranz, Datenintegrität.
-- **Kompatibilität**: Browserkompatibilität, Gerätekompatibilität, Betriebssystemkompatibilität.
-- **Wartbarkeit**: Modularer Aufbau, Dokumentation, Testbarkeit.
+- **Zuverlässigkeit:** Stabilität, Fehlertoleranz, Datenintegrität.  
+- **Kompatibilität:** Browserkompatibilität, Gerätekompatibilität, Betriebssystemkompatibilität.  
+- **Wartbarkeit:** Modularer Aufbau, Dokumentation, Testbarkeit.  
 
-#### Technische Grundlagen
+---
 
-- Die Website soll lokal gehosted werden können.
-- Soll für Mobile-Geräte benutzbar sein.
-- Es muss dem Benutzer schnell reagieren.
+### **2.6. Technische Grundlagen**  
 
-#### Projektverlauf
+- Die **Website soll lokal gehostet werden** können.  
+- Soll für **Mobile-Geräte** benutzbar sein.  
+- Es muss dem Benutzer **schnell reagieren**.  
 
-- Definition des Projektumfangs und der Ziele.
-- Analyse der Anforderungen und Erstellung des Lastenhefts.
-- Kommunikation zwischen den Projektmitgliedern
-  - wöchentliche Besprechungen mit Dokumentation
-  - wöchentliche Planungen (mit Kanban Board über GitHub)
-  - Leserechte für Projektbetreuer
-- Design und Entwicklung der Anwendung (Frontend und Backend).
-- Testphase und Fehlerbehebung.
-- Deployment und Inbetriebnahme der Anwendung.
+---
 
-### Minimale Qualitätsanforderungen an den Quellcode
+### **2.7. Projektverlauf**  
 
-- Sauberer, lesbarer und gut dokumentierter Code.
-- Einhaltung einheitlicher Code-Konventionen.
-- Getesteter und fehlerfreier Code.
+- Definition des Projektumfangs und der Ziele.  
+- Analyse der Anforderungen und Erstellung des Lastenhefts.  
+- **Kommunikation zwischen den Projektmitgliedern:**  
+  - Wöchentliche Besprechungen mit Dokumentation.  
+  - Wöchentliche Planungen (**Kanban Board über GitHub**).  
+  - Leserechte für den Projektbetreuer.  
+- Design und Entwicklung der Anwendung (Frontend und Backend).  
+- Testphase und Fehlerbehebung.  
+- Deployment und Inbetriebnahme der Anwendung.  
 
-### Applikation im Livebetrieb
+---
 
-- Bereitstellung auf einem lokalen Server.
-- Skalierbare Infrastruktur zur Unterstützung einer wachsenden Nutzerzahl.
+## **3. Minimale Qualitätsanforderungen an den Quellcode**  
 
-### Zeitliche Vorgaben und Deadlines
+- **Sauberer, lesbarer und gut dokumentierter Code.**  
+- **Einhaltung einheitlicher Code-Konventionen.**  
+- **Getesteter und fehlerfreier Code.**  
 
-- Projektstart: 05.02.2025
-- Lastenheft abgeschlossen: 07.02.2025
-- Pflichtenheft abgeschlossen: 21.02.2025
-- Umsetzung
-  - Start: 24.02.2025
-  - Ende: 18.03.2025
-- Testphase
-  - Start: 18.03.2025
-  - Ende: 24.03.2025
-- Projektpräsentation: 25.03.2025
-- Projektabschluss: 01.04.2025
+---
 
-### Erweiterungen
+## **4. Applikation im Livebetrieb**  
 
-- Google Maps Karte
-- Chat zwischen Benutzern
-- Intelligente Pfadfindung der Reisetermine (z.B. Suche in einem Radius am Weg)
-- Deteilreichere Benutzerprofile (z.B. Bewertungen, Auto, etc.)
+- **Bereitstellung auf einem lokalen Server.**  
+- **Skalierbare Infrastruktur zur Unterstützung einer wachsenden Nutzerzahl.**  
+
+---
+
+## **5. Zeitliche Vorgaben und Deadlines**  
+
+- **Projektstart:** 05.02.2025  
+- **Lastenheft abgeschlossen:** 07.02.2025  
+- **Pflichtenheft abgeschlossen:** 21.02.2025  
+- **Umsetzung:** 24.02.2025 - 18.03.2025  
+- **Testphase:** 18.03.2025 - 24.03.2025  
+- **Projektpräsentation:** 25.03.2025  
+- **Projektabschluss:** 01.04.2025  
+
+---
+
+## **6. Erweiterungen (Optional)**  
+
+- **Google Maps Karte**  
+- **Chat zwischen Benutzern**  
+- **Intelligente Pfadfindung der Reisetermine** (z.B. Suche in einem Radius am Weg)  
+- **Detaillierte Benutzerprofile** (z.B. Bewertungen, Auto, etc.)  
