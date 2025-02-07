@@ -54,11 +54,13 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 **Dokumente:**
 
-- [ ] Pflichtenheft – ausgedruckt
-- [ ] Projekthandbuch vollständig mit Wochenberichten - ausgedruckt
-- [ ] Technische Dokumentation und Bedienungsanleitung - ausgedruckt
+- [ ] Projektsteckbrief
+- [ ] Lastenheft
+- [ ] Pflichtenheft
+- [ ] Projekthandbuch vollständig mit Wochenberichten
+- [ ] Technische Dokumentation und Bedienungsanleitung
 - [ ] Quellcodedokumentation – generiert und digital
-- [ ] Projektstrukturplan A3 ausgedruckt im Projekthandbuch
+- [ ] Projektstrukturplan
 
 **Präsentation:**
 
@@ -67,7 +69,7 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 - [ ] Vorführung des Projektes, der Applikation und Erklärungen über technische Details
 - [ ] Präsentationsdauer ca. 18-22 Minuten pro Projektmitglied
 
-**Erweiterungen (optional):**
+### **Erweiterungen (optional):**
 
 - [ ] Multifaktor Authentifizierung
 - [ ] Externe relationale Datenbank
