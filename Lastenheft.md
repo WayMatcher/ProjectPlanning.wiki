@@ -1,4 +1,4 @@
-# Lastenheft App-Entwickler
+# Lastenheft - WayMatcher
 
 ![Logo von WayMatcher](https://github.com/user-attachments/assets/8adedaaf-c0af-4437-9f0e-c27311dff6a9)
 
@@ -7,58 +7,54 @@
 - **Auftraggeber:** Hr. Pausch
 - **Autor des Dokuments:** Hr. Rudigier & Hr. Wonnebauer
 
----
-
-## Projektbeschreibung
-
-### Einführung und Zielbestimmung
+## 1 Einführung und Zielbestimmung
 
 Im Folgenden werden die Anforderungen für das Projekt und die aktuelle Ausgangssituation beschrieben.
 
-#### Beschreibung des Unternehmens/Organisation
+### 1.1 Beschreibung des Unternehmens/Organisation
 
 "WayMatcher" ist ein Startup-Unternehmen, das sich auf die Entwicklung innovativer und nachhaltiger Mobilitätslösungen spezialisiert hat. Das Unternehmen verfolgt das Ziel, den Individualverkehr zu reduzieren und die Nutzung von umweltfreundlichen Verkehrsmitteln zu fördern.
 
-#### Beschreibung und Hintergründe des Projektpraktikums
+### 1.2 Beschreibung und Hintergründe des Projektpraktikums
 
 Im Rahmen des Projektpraktikums soll die Webanwendung "WayMatcher" entwickelt werden, die eine Plattform zur Vermittlung von Mitfahrgelegenheiten bietet. Das Projektpraktikum dient dazu, die in der Berufsschule erworbenen Kenntnisse in der Praxis anzuwenden und Erfahrungen in der Softwareentwicklung zu sammeln.
 
-### Produktübersicht und Einsatz
+## 2 Produktübersicht und Einsatz
 
-#### Aktuelle Situation
+### 2.1 Aktuelle Situation
 
 Derzeit existiert keine zentrale und benutzerfreundliche Plattform, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich effizient unterstützt. WayMatcher soll diese Lücke schließen und eine einfache und komfortable Möglichkeit bieten, Mitfahrgelegenheiten anzubieten oder zu finden.
 
-#### Beschreibung des Soll-Konzepts
+### 2.2 Beschreibung des Soll-Konzepts
 
 WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine mit detaillierten Informationen zu erstellen und nach passenden Mitfahrgelegenheiten zu suchen. Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung optimiert sein und eine intuitive Benutzeroberfläche bieten.
 
-#### Beschreibung von minimalen Schnittstellen und Funktionen
+### 2.3 Beschreibung von minimalen Schnittstellen und Funktionen
 
-##### Relationale Datenbank
+#### 2.3.1 Relationale Datenbank
 
 - Eine relationale Datenbank (Azure) wird zur Speicherung der Anwendungsdaten verwendet.
 - Die Datenbank enthält Tabellen für Benutzer, Reisetermine, Nachrichten, etc.
 
-##### Backend
+#### 2.3.2 Backend
 
 - Das Backend wird mit C# mittels ASP.NET (MVC) implementiert.
 - Es stellt eine REST-API für die Kommunikation mit dem Frontend bereit.
 - Das Backend ist verantwortlich für die Datenverwaltung, die Benutzerauthentifizierung und die Businesslogik der Anwendung.
 
-##### Frontend
+#### 2.3.3 Frontend
 
 - Das Frontend wird mit React über TypeScript entwickelt.
 - Es bietet eine benutzerfreundliche Oberfläche zur Interaktion mit der Anwendung.
 - Das Frontend kommuniziert mit dem Backend über die REST-API Schnittstelle.
 
-##### Quellcodeverwaltung
+#### 2.3.4 Quellcodeverwaltung
 
 - Die Quellcodeverwaltung erfolgt mit Git.
 - Ein Git-Repository wird zur Speicherung und Versionierung des Quellcodes verwendet.
 - Das Git-Repository verwendet ein Remote Repository auf GitHub wo auch die Dokumentation erfolgt.
 
-#### Funktionale Anforderungen
+### 2.4 Funktionale Anforderungen
 
 - Reisetermine:
   - Erstellen von Reiseterminen mit folgenden Daten: Typ (Passagier/Pilot), Zielort, Datum & Uhrzeit (wiederkehrend), Strecke (Start & Ziel mit Radius), Plätze, Inhaber, Preis/km (automatische Berechnung), One-Shot/Seriell, Beschreibung, Fortbewegungsmittel, Status (offen, limitiert, abgebrochen, erledigt).
@@ -84,7 +80,7 @@ WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine
   - Ansicht der Strecke (bevorzugt Google Maps) mit Start- und Endpunkt.
   - Öffnen/Schließen Funktionen für die Kartenansicht.
 
-#### Nichtfunktionale Anforderungen (Leistungen, Daten)
+### 2.5 Nichtfunktionale Anforderungen (Leistungen, Daten)
 
 - **Usability**: Intuitive Bedienung, klare Navigation, übersichtliche Gestaltung, Barrierefreiheit.
 - **Performance**: Schnelle Ladezeiten, hohe Verfügbarkeit, Skalierbarkeit.
@@ -93,13 +89,13 @@ WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine
 - **Kompatibilität**: Browserkompatibilität, Gerätekompatibilität, Betriebssystemkompatibilität.
 - **Wartbarkeit**: Modularer Aufbau, Dokumentation, Testbarkeit.
 
-#### Technische Grundlagen
+### 2.6 Technische Grundlagen
 
 - Die Website soll lokal gehosted werden können.
 - Soll für Mobile-Geräte benutzbar sein.
 - Es muss dem Benutzer schnell reagieren.
 
-#### Projektverlauf
+### 2.7 Projektverlauf
 
 - Definition des Projektumfangs und der Ziele.
 - Analyse der Anforderungen und Erstellung des Lastenhefts.
@@ -111,18 +107,18 @@ WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine
 - Testphase und Fehlerbehebung.
 - Deployment und Inbetriebnahme der Anwendung.
 
-### Minimale Qualitätsanforderungen an den Quellcode
+## 3 Minimale Qualitätsanforderungen an den Quellcode
 
 - Sauberer, lesbarer und gut dokumentierter Code.
 - Einhaltung einheitlicher Code-Konventionen.
 - Getesteter und fehlerfreier Code.
 
-### Applikation im Livebetrieb
+## 4 Applikation im Livebetrieb
 
 - Bereitstellung auf einem lokalen Server.
 - Skalierbare Infrastruktur zur Unterstützung einer wachsenden Nutzerzahl.
 
-### Zeitliche Vorgaben und Deadlines
+## 5 Zeitliche Vorgaben und Deadlines
 
 - Projektstart: 05.02.2025
 - Lastenheft abgeschlossen: 07.02.2025
@@ -136,7 +132,7 @@ WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine
 - Projektpräsentation: 25.03.2025
 - Projektabschluss: 01.04.2025
 
-### Erweiterungen
+## 6 Erweiterungen
 
 - Google Maps Karte
 - Chat zwischen Benutzern
