@@ -101,12 +101,12 @@ Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung opt
 
 ### **2.5. Nichtfunktionale Anforderungen**  
 
-- **Usability:** Intuitive Bedienung, klare Navigation, übersichtliche Gestaltung, Barrierefreiheit.  
-- **Performance:** Schnelle Ladezeiten, hohe Verfügbarkeit, Skalierbarkeit.  
-- **Sicherheit:** Datenschutz, Datensicherheit, sichere Authentifizierung.  
+- **Usability:** Intuitive Bedienung, klare Navigation, übersichtliche Gestaltung.
+- **Performance:** Schnelle Ladezeiten, Skalierbarkeit.  
+- **Sicherheit:** Datenschutz, Datensicherheit, sichere Authentifizierung.
 - **Zuverlässigkeit:** Stabilität, Fehlertoleranz, Datenintegrität.  
-- **Kompatibilität:** Browserkompatibilität, Gerätekompatibilität, Betriebssystemkompatibilität.  
-- **Wartbarkeit:** Modularer Aufbau, Dokumentation, Testbarkeit.  
+- **Kompatibilität:** Browserkompatibilität, Gerätekompatibilität, Betriebssystemkompatibilität.
+- **Wartbarkeit:** Modularer Aufbau, Dokumentation, Testbarkeit.
 
 ---
 
