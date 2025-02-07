@@ -44,51 +44,51 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 | Status | Hardware                          |
 | ------ | --------------------------------- |
-| [ ]    | Notebook                          |
-| [ ]    | Virtualisierte Serverinstanzen    |
-| [ ]    | Externe Hardware (falls benötigt) |
+|        | Notebook                          |
+|        | Virtualisierte Serverinstanzen    |
+|        | Externe Hardware (falls benötigt) |
 
 **Software und Datenbank:**
 
 | Status | Software/Datenbank                                                            |
 | ------ | ----------------------------------------------------------------------------- |
-| [ ]    | Funktionierende Serverdienste für Backend nach Anforderung im Pflichtenheft   |
-| [ ]    | Frontend nach Anforderung im Pflichtenheft                                    |
-| [ ]    | Relationale Datenbank nach Anforderung mit CRUD und referentieller Integrität |
-| [ ]    | Datenbank: View / Trigger / Funktion / Prozedur (3 davon verwenden)           |
+|        | Funktionierende Serverdienste für Backend nach Anforderung im Pflichtenheft   |
+|        | Frontend nach Anforderung im Pflichtenheft                                    |
+|        | Relationale Datenbank nach Anforderung mit CRUD und referentieller Integrität |
+|        | Datenbank: View / Trigger / Funktion / Prozedur (3 davon verwenden)           |
 
 **Dokumente:**
 
 | Status | Dokument                                         |
 | ------ | ------------------------------------------------ |
-| [ ]    | Projektsteckbrief                                |
-| [ ]    | Lastenheft                                       |
-| [ ]    | Pflichtenheft                                    |
-| [ ]    | Projekthandbuch vollständig mit Wochenberichten  |
-| [ ]    | Technische Dokumentation und Bedienungsanleitung |
-| [ ]    | Quellcodedokumentation – generiert und digital   |
-| [ ]    | Projektstrukturplan                              |
+|        | Projektsteckbrief                                |
+|        | Lastenheft                                       |
+|        | Pflichtenheft                                    |
+|        | Projekthandbuch vollständig mit Wochenberichten  |
+|        | Technische Dokumentation und Bedienungsanleitung |
+|        | Quellcodedokumentation – generiert und digital   |
+|        | Projektstrukturplan                              |
 
 **Präsentation:**
 
 | Status | Präsentation                                                                                 |
 | ------ | -------------------------------------------------------------------------------------------- |
-| [ ]    | Mindestens 8 Folien gem. Vorgabe                                                             |
-| [ ]    | Bei einer Gruppe, beide Projektpartner anwesend und gleichmäßige Aufteilung der Präsentation |
-| [ ]    | Vorführung des Projektes, der Applikation und Erklärungen der techischen Details             |
-| [ ]    | Präsentationsdauer ca. 18-22 Minuten pro Projektmitglied                                     |
+|        | Mindestens 8 Folien gem. Vorgabe                                                             |
+|        | Bei einer Gruppe, beide Projektpartner anwesend und gleichmäßige Aufteilung der Präsentation |
+|        | Vorführung des Projektes, der Applikation und Erklärungen der techischen Details             |
+|        | Präsentationsdauer ca. 18-22 Minuten pro Projektmitglied                                     |
 
 **Dokumente (verpflichtend):**
 
 | Status | Dokumente                                            |
 | ------ | ---------------------------------------------------- |
-| [ ]    | Vollständiges GANTT-Diagramm (Zeitvorgaben real)     |
-| [ ]    | Testkonzept, vollständig dokumentiert und funktional |
-| [ ]    | Kostenplan                                           |
-| [ ]    | Netzplan mit kritischem Pfad                         |
-| [ ]    | Ressourcenplan                                       |
-| [ ]    | DevOps oder agiles Board (vollständige Planung)      |
-| [ ]    | Sicherheitskonzept (Betrieb, Entwicklung, …)         |
+|        | Vollständiges GANTT-Diagramm (Zeitvorgaben real)     |
+|        | Testkonzept, vollständig dokumentiert und funktional |
+|        | Kostenplan                                           |
+|        | Netzplan mit kritischem Pfad                         |
+|        | Ressourcenplan                                       |
+|        | DevOps oder agiles Board (vollständige Planung)      |
+|        | Sicherheitskonzept (Betrieb, Entwicklung, …)         |
 
 ### **Erweiterungen (optional):**
 
