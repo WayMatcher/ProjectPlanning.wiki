@@ -1,185 +1,216 @@
-# Pflichtenheft WayMatcher
+# **Pflichtenheft WayMatcher**
 
-## 1. Einleitung
+## **1. Einleitung**
 
-### 1.1. Ziel des Dokuments
+### **1.1. Ziel des Dokuments**
 
-Dieses Pflichtenheft beschreibt die technischen und funktionalen Anforderungen an die Fahrgemeinschafts-Applikation WayMatcher. Es dient als Grundlage für die Entwicklung und Implementierung der Anwendung und stellt sicher, dass die Anforderungen des Auftraggebers erfüllt werden.
+Dieses Pflichtenheft beschreibt die technischen und funktionalen Anforderungen an die Fahrgemeinschafts-Applikation WayMatcher.  
+Es dient als Grundlage für die Entwicklung und Implementierung der Anwendung und stellt sicher, dass die Anforderungen des Auftraggebers erfüllt werden.
 
-### 1.2. Projektbeteiligte
+### **1.2. Projektbeteiligte**
 
-- Auftraggeber: Hr. Pausch
-- Entwicklungsteam: Hr. Rudigier, Hr. Wonnebauer
+- **Auftraggeber**: Hr. Pausch  
+- **Entwicklungsteam**: Hr. Rudigier, Hr. Wonnebauer  
 
-## 2. Systembeschreibung
+---
 
-### 2.1. Anwendungsfall
+## **2. Systembeschreibung**
 
-WayMatcher ist eine Webanwendung, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich ermöglicht. Benutzer können Reisetermine mit detaillierten Informationen erstellen und nach passenden Mitfahrgelegenheiten suchen.
+### **2.1. Anwendungsfall**
 
-### 2.2. Systemarchitektur
+WayMatcher ist eine Webanwendung, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich ermöglicht.  
+Benutzer können Reisetermine mit detaillierten Informationen erstellen und nach passenden Mitfahrgelegenheiten suchen.
+
+### **2.2. Systemarchitektur**
 
 Die Anwendung besteht aus folgenden Komponenten:
 
-- Frontend: React mit TypeScript
-- Backend: ASP.NET mit C#
-- Datenbank: Azure (relational)
+- **Frontend**: React mit TypeScript  
+- **Backend**: ASP.NET mit C#  
+- **Datenbank**: Azure (relational)  
 
-### 2.3. Schnittstellen
+### **2.3. Schnittstellen**
 
-- REST-API für die Kommunikation zwischen Frontend und Backend
-- Google Maps API für die Kartenansicht
+- **REST-API** für die Kommunikation zwischen Frontend und Backend  
+- **Google Maps API** für die Kartenansicht  
 
-## 3. Funktionale Anforderungen
+---
 
-### 3.1. Reisetermine
+## **3. Funktionale Anforderungen**
+
+### **3.1. Reisetermine**
 
 - **Erstellen:**
-  - Typ (Passagier/Pilot)
-  - Zielort
-  - Datum & Uhrzeit (wiederkehrend möglich)
-  - Strecke (Start & Ziel mit Radius)
-  - Plätze
-  - Inhaber
-  - Preis/km (automatische Berechnung)
-  - One-Shot/Seriell
-  - Beschreibung
-  - Fortbewegungsmittel
-  - Status (offen, limitiert, abgebrochen, erledigt)
+  - Typ (Passagier/Pilot)  
+  - Zielort  
+  - Datum & Uhrzeit (wiederkehrend möglich)  
+  - Strecke (Start & Ziel mit Radius)  
+  - Plätze  
+  - Inhaber  
+  - Preis/km (automatische Berechnung)  
+  - One-Shot/Seriell  
+  - Beschreibung  
+  - Fortbewegungsmittel  
+  - Status (offen, limitiert, abgebrochen, erledigt)  
+
 - **Beitreten/Erstellen:**
-  - Offene Reisetermine: Direktes Beitreten
-  - Limitierte Reisetermine: Angebot schreiben oder Einladung erhalten
-- **Abbrechen:**
-  - Mit Begründung
-- **Chat:**
-  - Integrierter Chat innerhalb eines Reisetermins
+  - **Offene Reisetermine**: Direktes Beitreten  
+  - **Limitierte Reisetermine**: Angebot schreiben oder Einladung erhalten  
 
-### 3.2. Einladungen
+- **Abbrechen:**  
+  - Mit Begründung  
 
-- Einladung zu Reiseterminen mit kurzer Nachricht
-- Pflicht zum Ausfüllen des Passagierformulars nach Annahme
+- **Chat:**  
+  - Integrierter Chat innerhalb eines Reisetermins  
 
-### 3.3. Passagierformular
+---
 
-- Zielort, Startort (inkl. Suchradius)
-- Datum & Uhrzeit
-- Passagiere
-- Beschreibung
-- Angebot an Piloten erstellen
-- Abbrechen mit Begründung
+### **3.2. Einladungen**
 
-### 3.4. Benutzerverwaltung
+- Einladung zu Reiseterminen mit kurzer Nachricht  
+- Pflicht zum Ausfüllen des **Passagierformulars** nach Annahme  
 
-- Registrierung und Login (E-Mail, Passwort, Benutzername)
-- Profilverwaltung:
-  - Führerschein
-  - Fahrzeugbesitz
-  - Profilbild
-  - Beschreibung
-  - Terminverlauf
-  - Offene Termine
-  - Statistik
-  - Bewertungen (1-5 Sterne)
-- Login/Registrierung/Bearbeiten/Löschen Funktionen
-- Liste von Fortbewegungsmitteln
+---
 
-### 3.5. Suche/Filter
+### **3.3. Passagierformular**
 
-- Orte/Strecke
-- Uhrzeit/Datum (Hin- und Rückfahrt)
-- Anzahl freie Plätze
-- Bestimmte Benutzer
-- Beigetretene Reisetermine
+- Zielort, Startort (inkl. Suchradius)  
+- Datum & Uhrzeit  
+- Passagiere  
+- Beschreibung  
+- Angebot an Piloten erstellen  
+- Abbrechen mit Begründung  
 
-### 3.6. Karte
+---
 
-- Anzeige der Strecke (Google Maps)
-- Start- und Endpunkt
-- Öffnen/Schließen Funktionen
+### **3.4. Benutzerverwaltung**
 
-## 4. Nichtfunktionale Anforderungen
+- **Registrierung und Login** (E-Mail, Passwort, Benutzername)  
+- **Profilverwaltung:**
+  - Führerschein  
+  - Fahrzeugbesitz  
+  - Profilbild  
+  - Beschreibung  
+  - Terminverlauf  
+  - Offene Termine  
+  - Statistik  
+  - Bewertungen (1-5 Sterne)  
+- **Login/Registrierung/Bearbeiten/Löschen Funktionen**  
+- **Liste von Fortbewegungsmitteln**  
 
-### 4.1. Usability
+---
 
-- Intuitive Bedienung
-- Klare Navigation
-- Übersichtliche Gestaltung
-- Barrierefreiheit
+### **3.5. Suche/Filter**
 
-### 4.2. Performance
+- Orte/Strecke  
+- Uhrzeit/Datum (Hin- und Rückfahrt)  
+- Anzahl freie Plätze  
+- Bestimmte Benutzer  
+- Beigetretene Reisetermine  
 
-- Schnelle Ladezeiten
-- Hohe Verfügbarkeit
-- Skalierbarkeit
+---
 
-### 4.3. Sicherheit
+### **3.6. Karte**
 
-- Datenschutz
-- Datensicherheit
-- Sichere Authentifizierung
+- Anzeige der Strecke (Google Maps)  
+- Start- und Endpunkt  
+- Öffnen/Schließen Funktionen  
 
-### 4.4. Zuverlässigkeit
+---
 
-- Stabilität
-- Fehlertoleranz
-- Datenintegrität
+## **4. Nichtfunktionale Anforderungen**
 
-### 4.5. Kompatibilität
+### **4.1. Usability**
 
-- Browserkompatibilität
-- Gerätekompatibilität
-- Betriebssystemkompatibilität
+- Intuitive Bedienung  
+- Klare Navigation  
+- Übersichtliche Gestaltung  
+- Barrierefreiheit  
 
-### 4.6. Wartbarkeit
+### **4.2. Performance**
 
-- Modularer Aufbau
-- Dokumentation
-- Testbarkeit
+- Schnelle Ladezeiten  
+- Hohe Verfügbarkeit  
+- Skalierbarkeit  
 
-## 5. Technische Anforderungen
+### **4.3. Sicherheit**
 
-### 5.1. Frontend
+- Datenschutz  
+- Datensicherheit  
+- Sichere Authentifizierung  
 
-- React mit TypeScript
-- Responsive Design (Mobil und Desktop)
+### **4.4. Zuverlässigkeit**
 
-### 5.2. Backend
+- Stabilität  
+- Fehlertoleranz  
+- Datenintegrität  
 
-- ASP.NET mit C#
-- REST-API
+### **4.5. Kompatibilität**
 
-### 5.3. Datenbank
+- Browserkompatibilität  
+- Gerätekompatibilität  
+- Betriebssystemkompatibilität  
 
-- Azure (relational)
+### **4.6. Wartbarkeit**
 
-### 5.4. Hosting
+- Modularer Aufbau  
+- Dokumentation  
+- Testbarkeit  
 
-- Lokaler Server
+---
 
-## 6. Testen und Abnahme
+## **5. Technische Anforderungen**
 
-- Unit-Tests für Backend und Frontend
-- Integrationstests
-- Systemtests
-- Abnahme durch den Auftraggeber
+### **5.1. Frontend**
 
-## 7. Wartung und Support
+- React mit TypeScript  
+- Responsive Design (Mobil und Desktop)  
 
-- Dokumentation der Anwendung
-- Regelmäßige Backups
-- Fehlerbehebung
+### **5.2. Backend**
 
-## 8. Zeitplan
+- ASP.NET mit C#  
+- REST-API  
 
-- Projektstart: 05.02.2025
-- Lastenheft abgeschlossen: 07.02.2025
-- Pflichtenheft abgeschlossen: 21.02.2025
-- Umsetzung: 24.02.2025 - 18.03.2025
-- Testphase: 18.03.2025 - 24.03.2025
-- Projektpräsentation: 25.03.2025
-- Projektabschluss: 01.04.2025
+### **5.3. Datenbank**
 
-## 9. Erweiterungen (Optional)
+- Azure (relational)  
 
-- Intelligente Pfadfindung (z.B. Suche in einem Radius am Weg)
-- Detailliertere Benutzerprofile (z.B. Bewertungen, Auto, etc.)
+### **5.4. Hosting**
+
+- Lokaler Server  
+
+---
+
+## **6. Testen und Abnahme**
+
+- **Unit-Tests** für Backend und Frontend  
+- **Integrationstests**  
+- **Systemtests**  
+- **Abnahme** durch den Auftraggeber  
+
+---
+
+## **7. Wartung und Support**
+
+- **Dokumentation** der Anwendung  
+- **Regelmäßige Backups**  
+- **Fehlerbehebung**  
+
+---
+
+## **8. Zeitplan**
+
+- **Projektstart**: 05.02.2025  
+- **Lastenheft abgeschlossen**: 07.02.2025  
+- **Pflichtenheft abgeschlossen**: 21.02.2025  
+- **Umsetzung**: 24.02.2025 - 18.03.2025  
+- **Testphase**: 18.03.2025 - 24.03.2025  
+- **Projektpräsentation**: 25.03.2025  
+- **Projektabschluss**: 01.04.2025  
+
+---
+
+## **9. Erweiterungen (Optional)**
+
+- **Intelligente Pfadfindung** (z.B. Suche in einem Radius am Weg)  
+- **Detailliertere Benutzerprofile** (z.B. Bewertungen, Auto, etc.)  
