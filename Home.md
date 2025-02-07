@@ -78,17 +78,6 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 | [ ]    | Vorführung des Projektes, der Applikation und Erklärungen der techischen Details             |
 | [ ]    | Präsentationsdauer ca. 18-22 Minuten pro Projektmitglied                                     |
 
-### **Erweiterungen (optional):**
-
-| Status | Erweiterung                   | Note |
-| ------ | ----------------------------- | ---- |
-| [ ]    | Multifaktor Authentifizierung | 1    |
-| [ ]    | Externe relationale Datenbank | 1    |
-| [ ]    | Clouddienste (App-Service, …) | 1    |
-| [ ]    | Verwendung von Designpattern  | 1    |
-| [ ]    | Mehrbenutzer Applikation      | 1    |
-| [ ]    | Passwort zurücksetzen         | 1    |
-
 **Dokumente (verpflichtend):**
 
 | Status | Dokumente                                            |
@@ -100,3 +89,14 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 | [ ]    | Ressourcenplan                                       |
 | [ ]    | DevOps oder agiles Board (vollständige Planung)      |
 | [ ]    | Sicherheitskonzept (Betrieb, Entwicklung, …)         |
+
+### **Erweiterungen (optional):**
+
+| Status | Erweiterung                   | Note |
+| ------ | ----------------------------- | ---- |
+| [ ]    | Multifaktor Authentifizierung | 1    |
+| [ ]    | Externe relationale Datenbank | 1    |
+| [ ]    | Clouddienste (App-Service, …) | 1    |
+| [ ]    | Verwendung von Designpattern  | 1    |
+| [ ]    | Mehrbenutzer Applikation      | 1    |
+| [ ]    | Passwort zurücksetzen         | 1    |
