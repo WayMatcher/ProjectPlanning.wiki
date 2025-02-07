@@ -97,9 +97,9 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 |        | Intelligente Pfadfindung der Reisetermine                           | 1    |
 |        | Chat zwischen Benutzer                                              | 1    |
 |        | Verwendung von Designpattern                                        | 2    |
-|        | Karte hinzufügen (Google Maps)                                      | 2    |
 |        | Detailierte Benutzerprofile (Bewertungen, Automodell, Führerschein) | 2    |
 |        | Multifaktor Authentifizierung                                       | 2    |
-|        | Github Dokumentation und Projektmanagement                          | 2    |
+|        | Github Dokumentation via Markdown und Projektmanagement             | 2    |
+|        | Karte hinzufügen (Google Maps)                                      | 3    |
 |        | Clouddienste (App-Service)                                          | 3    |
 |        | E-Mail Versand (Passwort zurücksetzen & Benachrichtigungen)         | 3    |
