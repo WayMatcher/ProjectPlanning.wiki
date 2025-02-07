@@ -1,107 +1,127 @@
-# WayMatcher - Projekt-Steckbrief
+# **WayMatcher - Projekt-Steckbrief**  
 
-## Projektsteckbrief / Projektauftrag
+---
 
-### Projektnummer: **1**
+## **1. Projektsteckbrief / Projektauftrag**  
 
-### Projektleiter
+### **1.1. Projektnummer**  
 
-- Hr. Wonnebauer
-- Hr. Rudigier
+**1**  
 
-### Auftraggeber
+### **1.2. Projektleiter**  
 
-- Hr. Pausch
+- Hr. Wonnebauer  
+- Hr. Rudigier  
 
-### Projekttyp
+### **1.3. Auftraggeber**  
 
-Externes Entwicklungsprojekt
+- Hr. Pausch  
 
-## Projektinhalt und Ziele
+### **1.4. Projekttyp**  
 
-### Projektbeschreibung
+- Externes Entwicklungsprojekt  
 
-Eine Software für die Planung von Fahrgemeinschaften
+---
 
-### Projektnutzen
+## **2. Projektinhalt und Ziele**  
 
-Es vereinfacht die Kommunikation und Organisation von Fahrgemeinschaften
+### **2.1. Projektbeschreibung**  
 
-### Projektumsetzung
+Eine Software für die Planung von Fahrgemeinschaften.  
 
-Azure Datenbank, Backend mit C# & API mit ASP.NET, Frontend mit TypeScript, React & Bootstrap
+### **2.2. Projektnutzen**  
 
-### Teilziele
+- Es vereinfacht die Kommunikation und Organisation von Fahrgemeinschaften.  
 
-- Benutzerverwaltung & -individualisierung durch übersichtliches Frontend, mittels API Schnittstelle in das Backend
-- Vereinfachte Organisierung von Reisetermine durch intuitive Anwendung von Suchen und Filtern
+### **2.3. Projektumsetzung**  
 
-### Nicht-Ziele
+- **Datenbank:** Azure  
+- **Backend:** C# & API mit ASP.NET  
+- **Frontend:** TypeScript, React & Bootstrap  
 
-- Soll keine Social Media Plattform werden
-- Soll kein kommerzieller Taxi Service werden (Bsp.: Uber)
-- Soll kein Autoverleih werden
+### **2.4. Teilziele**  
 
-## Projektkontext
+- Benutzerverwaltung & -individualisierung durch übersichtliches Frontend, mittels API-Schnittstelle in das Backend  
+- Vereinfachte Organisation von Reiseterminen durch intuitive Anwendung von Suchen und Filtern  
 
-### Ausgangssituation
+### **2.5. Nicht-Ziele**  
 
-Wir wollen im regionalen Transportbereich die Planung von Fahrgemeinschaften erleichtern
+- Keine Social Media Plattform  
+- Kein kommerzieller Taxi-Service (z. B.: Uber)  
+- Kein Autoverleih  
 
-### Projektumfeld
+---
 
-Konkurrenten: *BlaBlaCar*
+## **3. Projektkontext**  
 
-### Projektrisiken
+### **3.1. Ausgangssituation**  
 
-- Krankenstand eines Projektmitgliedes
-- Features zu umfangreich
-- Google Maps API
-- Frontend Technologie zu komplex
-- Schnittstelle zwischen Backend & Frontend aufwendig
+Wir wollen im regionalen Transportbereich die Planung von Fahrgemeinschaften erleichtern.  
 
-## Termine
+### **3.2. Projektumfeld**  
 
-- Projektstart: *05.02.2025*
-- Projektende: *01.04.2025*
+- **Konkurrenten:** BlaBlaCar  
 
-### Zwischentermine
+### **3.3. Projektrisiken**  
 
-- Wöchentlich: *Berichtserstattungen*
-- Täglich: *Projektbesprechungen*
+- Krankenstand eines Projektmitglieds  
+- Features zu umfangreich  
+- Google Maps API-Komplexität  
+- Frontend-Technologie zu komplex  
+- Schnittstelle zwischen Backend & Frontend aufwendig  
 
-## Ressourcen und Budget
+---
 
-### Personalaufwand Gesamt
+## **4. Termine**  
 
-- Intern: 128h
-- Extern: kein externer Aufwand
+### **4.1. Projektstart & -ende**  
 
-### Sonstige Ressourcen
+- **Projektstart:** *05.02.2025*  
+- **Projektende:** *01.04.2025*  
 
-Azure Datenbank, IDE's (Visual Studio 2022, Visual Studio Code), Github, Hosting Server, (Google Cloud)
+### **4.2. Zwischentermine**  
 
-## Projektbeteiligte
+- **Wöchentlich:** Berichtserstattungen  
+- **Täglich:** Projektbesprechungen  
 
-### Projektteam
+---
 
-- Frontend, Datenbanken, Projektmanagement, Hr. Wonnebauer
-- Backend, Datenbanken, Projektmanagement, Hr. Rudigier
+## **5. Ressourcen und Budget**  
 
-### Schlüsselpersonen
+### **5.1. Personalaufwand Gesamt**  
 
-- Auftraggeber, Hr. Pausch
+- **Intern:** 128h  
+- **Extern:** kein externer Aufwand  
 
-### Schnittstellen zu anderen Projekten
+### **5.2. Sonstige Ressourcen**  
 
-keine
+- **Technologien:** Azure Datenbank, Visual Studio 2022, Visual Studio Code, GitHub, Hosting Server, Google Cloud (optional)  
 
-### Lenkungsausschuss
+---
 
-- Hr. Zurl
+## **6. Projektbeteiligte**  
 
-## Links der anderen Dokumentationen
+### **6.1. Projektteam**  
 
-### [Lastenheft](Documentation/Auftrag/Lastenheft.md)
+- **Frontend, Datenbanken, Projektmanagement:** Hr. Wonnebauer  
+- **Backend, Datenbanken, Projektmanagement:** Hr. Rudigier  
 
-### [Pflichtenheft](Documentation/Auftrag/Pflichtenheft.md)
+### **6.2. Schlüsselpersonen**  
+
+- **Auftraggeber:** Hr. Pausch  
+
+### **6.3. Schnittstellen zu anderen Projekten**  
+
+- Keine  
+
+### **6.4. Lenkungsausschuss**  
+
+- Hr. Zurl  
+
+---
+
+## **7. Links der anderen Dokumentationen**  
+
+### **7.1. [Lastenheft](Documentation/Auftrag/Lastenheft.md)**  
+
+### **7.2. [Pflichtenheft](Documentation/Auftrag/Pflichtenheft.md)**  
