@@ -42,53 +42,61 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 **Hardware:**
 
-- [ ] Notebook
-- [ ] Virtualisierte Serverinstanzen
-- [ ] Externe Hardware (falls benötigt)
+| Status | Hardware                          |
+| ------ | --------------------------------- |
+| [ ]    | Notebook                          |
+| [ ]    | Virtualisierte Serverinstanzen    |
+| [ ]    | Externe Hardware (falls benötigt) |
 
-**Software:**
+**Software und Datenbank:**
 
-- [ ] Funktionierende Serverdienste für Backend nach Anforderung im Pflichtenheft
-- [ ] Frontend nach Anforderung im Pflichtenheft
-- [ ] Relationale Datenbank nach Anforderung mit CRUD und referentieller Integrität
+| Status | Software/Datenbank                                                            |
+| ------ | ----------------------------------------------------------------------------- |
+| [ ]    | Funktionierende Serverdienste für Backend nach Anforderung im Pflichtenheft   |
+| [ ]    | Frontend nach Anforderung im Pflichtenheft                                    |
+| [ ]    | Relationale Datenbank nach Anforderung mit CRUD und referentieller Integrität |
+| [ ]    | Datenbank: View / Trigger / Funktion / Prozedur (3 davon verwenden)           |
 
 **Dokumente:**
 
-- [ ] Projektsteckbrief
-- [ ] Lastenheft
-- [ ] Pflichtenheft
-- [ ] Projekthandbuch vollständig mit Wochenberichten
-- [ ] Technische Dokumentation und Bedienungsanleitung
-- [ ] Quellcodedokumentation – generiert und digital
-- [ ] Projektstrukturplan
+| Status | Dokument                                         |
+| ------ | ------------------------------------------------ |
+| [ ]    | Projektsteckbrief                                |
+| [ ]    | Lastenheft                                       |
+| [ ]    | Pflichtenheft                                    |
+| [ ]    | Projekthandbuch vollständig mit Wochenberichten  |
+| [ ]    | Technische Dokumentation und Bedienungsanleitung |
+| [ ]    | Quellcodedokumentation – generiert und digital   |
+| [ ]    | Projektstrukturplan                              |
 
 **Präsentation:**
 
-- [ ] Mindestens 8 Folien gem. Vorgabe
-- [ ] Bei einer Gruppe, beide Projektpartner anwesend und gleichmäßige Aufteilung der Präsentation
-- [ ] Vorführung des Projektes, der Applikation und Erklärungen über technische Details
-- [ ] Präsentationsdauer ca. 18-22 Minuten pro Projektmitglied
+| Status | Präsentation                                                                                 |
+| ------ | -------------------------------------------------------------------------------------------- |
+| [ ]    | Mindestens 8 Folien gem. Vorgabe                                                             |
+| [ ]    | Bei einer Gruppe, beide Projektpartner anwesend und gleichmäßige Aufteilung der Präsentation |
+| [ ]    | Vorführung des Projektes, der Applikation und Erklärungen der techischen Details             |
+| [ ]    | Präsentationsdauer ca. 18-22 Minuten pro Projektmitglied                                     |
 
 ### **Erweiterungen (optional):**
 
-- [ ] Multifaktor Authentifizierung
-- [ ] Externe relationale Datenbank
-- [ ] Clouddienste (App-Service, …)
-- [ ] Verwendung von Designpattern
-- [ ] Mehrbenutzer Applikation
-- [ ] Passwort zurücksetzen
-- [ ] Zusätzliche Datenbank (NoSQL) – nicht lokal
-- [ ] Datenbank: View / Trigger / Funktion / Prozedur
-  - [ ] Trigger sinnvoll eingesetzt – verpflichtend
-  - [ ] Funktion sinnvoll eingesetzt – verpflichtend
-  - [ ] Prozedur sinnvoll eingesetzt – verpflichtend
+| Status | Erweiterung                   | Note |
+| ------ | ----------------------------- | ---- |
+| [ ]    | Multifaktor Authentifizierung | 1    |
+| [ ]    | Externe relationale Datenbank | 1    |
+| [ ]    | Clouddienste (App-Service, …) | 1    |
+| [ ]    | Verwendung von Designpattern  | 1    |
+| [ ]    | Mehrbenutzer Applikation      | 1    |
+| [ ]    | Passwort zurücksetzen         | 1    |
 
 **Dokumente (verpflichtend):**
 
-- [ ] Vollständiges GANTT-Diagramm (Zeitvorgaben real)
-- [ ] Testkonzept, vollständig dokumentiert und funktional
-- [ ] Kostenplan
-- [ ] Netzplan mit kritischem Pfad
-- [ ] Ressourcenplan
-- [ ] DevOps oder agiles Board (vollständige Planung)
-- [ ] Sicherheitskonzept (Betrieb, Entwicklung, …)
+| Status | Dokumente                                            |
+| ------ | ---------------------------------------------------- |
+| [ ]    | Vollständiges GANTT-Diagramm (Zeitvorgaben real)     |
+| [ ]    | Testkonzept, vollständig dokumentiert und funktional |
+| [ ]    | Kostenplan                                           |
+| [ ]    | Netzplan mit kritischem Pfad                         |
+| [ ]    | Ressourcenplan                                       |
+| [ ]    | DevOps oder agiles Board (vollständige Planung)      |
+| [ ]    | Sicherheitskonzept (Betrieb, Entwicklung, …)         |
