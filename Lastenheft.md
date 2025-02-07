@@ -91,11 +91,7 @@ Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung opt
   - Liste von Fortbewegungsmitteln.  
 
 - **Suche/Filter:**  
-  - Suche nach Reiseterminen anhand von Orten/Strecke, Uhrzeit/Datum (Hin- und Rückfahrt), Anzahl freier Plätze, bestimmte Benutzer, beigetretene Reisetermine.  
-
-- **Karte:**  
-  - Ansicht der Strecke (**Google Maps**) mit Start- und Endpunkt.  
-  - Öffnen/Schließen Funktionen für die Kartenansicht.  
+  - Suche nach Reiseterminen anhand von Orten/Strecke, Uhrzeit/Datum (Hin- und Rückfahrt), Anzahl freier Plätze, bestimmte Benutzer, beigetretene Reisetermine.
 
 ---
 
@@ -161,7 +157,9 @@ Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung opt
 
 ## **6. Erweiterungen (Optional)**  
 
-- **Google Maps Karte**  
-- **Chat zwischen Benutzern**  
+- **Karte:**  
+  - Ansicht der Strecke (**Google Maps**) mit Start- und Endpunkt.  
+  - Öffnen/Schließen Funktionen für die Kartenansicht.  
 - **Intelligente Pfadfindung der Reisetermine** (z.B. Suche in einem Radius am Weg)  
+- **Chat zwischen Benutzern**  
 - **Detaillierte Benutzerprofile** (z.B. Bewertungen, Auto, etc.)  
