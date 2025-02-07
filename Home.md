@@ -92,14 +92,17 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 ### **Erweiterungen (optional):**
 
-| Status | Erweiterung                                          | Note |
-| ------ | ---------------------------------------------------- | ---- |
-|        | Multifaktor Authentifizierung                        | 3    |
-|        | Clouddienste (App-Service, …)                        | 3    |
-|        | Verwendung von Designpattern                         | 2    |
-|        | Mehrbenutzer Applikation                             | 3    |
-|        | Passwort zurücksetzen                                | 3    |
-|        | Karte hinzufügen (Google Maps)                       | 2    |
-|        | Intelligente Pfadfindung der Reisetermine            | 1    |
-|        | Chat zwischen Benutzer                               | 1    |
-|        | Detailierte Benutzerprofile (Bewertungen, auto, ...) | 2    |
+| Status | Erweiterung                                                         | Note |
+| ------ | ------------------------------------------------------------------- | ---- |
+|        | Intelligente Pfadfindung der Reisetermine                           | 1    |
+|        | Chat zwischen Benutzer                                              | 1    |
+|        | Verwendung von Designpattern                                        | 2    |
+|        | Karte hinzufügen (Google Maps)                                      | 2    |
+|        | Detailierte Benutzerprofile (Bewertungen, Automodell, Führerschein) | 2    |
+|        | Multifaktor Authentifizierung                                       | 2    |
+|        | Github Dokumentation und Projektmanagement                          | 2    |
+|        | Mehrbenutzer Applikation                                            | 3    |
+|        | Passwort zurücksetzen                                               | 3    |
+|        | Clouddienste (App-Service)                                          | 3    |
+|        | Domain registrieren                                                 | 3    |
+|        | E-Mail Versand (Passwort zurücksetzen & Benachrichtigungen)         | 3    |
