@@ -92,11 +92,14 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 ### **Erweiterungen (optional):**
 
-| Status | Erweiterung                   | Note |
-| ------ | ----------------------------- | ---- |
-| [ ]    | Multifaktor Authentifizierung | 1    |
-| [ ]    | Externe relationale Datenbank | 1    |
-| [ ]    | Clouddienste (App-Service, …) | 1    |
-| [ ]    | Verwendung von Designpattern  | 1    |
-| [ ]    | Mehrbenutzer Applikation      | 1    |
-| [ ]    | Passwort zurücksetzen         | 1    |
+| Status | Erweiterung                                          | Note |
+| ------ | ---------------------------------------------------- | ---- |
+|        | Multifaktor Authentifizierung                        | 3    |
+|        | Clouddienste (App-Service, …)                        | 3    |
+|        | Verwendung von Designpattern                         | 2    |
+|        | Mehrbenutzer Applikation                             | 3    |
+|        | Passwort zurücksetzen                                | 3    |
+|        | Karte hinzufügen (Google Maps)                       | 2    |
+|        | Intelligente Pfadfindung der Reisetermine            | 1    |
+|        | Chat zwischen Benutzer                               | 1    |
+|        | Detailierte Benutzerprofile (Bewertungen, auto, ...) | 2    |
