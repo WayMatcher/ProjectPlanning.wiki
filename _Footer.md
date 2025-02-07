@@ -1,3 +1,3 @@
-**WayMatcher - WayMatcher Project**
+# **WayMatcher - WayMatcher Project**
 
-_© 2025 WayMatcher_
+## _© 2025 WayMatcher_
