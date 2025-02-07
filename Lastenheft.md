@@ -1,140 +1,107 @@
-# Lastenheft - WayMatcher
+# **Lastenheft - WayMatcher**
 
 ![Logo von WayMatcher](https://github.com/user-attachments/assets/8adedaaf-c0af-4437-9f0e-c27311dff6a9)
 
-- **Projekt:** WayMatcher – Fahrgemeinschafts-Applikation
-- **Angebot an:** Hr. Rudigier & Hr. Wonnebauer
-- **Auftraggeber:** Hr. Pausch
-- **Autor des Dokuments:** Hr. Rudigier & Hr. Wonnebauer
+- **Projekt:** WayMatcher – Fahrgemeinschafts-Applikation  
+- **Angebot an:** Hr. Rudigier & Hr. Wonnebauer  
+- **Auftraggeber:** Hr. Pausch  
+- **Autor des Dokuments:** Hr. Rudigier & Hr. Wonnebauer  
 
-## 1 Einführung und Zielbestimmung
+---
 
-Im Folgenden werden die Anforderungen für das Projekt und die aktuelle Ausgangssituation beschrieben.
+## **1. Einführung und Zielbestimmung**  
 
-### 1.1 Beschreibung des Unternehmens/Organisation
+Im Folgenden werden die Anforderungen für das Projekt und die aktuelle Ausgangssituation beschrieben.  
 
-"WayMatcher" ist ein Startup-Unternehmen, das sich auf die Entwicklung innovativer und nachhaltiger Mobilitätslösungen spezialisiert hat. Das Unternehmen verfolgt das Ziel, den Individualverkehr zu reduzieren und die Nutzung von umweltfreundlichen Verkehrsmitteln zu fördern.
+### **1.1. Beschreibung des Unternehmens/Organisation**  
 
-### 1.2 Beschreibung und Hintergründe des Projektpraktikums
+**WayMatcher** ist ein Startup-Unternehmen, das sich auf die Entwicklung innovativer und nachhaltiger Mobilitätslösungen spezialisiert hat.  
+Das Unternehmen verfolgt das Ziel, den Individualverkehr zu reduzieren und die Nutzung von umweltfreundlichen Verkehrsmitteln zu fördern.  
 
-Im Rahmen des Projektpraktikums soll die Webanwendung "WayMatcher" entwickelt werden, die eine Plattform zur Vermittlung von Mitfahrgelegenheiten bietet. Das Projektpraktikum dient dazu, die in der Berufsschule erworbenen Kenntnisse in der Praxis anzuwenden und Erfahrungen in der Softwareentwicklung zu sammeln.
+### **1.2. Beschreibung und Hintergründe des Projektpraktikums**  
 
-## 2 Produktübersicht und Einsatz
+Im Rahmen des Projektpraktikums soll die Webanwendung **WayMatcher** entwickelt werden, die eine Plattform zur Vermittlung von Mitfahrgelegenheiten bietet.  
+Das Projektpraktikum dient dazu, die in der Berufsschule erworbenen Kenntnisse in der Praxis anzuwenden und Erfahrungen in der Softwareentwicklung zu sammeln.  
 
-### 2.1 Aktuelle Situation
+---
 
-Derzeit existiert keine zentrale und benutzerfreundliche Plattform, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich effizient unterstützt. WayMatcher soll diese Lücke schließen und eine einfache und komfortable Möglichkeit bieten, Mitfahrgelegenheiten anzubieten oder zu finden.
+## **2. Produktübersicht und Einsatz**  
 
-### 2.2 Beschreibung des Soll-Konzepts
+### **2.1. Aktuelle Situation**  
 
-WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine mit detaillierten Informationen zu erstellen und nach passenden Mitfahrgelegenheiten zu suchen. Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung optimiert sein und eine intuitive Benutzeroberfläche bieten.
+Derzeit existiert keine zentrale und benutzerfreundliche Plattform, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich effizient unterstützt.  
+WayMatcher soll diese Lücke schließen und eine einfache und komfortable Möglichkeit bieten, Mitfahrgelegenheiten anzubieten oder zu finden.  
 
-### 2.3 Beschreibung von minimalen Schnittstellen und Funktionen
+### **2.2. Beschreibung des Soll-Konzepts**
 
-#### 2.3.1 Relationale Datenbank
+WayMatcher soll eine Webanwendung sein, die es Nutzern ermöglicht, Reisetermine mit detaillierten Informationen zu erstellen und nach passenden Mitfahrgelegenheiten zu suchen.  
+Die Anwendung soll sowohl für die Desktop- als auch für die mobile Nutzung optimiert sein und eine intuitive Benutzeroberfläche bieten.  
 
-- Eine relationale Datenbank (Azure) wird zur Speicherung der Anwendungsdaten verwendet.
-- Die Datenbank enthält Tabellen für Benutzer, Reisetermine, Nachrichten, etc.
+---
 
-#### 2.3.2 Backend
+### **2.3. Beschreibung von minimalen Schnittstellen und Funktionen**  
 
-- Das Backend wird mit C# mittels ASP.NET (MVC) implementiert.
-- Es stellt eine REST-API für die Kommunikation mit dem Frontend bereit.
-- Das Backend ist verantwortlich für die Datenverwaltung, die Benutzerauthentifizierung und die Businesslogik der Anwendung.
+#### **2.3.1. Relationale Datenbank**  
 
-#### 2.3.3 Frontend
+- Eine relationale Datenbank (**Azure**) wird zur Speicherung der Anwendungsdaten verwendet.  
+- Die Datenbank enthält Tabellen für Benutzer, Reisetermine, Nachrichten etc.  
 
-- Das Frontend wird mit React über TypeScript entwickelt.
-- Es bietet eine benutzerfreundliche Oberfläche zur Interaktion mit der Anwendung.
-- Das Frontend kommuniziert mit dem Backend über die REST-API Schnittstelle.
+#### **2.3.2. Backend**  
 
-#### 2.3.4 Quellcodeverwaltung
+- Das Backend wird mit **C# mittels ASP.NET (MVC)** implementiert.  
+- Es stellt eine **REST-API** für die Kommunikation mit dem Frontend bereit.  
+- Das Backend ist verantwortlich für die **Datenverwaltung, die Benutzerauthentifizierung und die Businesslogik** der Anwendung.  
 
-- Die Quellcodeverwaltung erfolgt mit Git.
-- Ein Git-Repository wird zur Speicherung und Versionierung des Quellcodes verwendet.
-- Das Git-Repository verwendet ein Remote Repository auf GitHub wo auch die Dokumentation erfolgt.
+#### **2.3.3. Frontend**  
 
-### 2.4 Funktionale Anforderungen
+- Das Frontend wird mit **React über TypeScript** entwickelt.  
+- Es bietet eine **benutzerfreundliche Oberfläche** zur Interaktion mit der Anwendung.  
+- Das Frontend kommuniziert mit dem Backend über die **REST-API-Schnittstelle**.  
 
-- Reisetermine:
-  - Erstellen von Reiseterminen mit folgenden Daten: Typ (Passagier/Pilot), Zielort, Datum & Uhrzeit (wiederkehrend), Strecke (Start & Ziel mit Radius), Plätze, Inhaber, Preis/km (automatische Berechnung), One-Shot/Seriell, Beschreibung, Fortbewegungsmittel, Status (offen, limitiert, abgebrochen, erledigt).
-  - Beitreten und Erstellen von Reiseterminen.
-  - Abbrechen von Reiseterminen mit Begründung.
-  - Integrierter Chat innerhalb eines Reisetermins.
-- Einladungen zu Reiseterminen:
-  - Versenden von Einladungen mit Reisetermin-Daten und kurzer Nachricht.
-  - Pflicht zum Ausfüllen des Passagierformulars nach Annahme der Einladung.
-  - Möglichkeit für Piloten, das Passagierformular zu akzeptieren oder abzulehnen.
-- Passagierformular:
-  - Ausfüllen des Formulars mit Zielort, Startort (inkl. Suchradius), Datum & Uhrzeit, Passagiere, Beschreibung.
-  - Erstellen von Angeboten an Piloten.
-  - Abbrechen des Termins mit Begründung.
-- Benutzerverwaltung:
-  - Registrierung und Login mit E-Mail, Passwort und Benutzername.
-  - Profilverwaltung: Führerschein, Fahrzeugbesitz, Profilbild, Beschreibung, Terminverlauf, Offene Termine, Statistik, Bewertungen (1-5 Sterne).
-  - Login/Registrierung/Bearbeiten/Löschen Funktionen.
-  - Liste von Fortbewegungsmitteln.
-- Suche/Filter:
-  - Suche nach Reiseterminen anhand von Orten/Strecke, Uhrzeit/Datum (Hin- und Rückfahrt), Anzahl freie Plätze, bestimmte Benutzer, beigetretene Reisetermine.
-- Karte:
-  - Ansicht der Strecke (bevorzugt Google Maps) mit Start- und Endpunkt.
-  - Öffnen/Schließen Funktionen für die Kartenansicht.
+#### **2.3.4. Quellcodeverwaltung**  
 
-### 2.5 Nichtfunktionale Anforderungen (Leistungen, Daten)
+- Die **Quellcodeverwaltung erfolgt mit Git**.  
+- Ein **Git-Repository wird zur Speicherung und Versionierung** des Quellcodes verwendet.  
+- Das Repository nutzt **GitHub für Dokumentation und Zusammenarbeit**.  
 
-- **Usability**: Intuitive Bedienung, klare Navigation, übersichtliche Gestaltung, Barrierefreiheit.
-- **Performance**: Schnelle Ladezeiten, hohe Verfügbarkeit, Skalierbarkeit.
-- **Sicherheit**: Datenschutz, Datensicherheit, sichere Authentifizierung.
-- **Zuverlässigkeit**: Stabilität, Fehlertoleranz, Datenintegrität.
-- **Kompatibilität**: Browserkompatibilität, Gerätekompatibilität, Betriebssystemkompatibilität.
-- **Wartbarkeit**: Modularer Aufbau, Dokumentation, Testbarkeit.
+---
 
-### 2.6 Technische Grundlagen
+### **2.4. Funktionale Anforderungen**  
 
-- Die Website soll lokal gehosted werden können.
-- Soll für Mobile-Geräte benutzbar sein.
-- Es muss dem Benutzer schnell reagieren.
+- **Reisetermine:**  
+  - Erstellen von Reiseterminen mit Typ (Passagier/Pilot), Zielort, Datum & Uhrzeit (wiederkehrend), Strecke (Start & Ziel mit Radius), Plätze, Inhaber, Preis/km (automatische Berechnung), One-Shot/Seriell, Beschreibung, Fortbewegungsmittel, Status (offen, limitiert, abgebrochen, erledigt).  
+  - Beitreten und Erstellen von Reiseterminen.  
+  - Abbrechen von Reiseterminen mit Begründung.  
+  - Integrierter Chat innerhalb eines Reisetermins.  
 
-### 2.7 Projektverlauf
+- **Einladungen zu Reiseterminen:**  
+  - Versenden von Einladungen mit Reisetermin-Daten und kurzer Nachricht.  
+  - Pflicht zum Ausfüllen des **Passagierformulars** nach Annahme der Einladung.  
+  - Möglichkeit für Piloten, das Passagierformular zu akzeptieren oder abzulehnen.  
 
-- Definition des Projektumfangs und der Ziele.
-- Analyse der Anforderungen und Erstellung des Lastenhefts.
-- Kommunikation zwischen den Projektmitgliedern
-  - wöchentliche Besprechungen mit Dokumentation
-  - wöchentliche Planungen (mit Kanban Board über GitHub)
-  - Leserechte für Projektbetreuer
-- Design und Entwicklung der Anwendung (Frontend und Backend).
-- Testphase und Fehlerbehebung.
-- Deployment und Inbetriebnahme der Anwendung.
+- **Passagierformular:**  
+  - Zielort, Startort (inkl. Suchradius), Datum & Uhrzeit, Passagiere, Beschreibung.  
+  - Erstellen von Angeboten an Piloten.  
+  - Abbrechen des Termins mit Begründung.  
 
-## 3 Minimale Qualitätsanforderungen an den Quellcode
+- **Benutzerverwaltung:**  
+  - Registrierung und Login mit E-Mail, Passwort und Benutzername.  
+  - Profilverwaltung mit Führerschein, Fahrzeugbesitz, Profilbild, Beschreibung, Terminverlauf, offenen Terminen, Statistik und Bewertungen (1-5 Sterne).  
+  - Login/Registrierung/Bearbeiten/Löschen Funktionen.  
+  - Liste von Fortbewegungsmitteln.  
 
-- Sauberer, lesbarer und gut dokumentierter Code.
-- Einhaltung einheitlicher Code-Konventionen.
-- Getesteter und fehlerfreier Code.
+- **Suche/Filter:**  
+  - Suche nach Reiseterminen anhand von Orten/Strecke, Uhrzeit/Datum (Hin- und Rückfahrt), Anzahl freier Plätze, bestimmte Benutzer, beigetretene Reisetermine.  
 
-## 4 Applikation im Livebetrieb
+- **Karte:**  
+  - Ansicht der Strecke (**Google Maps**) mit Start- und Endpunkt.  
+  - Öffnen/Schließen Funktionen für die Kartenansicht.  
 
-- Bereitstellung auf einem lokalen Server.
-- Skalierbare Infrastruktur zur Unterstützung einer wachsenden Nutzerzahl.
+---
 
-## 5 Zeitliche Vorgaben und Deadlines
+### **2.5. Nichtfunktionale Anforderungen**  
 
-- Projektstart: 05.02.2025
-- Lastenheft abgeschlossen: 07.02.2025
-- Pflichtenheft abgeschlossen: 21.02.2025
-- Umsetzung
-  - Start: 24.02.2025
-  - Ende: 18.03.2025
-- Testphase
-  - Start: 18.03.2025
-  - Ende: 24.03.2025
-- Projektpräsentation: 25.03.2025
-- Projektabschluss: 01.04.2025
-
-## 6 Erweiterungen
-
-- Google Maps Karte
-- Chat zwischen Benutzern
-- Intelligente Pfadfindung der Reisetermine (z.B. Suche in einem Radius am Weg)
-- Deteilreichere Benutzerprofile (z.B. Bewertungen, Auto, etc.)
+- **Usability:** Intuitive Bedienung, klare Navigation, übersichtliche Gestaltung, Barrierefreiheit.  
+- **Performance:** Schnelle Ladezeiten, hohe Verfügbarkeit, Skalierbarkeit.  
+- **Sicherheit:** Datenschutz, Datensicherheit, sichere Authentifizierung.  
+- **
