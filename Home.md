@@ -1,4 +1,4 @@
-# WayMatcher - Projektübersicht
+# WayMatcher
 
 WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regionalen Bereich. Das Projekt wird von Hr. Rudigier und Hr. Wonnebauer im Rahmen eines Projektpraktikums entwickelt und von Hr. Pausch betreut.
 
