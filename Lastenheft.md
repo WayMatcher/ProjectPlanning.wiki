@@ -13,7 +13,7 @@
 
 ### Einführung und Zielbestimmung
 
-Im Folgenden werden die Anforderungen für die Beurteilung ausführlich angeführt und bildet somit die Grundlage für den positiven Projektabschluss.
+Im Folgenden werden die Anforderungen für das Projekt und die aktuelle Ausgangssituation beschrieben.
 
 #### Beschreibung des Unternehmens/Organisation
 
