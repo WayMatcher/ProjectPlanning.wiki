@@ -106,4 +106,4 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 ## **Projektstrukturplan**
 
-Projektstrukturplan erstellt über [draw.io](https://app.diagrams.net/): https://github.com/WayMatcher/ProjectPlanning/blob/main/PSP.xml
+Projektstrukturplan erstellt über [draw.io](https://app.diagrams.net/): <https://github.com/WayMatcher/ProjectPlanning/blob/main/PSP.xml>
