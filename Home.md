@@ -104,7 +104,9 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 |        | Clouddienste (App-Service)                                          | 3    |
 |        | E-Mail Versand (Passwort zurücksetzen & Benachrichtigungen)         | 3    |
 
-## Projektstrukturplan
+## **Projektstrukturplan**
+
+Projektstrukturplan erstellt in [Mermaid-Charts](https://www.mermaidchart.com)
 
 ```mermaid
 graph TD
