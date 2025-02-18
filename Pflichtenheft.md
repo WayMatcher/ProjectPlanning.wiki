@@ -4,13 +4,13 @@
 
 ### **1.1. Ziel des Dokuments**
 
-Dieses Pflichtenheft beschreibt die technischen und funktionalen Anforderungen an die Fahrgemeinschafts-Applikation WayMatcher.  
+Dieses Pflichtenheft beschreibt die technischen und funktionalen Anforderungen an die Fahrgemeinschafts-Applikation WayMatcher.
 Es dient als Grundlage für die Entwicklung und Implementierung der Anwendung und stellt sicher, dass die Anforderungen des Auftraggebers erfüllt werden.
 
 ### **1.2. Projektbeteiligte**
 
-- **Auftraggeber**: Hr. Pausch  
-- **Entwicklungsteam**: Hr. Rudigier, Hr. Wonnebauer  
+- **Auftraggeber**: Hr. Pausch
+- **Entwicklungsteam**: Hr. Rudigier, Hr. Wonnebauer
 
 ---
 
@@ -18,21 +18,21 @@ Es dient als Grundlage für die Entwicklung und Implementierung der Anwendung un
 
 ### **2.1. Anwendungsfall**
 
-WayMatcher ist eine Webanwendung, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich ermöglicht.  
+WayMatcher ist eine Webanwendung, die die Vermittlung von Mitfahrgelegenheiten im regionalen Bereich ermöglicht.
 Benutzer können Reisetermine mit detaillierten Informationen erstellen und nach passenden Mitfahrgelegenheiten suchen.
 
 ### **2.2. Systemarchitektur**
 
 Die Anwendung besteht aus folgenden Komponenten:
 
-- **Frontend**: React mit TypeScript  
-- **Backend**: ASP.NET mit C#  
-- **Datenbank**: Azure (relational)  
+- **Frontend**: React mit TypeScript
+- **Backend**: ASP.NET mit C#
+- **Datenbank**: Azure (relational)
 
 ### **2.3. Schnittstellen**
 
-- **REST-API** für die Kommunikation zwischen Frontend und Backend  
-- **Google Maps API** für die Kartenansicht  
+- **REST-API** für die Kommunikation zwischen Frontend und Backend
+- **Google Maps API** für die Kartenansicht
 
 ---
 
@@ -41,36 +41,32 @@ Die Anwendung besteht aus folgenden Komponenten:
 ### **3.1. Reisetermine**
 
 - **Erstellen:**
-  - Typ (Passagier/Pilot)  
-  - Zielort  
-  - Datum & Uhrzeit (wiederkehrend möglich)  
-  - Strecke (Start & Ziel mit Radius)  
-  - Plätze  
-  - Inhaber  
-  - Preis/km (automatische Berechnung)  
-  - One-Shot/Seriell  
-  - Beschreibung  
-  - Fortbewegungsmittel  
-  - Status (offen, limitiert, abgebrochen, erledigt)  
+  - Typ (Passagier/Pilot)
+  - Zielort
+  - Datum & Uhrzeit (wiederkehrend möglich)
+  - Strecke (Start & Ziel mit Radius)
+  - Plätze
+  - Inhaber
+  - Preis/km (automatische Berechnung)
+  - One-Shot/Seriell
+  - Beschreibung
+  - Fortbewegungsmittel
+  - Status (offen, limitiert, abgebrochen, erledigt)
 
 - **Beitreten/Erstellen:**
-  - **Offene Reisetermine**: Direktes Beitreten  
-  - **Limitierte Reisetermine**: Angebot schreiben oder Einladung erhalten  
+  - **Offene Reisetermine**: Direktes Beitreten
+  - **Limitierte Reisetermine**: Angebot schreiben oder Einladung erhalten
 
 - **Abbrechen:**  
-  - Mit Begründung  
+  - Mit Begründung (und evtl. Chatnachricht bzw. E-Mail Benachrichtigung)
 
 - **Chat:**  
-  - Integrierter Chat innerhalb eines Reisetermins  
-
----
+  - Integrierter Chat innerhalb eines Reisetermins mit anderen Benutzern
 
 ### **3.2. Einladungen**
 
 - Einladung zu Reiseterminen mit kurzer Nachricht  
 - Pflicht zum Ausfüllen des **Passagierformulars** nach Annahme  
-
----
 
 ### **3.3. Passagierformular**
 
@@ -80,8 +76,6 @@ Die Anwendung besteht aus folgenden Komponenten:
 - Beschreibung  
 - Angebot an Piloten erstellen  
 - Abbrechen mit Begründung  
-
----
 
 ### **3.4. Benutzerverwaltung**
 
@@ -98,8 +92,6 @@ Die Anwendung besteht aus folgenden Komponenten:
 - **Login/Registrierung/Bearbeiten/Löschen Funktionen**  
 - **Liste von Fortbewegungsmitteln**  
 
----
-
 ### **3.5. Suche/Filter**
 
 - Orte/Strecke  
@@ -107,8 +99,6 @@ Die Anwendung besteht aus folgenden Komponenten:
 - Anzahl freie Plätze  
 - Bestimmte Benutzer  
 - Beigetretene Reisetermine  
-
----
 
 ### **3.6. Karte**
 
@@ -159,58 +149,55 @@ Die Anwendung besteht aus folgenden Komponenten:
 
 ---
 
-## **5. Technische Anforderungen**
+## **5. Rahmenbedingungen**
 
-### **5.1. Frontend**
+### **5.1. Technische Anforderungen**
+
+#### **5.1.1. Frontend**
 
 - React mit TypeScript  
 - Responsive Design (Mobil und Desktop)  
 
-### **5.2. Backend**
+#### **5.1.2. Backend**
 
 - ASP.NET mit C#  
 - REST-API  
 
-### **5.3. Datenbank**
+#### **5.1.3. Datenbank**
 
 - Azure (relational)  
 
-### **5.4. Hosting**
+#### **5.1.4. Hosting**
 
-- Lokaler Server  
+- Lokaler Server
+
+#### **5.1.5. Projektorganisations-Tool**
+
+- GitHub Organisation inkl. Repositories
+
+### **5.2. Zeitplan**
+
+- **Projektstart**: 05.02.2025
+- **Lastenheft abgeschlossen**: 07.02.2025
+- **Pflichtenheft abgeschlossen**: 21.02.2025
+- **Umsetzung**: 24.02.2025 - 18.03.2025
+- **Testphase**: 18.03.2025 - 24.03.2025
+- **Projektpräsentation**: 25.03.2025
+- **Projektabschluss**: 01.04.2025
 
 ---
 
 ## **6. Testen und Abnahme**
 
-- **Unit-Tests** für Backend und Frontend  
-- **Integrationstests**  
-- **Systemtests**  
-- **Abnahme** durch den Auftraggeber  
+TODO neu schreiben
 
 ---
 
-## **7. Wartung und Support**
+## **7. Erweiterungen (Optional)**
 
-- **Dokumentation** der Anwendung  
-- **Regelmäßige Backups**  
-- **Fehlerbehebung**  
-
----
-
-## **8. Zeitplan**
-
-- **Projektstart**: 05.02.2025  
-- **Lastenheft abgeschlossen**: 07.02.2025  
-- **Pflichtenheft abgeschlossen**: 21.02.2025  
-- **Umsetzung**: 24.02.2025 - 18.03.2025  
-- **Testphase**: 18.03.2025 - 24.03.2025  
-- **Projektpräsentation**: 25.03.2025  
-- **Projektabschluss**: 01.04.2025  
-
----
-
-## **9. Erweiterungen (Optional)**
-
-- **Intelligente Pfadfindung** (z.B. Suche in einem Radius am Weg)  
-- **Detailliertere Benutzerprofile** (z.B. Bewertungen, Auto, etc.)  
+- **Karte:**  
+  - Ansicht der Strecke (**Google Maps**) mit Start- und Endpunkt.
+  - Öffnen/Schließen Funktionen für die Kartenansicht.
+- **Intelligente Pfadfindung der Reisetermine** (z.B. Suche in einem Radius am Weg)
+- **Chat zwischen Benutzern**
+- **Detaillierte Benutzerprofile** (z.B. Bewertungen, Auto, etc.)
