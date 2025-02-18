@@ -28,8 +28,8 @@ WayMatcher ist eine Webanwendung zur Vermittlung von Fahrgemeinschaften im regio
 
 **Links:**
 
-- [Lastenheft](https://github.com/WayMatcher/ProjectPlanning/wiki/Lastenheft)
-- [Pflichtenheft](https://github.com/WayMatcher/ProjectPlanning/wiki/Pflichtenheft)
+- [Lastenheft](https://github.com/WayMatcher/ProjectPlanning/blob/main/Lastenheft.md)
+- [Pflichtenheft](https://github.com/WayMatcher/ProjectPlanning/blob/main/Pflichtenheft.md)
 - [Projektsteckbrief](https://github.com/WayMatcher/ProjectPlanning/wiki/Projektsteckbrief)
 
 **Kontakt:**
