@@ -16,12 +16,15 @@
 ## **Status der Tätigkeiten**
 
 - [ ] ![#FF0000](https://placehold.co/12x12/FF0000/FF0000.png) Kritisch
-- [ ] ![#FFFF00](https://placehold.co/12x12/FFFF00/FFFF00.png) Teilweise Kritisch
-- [x] ![#00FF00](https://placehold.co/12x12/00FF00/00FF00.png) Planmäßig
+- [x] ![#FFFF00](https://placehold.co/12x12/FFFF00/FFFF00.png) Teilweise Kritisch
+- [ ] ![#00FF00](https://placehold.co/12x12/00FF00/00FF00.png) Planmäßig
 
 ## **Kurzbeschreibung Status**
 
-Alles verläuft nach Plan. Keine Probleme bis jetzt aufgekommen.
+- Projektziele müssen genauer definiert werden.
+- Risikoanalyse muss durchgeführt werden.
+- Phasen genauer definieren.
+- Beschreibung der Vor- und Nachplanung muss geklärt werden.
 
 ---
 
@@ -48,6 +51,10 @@ Alles verläuft nach Plan. Keine Probleme bis jetzt aufgekommen.
 | ProjectPlanning | [#11](https://github.com/WayMatcher/ProjectPlanning/issues/11) | Change Organisationname                       | 0,25h         |
 | ProjectPlanning | [#23](https://github.com/WayMatcher/ProjectPlanning/issues/23) | Woche 3: Projektfortschrittsbericht erstellen | 0,5h          |
 | ProjectPlanning | [#24](https://github.com/WayMatcher/ProjectPlanning/issues/24) | Datenbank Arbeitspakete als issue erstellen   | 0,25h         |
+| ProjectPlanning | [#26](https://github.com/WayMatcher/ProjectPlanning/issues/26) | PHB: Projektzielplan                          | 0,5h          |
+| ProjectPlanning | [#27](https://github.com/WayMatcher/ProjectPlanning/issues/27) | PHB: Risikoanalyse                            | 0,5h          |
+| ProjectPlanning | [#28](https://github.com/WayMatcher/ProjectPlanning/issues/28) | LH/PH: Phasen genauer definieren              | 0,5h          |
+| ProjectPlanning | [#29](https://github.com/WayMatcher/ProjectPlanning/issues/29) | PHB: Vor- und Nachplanung                     | 0,5h          |
 
 ---
 
