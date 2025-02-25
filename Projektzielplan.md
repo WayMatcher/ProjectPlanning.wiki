@@ -195,15 +195,15 @@
 
 ### 1.12 Reisetermine
 
-| Frage                                       | Definition                                                   |
-| ------------------------------------------- | ------------------------------------------------------------ |
-| **Wo stehen wir?**                          | Planung der Terminverwaltung.                                |
-| **Warum wird das Projekt durchgeführt?**    | Nutzer sollen Mitfahrten einfach koordinieren können.        |
-| **Was soll erreicht werden?**               | Ein System zur Planung und Verwaltung von Fahrten.           |
-| **Wie viel wird benötigt?**                 | Websiten Design für Terminübersicht, Backend für Verwaltung. |
-| **Wie kann das Ziel erreicht werden?**      | Implementierung einer benutzerfreundlichen Oberfläche.       |
-| **Wer ist am Projekt beteiligt?**           | Wonnebauer Niklas, Rudigier Christian                        |
-| **Bis wann ist das Projekt abgeschlossen?** | 14.03.2025                                                   |
+| Frage                                       | Definition                                                                                              |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| **Wo stehen wir?**                          | Planung der Terminverwaltung.                                                                           |
+| **Warum wird das Projekt durchgeführt?**    | Nutzer sollen Mitfahrten einfach koordinieren können.                                                   |
+| **Was soll erreicht werden?**               | Ein System zur Planung und Verwaltung von Fahrten.                                                      |
+| **Wie viel wird benötigt?**                 | Webseiten Design für Terminübersicht, Backend für Verwaltung. Zzgl. Frontend-Interface zur Veränderung. |
+| **Wie kann das Ziel erreicht werden?**      | Implementierung einer benutzerfreundlichen Oberfläche.                                                  |
+| **Wer ist am Projekt beteiligt?**           | Wonnebauer Niklas, Rudigier Christian                                                                   |
+| **Bis wann ist das Projekt abgeschlossen?** | 14.03.2025                                                                                              |
 
 ---
 
