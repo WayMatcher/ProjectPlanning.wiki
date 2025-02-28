@@ -16,7 +16,7 @@
 
 - Regelmäßige Meetings
 - Offene Feedback-Kultur
-- Nutzung geeigneter Kommunikationskanäle (Teams oder in Person)
+- Nutzung geeigneter Kommunikationskanäle (Teams, Discord oder in Person)
 
 ## 4. Verantwortung
 
@@ -42,8 +42,15 @@
 ## 8. Dokumentation
 
 - **Zentrale Ablage:** Alle relevanten Dokumente werden im richtigen GitHub-Repository gespeichert.
+  - **Projekthandbuch:** Wiki des Projektplanning Repository
+  - **Technische Dokumentation der Teilprojekte:** Database, Backend und Frontend Repository
 - **Standardformat:** Dokumente werden in **Markdown** erstellt, um eine klare und einfache Struktur zu gewährleisten.
 - **Diagramme & Visualisierungen:** Für Diagramme wird entweder **Draw.io** oder **Mermaid (Markdown)** genutzt, um komplexe Zusammenhänge übersichtlich darzustellen.
+
+## 9. Aufgabenplanung
+
+- Aufgabenplanung basiert auf GitHub Issues
+- Issues werden im Kanban von GitHub verwaltet
 
 ---
 
