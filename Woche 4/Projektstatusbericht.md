@@ -41,7 +41,7 @@
 
 | Repository | Issue ID                                             | Thema          | Was wurde gemacht       | Geplante Zeit | Tatsächliche Zeit |
 | ---------- | ---------------------------------------------------- | -------------- | ----------------------- | ------------- | ----------------- |
-| Backend    | [#3](https://github.com/WayMatcher/Backend/issues/3) | E-Mail-Service | E-Mail-Service erstellt | 2h            | 2h                |
+| Backend    | [#3](https://github.com/WayMatcher/Backend/issues/3) | E-Mail-Service | E-Mail-Service erstellt | 2h            | 0.5h              |
 
 ---
 
