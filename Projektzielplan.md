@@ -1,24 +1,26 @@
-# Projektzielplan
+# **WayMatcher - Projektzielplan**
 
-- [Projektzielplan](#projektzielplan)
-  - [1. Ziele](#1-ziele)
-    - [1.1 Chat-Funktion](#11-chat-funktion)
-    - [1.2 Karte](#12-karte)
-    - [1.3 Intelligente Pfadfindung der Reisetermine (IPdR)](#13-intelligente-pfadfindung-der-reisetermine-ipdr)
-    - [1.4 Designpatterns](#14-designpatterns)
-    - [1.5 Detaillierte Benutzerprofile](#15-detaillierte-benutzerprofile)
-    - [1.6 MfA](#16-mfa)
-    - [1.7 Github Dokumentation](#17-github-dokumentation)
-    - [1.8 Clouddienste](#18-clouddienste)
-    - [1.9 E-Mail Versand](#19-e-mail-versand)
-    - [1.10 Suche Filter](#110-suche-filter)
-    - [1.11 Benutzerverwaltung](#111-benutzerverwaltung)
-    - [1.12 Reisetermine](#112-reisetermine)
-    - [1.13 Einladungen zu Reiseterminen](#113-einladungen-zu-reiseterminen)
-    - [1.14 Passagierformular](#114-passagierformular)
-  - [2. Nicht-Ziele](#2-nicht-ziele)
+- [**WayMatcher - Projektzielplan**](#waymatcher---projektzielplan)
+  - [**1. Ziele**](#1-ziele)
+    - [**1.1 Chat-Funktion**](#11-chat-funktion)
+    - [**1.2 Karte**](#12-karte)
+    - [**1.3 Intelligente Pfadfindung der Reisetermine (IPdR)**](#13-intelligente-pfadfindung-der-reisetermine-ipdr)
+    - [**1.4 Designpatterns**](#14-designpatterns)
+    - [**1.5 Detaillierte Benutzerprofile**](#15-detaillierte-benutzerprofile)
+    - [**1.6 MfA**](#16-mfa)
+    - [**1.7 Github Dokumentation**](#17-github-dokumentation)
+    - [**1.8 Clouddienste**](#18-clouddienste)
+    - [**1.9 E-Mail Versand**](#19-e-mail-versand)
+    - [**1.10 Suche Filter**](#110-suche-filter)
+    - [**1.11 Benutzerverwaltung**](#111-benutzerverwaltung)
+    - [**1.12 Reisetermine**](#112-reisetermine)
+    - [**1.13 Einladungen zu Reiseterminen**](#113-einladungen-zu-reiseterminen)
+    - [**1.14 Passagierformular**](#114-passagierformular)
+  - [**2. Nicht-Ziele**](#2-nicht-ziele)
 
-## 1. Ziele
+---
+
+## **1. Ziele**
 
 **Projektziel:** Fahrgemeinschaftsapp
 
@@ -39,7 +41,7 @@
 | Einladungen zu Reisetermine               |                                 |
 | Reisetermine                              |                                 |
 
-### 1.1 Chat-Funktion
+### **1.1 Chat-Funktion**
 
 | Frage                                       | Definition                                                          |
 | ------------------------------------------- | ------------------------------------------------------------------- |
@@ -53,11 +55,11 @@
 
 ---
 
-### 1.2 Karte
+### **1.2 Karte**
 
 | Frage                                       | Definition                                                         |
 | ------------------------------------------- | ------------------------------------------------------------------ |
-| **Wo stehen wir?**                          | Planungsphase der Karten funktion                                  |
+| **Wo stehen wir?**                          | Planungsphase der Kartenfunktion                                   |
 | **Warum wird das Projekt durchgeführt?**    | Nutzer sollen ihren Start und Stopps einfach visualisieren können. |
 | **Was soll erreicht werden?**               | Eine interaktive Karte zur Navigation und Mitfahrten.              |
 | **Wie viel wird benötigt?**                 | API-Zugang zu Kartendiensten, UI-Anpassungen.                      |
@@ -67,7 +69,7 @@
 
 ---
 
-### 1.3 Intelligente Pfadfindung der Reisetermine (IPdR)
+### **1.3 Intelligente Pfadfindung der Reisetermine (IPdR)**
 
 | Frage                                       | Definition                                    |
 | ------------------------------------------- | --------------------------------------------- |
@@ -81,7 +83,7 @@
 
 ---
 
-### 1.4 Designpatterns
+### **1.4 Designpatterns**
 
 | Frage                                       | Definition                                             |
 | ------------------------------------------- | ------------------------------------------------------ |
@@ -95,7 +97,7 @@
 
 ---
 
-### 1.5 Detaillierte Benutzerprofile
+### **1.5 Detaillierte Benutzerprofile**
 
 | Frage                                       | Definition                                                 |
 | ------------------------------------------- | ---------------------------------------------------------- |
@@ -109,7 +111,7 @@
 
 ---
 
-### 1.6 MfA
+### **1.6 MfA**
 
 | Frage                                       | Definition                                        |
 | ------------------------------------------- | ------------------------------------------------- |
@@ -123,7 +125,7 @@
 
 ---
 
-### 1.7 Github Dokumentation
+### **1.7 Github Dokumentation**
 
 | Frage                                       | Definition                                                                 |
 | ------------------------------------------- | -------------------------------------------------------------------------- |
@@ -137,7 +139,7 @@
 
 ---
 
-### 1.8 Clouddienste
+### **1.8 Clouddienste**
 
 | Frage                                       | Definition                                                    |
 | ------------------------------------------- | ------------------------------------------------------------- |
@@ -151,7 +153,7 @@
 
 ---
 
-### 1.9 E-Mail Versand
+### **1.9 E-Mail Versand**
 
 | Frage                                       | Definition                                                       |
 | ------------------------------------------- | ---------------------------------------------------------------- |
@@ -165,7 +167,7 @@
 
 ---
 
-### 1.10 Suche Filter
+### **1.10 Suche Filter**
 
 | Frage                                       | Definition                                                       |
 | ------------------------------------------- | ---------------------------------------------------------------- |
@@ -179,7 +181,7 @@
 
 ---
 
-### 1.11 Benutzerverwaltung
+### **1.11 Benutzerverwaltung**
 
 | Frage                                       | Definition                                                         |
 | ------------------------------------------- | ------------------------------------------------------------------ |
@@ -193,7 +195,7 @@
 
 ---
 
-### 1.12 Reisetermine
+### **1.12 Reisetermine**
 
 | Frage                                       | Definition                                                                                              |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -207,7 +209,7 @@
 
 ---
 
-### 1.13 Einladungen zu Reiseterminen
+### **1.13 Einladungen zu Reiseterminen**
 
 | Frage                                       | Definition                                                  |
 | ------------------------------------------- | ----------------------------------------------------------- |
@@ -221,7 +223,7 @@
 
 ---
 
-### 1.14 Passagierformular
+### **1.14 Passagierformular**
 
 | Frage                                       | Definition                                                   |
 | ------------------------------------------- | ------------------------------------------------------------ |
@@ -235,10 +237,10 @@
 
 ---
 
-## 2. Nicht-Ziele
+## **2. Nicht-Ziele**
 
 | Punkt                            | Erklärung                                                                                                                                          |
 | -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Keine Social-Media-Plattform** | Die Plattform dient ausschließlich der Vermittlung von Mitfahrgelegenheiten und wird keine sozialen Netzwerke oder öffentliche Profile beinhalten. |
 | **Kein Uber/Taxi-Service**       | Die Plattform ermöglicht ausschließlich private Mitfahrgelegenheiten und keine kommerziellen Fahrdienste oder Taxidienste.                         |
-| **Kein Autoverleih**             | Es wird keine Möglichkeit geben, Fahrzeuge zu mieten oder zu verleihen, sondern ausschließlich Fahrgemeinschaften zu organisieren.               * |
+| **Kein Autoverleih**             | Es wird keine Möglichkeit geben, Fahrzeuge zu mieten oder zu verleihen, sondern ausschließlich Fahrgemeinschaften zu organisieren.                 |
