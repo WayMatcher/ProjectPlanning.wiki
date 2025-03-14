@@ -1,7 +1,6 @@
-WayMatcher - Projektstrukturplan
 # **WayMatcher - Projektstrukturplan**
 
-- [**WayMatcher - GANTT-Diagramm**](#waymatcher---projektstrukturplan)
+- [**WayMatcher - Projektstrukturplan**](#waymatcher---projektstrukturplan)
   - [**1. Hinweise**](#1-hinweise)
   - [**2. Diagramm**](#2-diagramm)
   - [**3. Dateien**](#3-dateien)
