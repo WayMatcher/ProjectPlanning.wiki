@@ -39,11 +39,12 @@ Um diese Verzögerungen zu vermindern, werden Private Stunden aufgewendet.
 
 ### **Außerplanmäßige Inhalte & Termine**
 
-| Repository      | Issue ID                                                       | Thema               | Was wurde gemacht                                                                   | Geplante Zeit | Tatsächliche Zeit |
-| --------------- | -------------------------------------------------------------- | ------------------- | ----------------------------------------------------------------------------------- | ------------- | ----------------- |
-| ProjectPlanning | [#35](https://github.com/WayMatcher/ProjectPlanning/issues/35) | PHB: Balkendiagramm | mit MS-Project neu erstellt                                                         | 1h            | 2h                |
-| Backend         | [#26](https://github.com/WayMatcher/Backend/issues/26)         | Email Templates     | mit online Tool, Email Templates für den E-Mail versand erstellt                    | 1h            | 0,5h              |
-| Backend         | [#27](https://github.com/WayMatcher/Backend/issues/27)         | Controllers for API | Alle nötigen API Controller erstellt um mit dem Frontend zu kommunizieren zu können | 2h            | 2h                |
+| Repository      | Issue ID                                                       | Thema                   | Was wurde gemacht                                                                   | Geplante Zeit | Tatsächliche Zeit |
+| --------------- | -------------------------------------------------------------- | ----------------------- | ----------------------------------------------------------------------------------- | ------------- | ----------------- |
+| ProjectPlanning | [#35](https://github.com/WayMatcher/ProjectPlanning/issues/35) | PHB: Balkendiagramm     | mit MS-Project neu erstellt                                                         | 1h            | 2h                |
+| Backend         | [#26](https://github.com/WayMatcher/Backend/issues/26)         | Email Templates         | mit online Tool, Email Templates für den E-Mail versand erstellt                    | 1h            | 0,5h              |
+| Backend         | [#27](https://github.com/WayMatcher/Backend/issues/27)         | Controllers for API     | Alle nötigen API Controller erstellt um mit dem Frontend zu kommunizieren zu können | 2h            | 2h                |
+| ProjectPlanning | [#45](https://github.com/WayMatcher/ProjectPlanning/issues/45) | [1.4.1] Projekthandbuch | Zwischenstatus erstellt                                                             | 2h            | 2h                |
 
 ---
 
