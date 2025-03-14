@@ -9,7 +9,7 @@
 
 ## **1. Hinweise**
 
-Das GANTT-Diagramm wurde in MS Project für DTS einmalig erstellt. Dieses Diagramm wird deshalb nicht weiter gewartet, da wir GitHub dafür verwenden.
+Der Projektstrukturplan (PSP) wurde in Draw.io für DTS einmalig erstellt. Dieses Diagramm wird deshalb nicht weiter gewartet.
 
 ## **2. Diagramm**
 
