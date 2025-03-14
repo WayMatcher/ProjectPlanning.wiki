@@ -120,6 +120,6 @@ Wir wollen im regionalen Transportbereich die Planung von Fahrgemeinschaften erl
 
 ## **7. Links der anderen Dokumentationen**  
 
-### **7.1. [Lastenheft](Documentation/Auftrag/Lastenheft.md)**  
+### **7.1. [Lastenheft](https://github.com/WayMatcher/ProjectPlanning/blob/main/Lastenheft.md)**  
 
-### **7.2. [Pflichtenheft](Documentation/Auftrag/Pflichtenheft.md)**  
+### **7.2. [Pflichtenheft](https://github.com/WayMatcher/ProjectPlanning/blob/main/Pflichtenheft.md)**  

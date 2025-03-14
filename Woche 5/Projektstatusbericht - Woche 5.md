@@ -1,4 +1,4 @@
-# Projektstatusbericht
+# Projektstatusbericht - Woche 5
 
 ## **Projekttitel**: WayMatcher
 
@@ -6,23 +6,22 @@
 
 ## **Projektmanager**: Hr. Rudigier & Hr. Wonnebauer
 
-## **Aktuelles Datum**: 28.02.2025
+## **Aktuelles Datum**: 14.03.2025
 
 ## **Berichtszeitraum**
 
-- **Von**: 03.03.2025
-- **Bis**: 07.03.2025
+- **Von**: 10.03.2025
+- **Bis**: 14.03.2025
 
 ## **Status der Tätigkeiten**
 
 - [ ] ![#FF0000](https://placehold.co/12x12/FF0000/FF0000.png) Kritisch
-- [x] ![#FFFF00](https://placehold.co/12x12/FFFF00/FFFF00.png) Teilweise Kritisch
+- [ ] ![#FFFF00](https://placehold.co/12x12/FFFF00/FFFF00.png) Teilweise Kritisch
 - [ ] ![#00FF00](https://placehold.co/12x12/00FF00/00FF00.png) Planmäßig
 
 ## **Kurzbeschreibung Status**
 
-- Kleine Anpassungen an den Abläufen der Arbeitspakete.
-- Frontend User-Management benötigt etwas mehr Zeit als erwartet (Balkendiagramm Aufwand war größer als erwartet).
+<!-- TODO -->
 
 ## **Status Inhalte & Termine**
 
