@@ -18,5 +18,3 @@ Der Projektstrukturplan (PSP) wurde in Draw.io für DTS einmalig erstellt. Diese
 ## **3. Dateien**
 
 - [Draw.io Datei](https://github.com/WayMatcher/ProjectPlanning/blob/main/PSP.xml)
-
-
