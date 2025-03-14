@@ -16,7 +16,7 @@
 ## **Status der Tätigkeiten**
 
 - [ ] ![#FF0000](https://placehold.co/12x12/FF0000/FF0000.png) Kritisch
-- [ X ] ![#FFFF00](https://placehold.co/12x12/FFFF00/FFFF00.png) Teilweise Kritisch
+- [x] ![#FFFF00](https://placehold.co/12x12/FFFF00/FFFF00.png) Teilweise Kritisch
 - [ ] ![#00FF00](https://placehold.co/12x12/00FF00/00FF00.png) Planmäßig
 
 ## **Kurzbeschreibung Status**
