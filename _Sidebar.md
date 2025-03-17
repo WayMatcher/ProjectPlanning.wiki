@@ -20,8 +20,11 @@
     - [Woche 7](Projektstatusbericht---Woche-7)
     - [Woche 8](Projektstatusbericht---Woche-8)
   - **📈 [Projektabschlussbericht](15%20Projektabschlussbericht)**
+---
   - 🔗 [Links (Externe Dokumente)](Home#5-links)
+---
   - **📧 [Kontakt](Home#6-kontakt)**
+---
   - ✅ [**Checklisten**](Home#7-checkliste-für-einen-positiven-projektabschluss)
     -  **💻 [Hardware Checkliste](Home#71-hardware)**
     -  **💾 [Software Checkliste](Home#72-software-und-datenbank)**
