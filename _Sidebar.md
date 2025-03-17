@@ -12,7 +12,6 @@
   - **⏰ [Projektterminplan](12%20Projektterminplan)**
   - **💰 [Projektkostenplan / Zeiterfassung](13%20Projektkostenplan)**
   - **📅 [Projektfortschrittsberichte](Projektfortschrittsbericht)**
-  - **📈 [Projektabschlussbericht](15%20Projektabschlussbericht)**
     - [Woche 2](Projektstatusbericht---Woche-2)
     - [Woche 3](Projektstatusbericht---Woche-3)
     - [Woche 4](Projektstatusbericht---Woche-4)
@@ -20,6 +19,7 @@
     - [Woche 6](Projektstatusbericht---Woche-6)
     - [Woche 7](Projektstatusbericht---Woche-7)
     - [Woche 8](Projektstatusbericht---Woche-8)
+  - **📈 [Projektabschlussbericht](15%20Projektabschlussbericht)**
   - 🔗 [Links (Externe Dokumente)](Home#5-links)
   - **📧 [Kontakt](Home#6-kontakt)**
   - ✅ [**Checklisten**](Home#7-checkliste-für-einen-positiven-projektabschluss)
