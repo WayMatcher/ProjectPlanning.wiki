@@ -60,7 +60,7 @@ Durch Linux Server Arbeiten haben sich die Arbeitspakete verzögert.
 | Frontend        | [#2](https://github.com/WayMatcher/Frontend/issues/2)          | Event-Planning         | 2h            |
 | Frontend        | [#26](https://github.com/WayMatcher/Frontend/issues/26)        | Event-Page             | 6h            |
 | Frontend        | [#25](https://github.com/WayMatcher/Frontend/issues/25)        | Search                 | 4h            |
-
+ 
 ---
 
 ## **Notwendige Entscheidungen**
