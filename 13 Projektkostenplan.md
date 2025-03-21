@@ -1,55 +1,112 @@
-<!-- Vorlage -->
-
 # **WayMatcher - Projektkostenplan**
 
 - [**WayMatcher - Projektkostenplan**](#waymatcher---projektkostenplan)
-  - [**1. Einleitung**](#1-einleitung)
-  - [**2. Kostenübersicht**](#2-kostenübersicht)
-    - [**2.1. Personalaufwand**](#21-personalaufwand)
-    - [**2.2. Sachkosten**](#22-sachkosten)
-    - [**2.3. Gesamtkosten**](#23-gesamtkosten)
-  - [**3. Budget**](#3-budget)
-  - [**4. Fazit**](#4-fazit)
+  - [1. Kurzbeschreibung](#1-kurzbeschreibung)
+  - [2. Komponentenliste](#2-komponentenliste)
+  - [3. Screenshots](#3-screenshots)
+  - [4. Arbeitszeitaufzeichnung](#4-arbeitszeitaufzeichnung)
+    - [Wonnebauer Niklas](#wonnebauer-niklas)
+    - [Rudigier Christian](#rudigier-christian)
+  - [Preiskalkulation](#preiskalkulation)
+  - [Angebot an Kunde](#angebot-an-kunde)
+  - [Rechnung an Kunde](#rechnung-an-kunde)
+  - [Zusatz: Marktanalyse](#zusatz-marktanalyse)
+  - [Schlussbemerkung](#schlussbemerkung)
 
 ---
 
-## **1. Einleitung**
+## 1. Kurzbeschreibung
 
-In diesem Dokument wird der Kostenplan für das Projekt "WayMatcher" dargestellt. Es werden die verschiedenen Kostenkategorien und deren Aufschlüsselung beschrieben.
+<!-- Beschreiben Sie in einigen (maximal sechs) selbst verfassten aussagekräftigen Sätzen Ihr Projektvorhaben. Verwenden Sie die dafür geeigneten Fachausdrücke, achten Sie auf Verständlichkeit. - -->
 
-## **2. Kostenübersicht**
+Eine Web-App für die Planung von Fahrgemeinschaften, welche die Kommunikation und Organisation vereinfachen soll.  
+Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Unternehmenskontext gemeinsam mit Arbeitskollegen (*für Unternehmen individualisiert*) verwendet werden können.
 
-### **2.1. Personalaufwand**
+## 2. Komponentenliste
 
-| **Rolle**     | **Stunden** | **Stundensatz (€)** | **Gesamtkosten (€)** |
-| ------------- | ----------- | ------------------- | -------------------- |
-| Projektleiter | 100         | 50                  | 5000                 |
-| Entwickler    | 200         | 40                  | 8000                 |
-| Tester        | 50          | 30                  | 1500                 |
-| **Gesamt**    | **350**     |                     | **14500**            |
+| Position | Anzahl (Stk./m) | Artikelbezeichnung                                             | Artikelnummer/-URL                                                      | Lieferant             | Stück-Einkaufs- preis exkl. USt. |
+| -------- | --------------- | -------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------- | -------------------------------- |
+| 1        | 1 Stk.          | Software (WayMatcher)                                          | <https://waymatcher.hobedere.com/>                                      | WayMatcher            | ?                                |
+| 2        | monatlich       | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | <https://azure.microsoft.com/en-us/pricing/calculator/>                 | MICROSOFT CORPORATION | 140,08€                          |
+| 3        | monatlich       | Cloudflare (Business)                                          | <https://www.cloudflare.com/plans/application-services/>                | Cloudflare            | 200,00€                          |
+| 4        | monatlich       | Visual Studio Lizenz (Enterprise monthly)                      | <https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions> | MICROSOFT CORPORATION | 500,00€                          |
+| 5        | monatlich       | GitHub Copilot (Business)                                      | <https://github.com/features/copilot/plans>                             | MICROSOFT CORPORATION | 38,00€                           |
+| 6        | monatlich       | Postman Lizenz (Basic)                                         | <https://www.postman.com/pricing/>                                      | Postman, Inc.         | 28,00€                           |
+| 7        | monatlich       | Server (IaaS)                                                  | <https://www.ionos.at/server/vps#packages>                              | IONOS SE              | 40,33€                           |
 
-### **2.2. Sachkosten**
+<!-- **Vorabkosten (Entwicklungskosten):** 3000 € *einmalig*   -->
+**Gesamtsumme:** 946,41 € *monatlich*
 
-| **Posten**        | **Kosten (€)** |
-| ----------------- | -------------- |
-| Hardware          | 2000           |
-| Software-Lizenzen | 1000           |
-| Cloud-Dienste     | 500            |
-| Sonstiges         | 300            |
-| **Gesamt**        | **3800**       |
+## 3. Screenshots
 
-### **2.3. Gesamtkosten**
+<!-- Sechs Fotos bzw. Screenshots geben einen guten Überblick zur Entstehung des Projektes. Der Projektverlauf ist in Textform zu beschreiben (zu jedem Bild 3-5 ganze Sätze). Die Arbeitsschritte sind für Laien verständlich darzustellen. --->
 
-| **Kategorie**   | **Kosten (€)** |
-| --------------- | -------------- |
-| Personalaufwand | 14500          |
-| Sachkosten      | 3800           |
-| **Gesamt**      | **18300**      |
+## 4. Arbeitszeitaufzeichnung
 
-## **3. Budget**
+<!-- Die Arbeitsaufzeichnung ist die Grundlage für die Kalkulation der Lohneinzelkosten. Aufgezeichnet wird pro Teammitglied: -->
 
-Das geplante Budget für das Projekt "WayMatcher" beträgt 20000 €. Die Gesamtkosten liegen somit unter dem geplanten Budget.
+### Wonnebauer Niklas
 
-## **4. Fazit**
+| Datum      | Beginn | Ende  | Art der Tätigkeit | Arbeitszeit/min | Arbeitszeit/h |
+| ---------- | ------ | ----- | ----------------- | --------------- | ------------- |
+| 20.03.2025 | 15:00  | 15:50 | Protokollieren    | 50              | 0,83          |
 
-Der Projektkostenplan zeigt, dass die geplanten Kosten im Rahmen des Budgets liegen. Es wird empfohlen, regelmäßige Überprüfungen der Kosten durchzuführen, um sicherzustellen, dass das Projekt weiterhin im Budget bleibt.
+### Rudigier Christian
+
+| Datum      | Beginn | Ende  | Art der Tätigkeit | Arbeitszeit/min | Arbeitszeit/h |
+| ---------- | ------ | ----- | ----------------- | --------------- | ------------- |
+| 20.03.2025 | 15:00  | 15:50 | Protokollieren    | 50              | 0,83          |
+
+## Preiskalkulation
+
+<!-- Preiskalkulation in Form einer differenzierenden Zuschlagskalkulation (S 373/S 374 bzw. S 273) durchführen:
+
+- Materialgemeinkostenzuschlag 14%
+- Lohngemeinkostenzuschlag 124 %
+- Verwaltungs- und Vertriebsgemeinkostenzuschlag 54 %
+- Gewinnzuschlag 30 %
+- Skonto 2 %
+- Umsatzsteuer 20 %
+
+Gemeinkosten: Büro -->
+
+Vorabkosten:
+
+- Materialkosten: 946,41 €
+- Fertigungslöhne: *3000 €* <!--Fiktiv ca. 7 * 9,16 * IT KV Lohn-->
+
+Fertigungsmaterial: 946,41€
+Fertigungslöhne:  
+
+## Angebot an Kunde
+
+<!-- Erstellen Sie ein verbindliches Angebot in Briefform mit Ihrem kalkulierten Preis auf € 10,00 gerundet. Erwähnen Sie darin auch, Zahlungsbedingungen sowie die Gültigkeitsdauer des Angebotes. -->
+
+*siehe [Angebot](https://github.com/WayMatcher/ProjectPlanning/blob/main/Angebot.md)*
+
+## Rechnung an Kunde
+
+<!-- Inklusive sämtlicher Rechnungsbestandteile laut Umsatzsteuer-Gesetz. Denken Sie auch an die Angabe einer realistischen Bankverbindung (IBAN, BIC). -->
+
+*siehe [Rechnung](https://github.com/WayMatcher/ProjectPlanning/blob/main/Rechnung.md)*
+
+## Zusatz: Marktanalyse
+
+<!-- Erläutern Sie in Textform folgende Aspekte:
+
+- Welche Kunden sprechen Sie mit Ihrem Unternehmen an? Wer ist Ihre Zielgruppe?
+- Gibt es ähnliche Unternehmen am Markt? Ist der Markt hart umkämpft? Nennen Sie 2-3 Mitbewerber.
+- Bestehen vergleichbare Produkte am Markt?
+- Vergleichen Sie die im Projekt errechneten Lohnkosten mit dem Kollektivvertrag Ihrer Branche. Berechnen Sie die Abweichung in %.
+- Hinterfragen Sie Ihren Preis kritisch. Sind Sie konkurrenzfähig? (Nehmen Sie Stellung und führen Sie mögliche Gründe für das Warum?/Warum nicht? an.) Vergleichen Sie den Preis Ihres Projektes mit ähnlichen Angeboten am Markt. Falls Sie keine Marktdaten eruieren können, nehmen Sie die Daten einer anderen Projektgruppe aus Ihrer Klasse oder fragen Sie eine Fachkraft in Ihrem Betrieb über die geschätzten Kosten für dieses Projekt. -->
+
+## Schlussbemerkung
+
+<!-- Reflektieren Sie die Arbeit am AWL-Projekt und beschreiben Sie folgende Punkte:
+
+- Aufteilung der Aufgaben im Projekt
+- Bewertung der Teamarbeit
+- Bei Einzelarbeit: Inwiefern wäre eine Teamarbeit besser gewesen? Wo liegen die Vorteile/Nachteile der Einzelarbeit? Gehen Sie auf Ihre Lage ein!
+- Herausforderungen im AWL-Projekt (Gelungenes/Verbesserungspotential)
+- Zeiteinteilung passend?
+- Persönliche Erkenntnisse -->
