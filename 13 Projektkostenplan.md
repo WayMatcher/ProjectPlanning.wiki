@@ -40,6 +40,7 @@ Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Untern
 ## 3. Screenshots
 
 <!-- Sechs Fotos bzw. Screenshots geben einen guten Überblick zur Entstehung des Projektes. Der Projektverlauf ist in Textform zu beschreiben (zu jedem Bild 3-5 ganze Sätze). Die Arbeitsschritte sind für Laien verständlich darzustellen. --->
+![Landing-Page Screenshot](images/Screenshot-Landing-Page.png)
 
 ## 4. Arbeitszeitaufzeichnung
 
