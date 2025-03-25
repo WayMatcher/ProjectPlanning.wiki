@@ -25,14 +25,14 @@ Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Untern
 ## 2. Komponentenliste
 
 | Position | Anzahl (Stk./m) | Artikelbezeichnung                                             | Artikelnummer/-URL                                                      | Lieferant             | Stück-Einkaufs- preis exkl. USt. |
-| -------- | --------------- | -------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------- | -------------------------------- |
-| 1        | 1 Stk.          | Software (WayMatcher)                                          | <https://waymatcher.hobedere.com/>                                      | WayMatcher            | ?                                |
-| 2        | monatlich       | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | <https://azure.microsoft.com/en-us/pricing/calculator/>                 | MICROSOFT CORPORATION | 140,08€                          |
-| 3        | monatlich       | Cloudflare (Business)                                          | <https://www.cloudflare.com/plans/application-services/>                | Cloudflare            | 200,00€                          |
-| 4        | monatlich       | Visual Studio Lizenz (Enterprise monthly)                      | <https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions> | MICROSOFT CORPORATION | 500,00€                          |
-| 5        | monatlich       | GitHub Copilot (Business)                                      | <https://github.com/features/copilot/plans>                             | MICROSOFT CORPORATION | 38,00€                           |
-| 6        | monatlich       | Postman Lizenz (Basic)                                         | <https://www.postman.com/pricing/>                                      | Postman, Inc.         | 28,00€                           |
-| 7        | monatlich       | Server (IaaS)                                                  | <https://www.ionos.at/server/vps#packages>                              | IONOS SE              | 40,33€                           |
+| -------: | --------------: | -------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------- | -------------------------------: |
+|        1 |          1 Stk. | Software (WayMatcher)                                          | <https://waymatcher.hobedere.com/>                                      | WayMatcher            |                                ? |
+|        2 |       monatlich | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | <https://azure.microsoft.com/en-us/pricing/calculator/>                 | MICROSOFT CORPORATION |                          140,08€ |
+|        3 |       monatlich | Cloudflare (Business)                                          | <https://www.cloudflare.com/plans/application-services/>                | Cloudflare            |                          200,00€ |
+|        4 |       monatlich | Visual Studio Lizenz (Enterprise monthly)                      | <https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions> | MICROSOFT CORPORATION |                          500,00€ |
+|        5 |       monatlich | GitHub Copilot (Business)                                      | <https://github.com/features/copilot/plans>                             | MICROSOFT CORPORATION |                           38,00€ |
+|        6 |       monatlich | Postman Lizenz (Basic)                                         | <https://www.postman.com/pricing/>                                      | Postman, Inc.         |                           28,00€ |
+|        7 |       monatlich | Server (IaaS)                                                  | <https://www.ionos.at/server/vps#packages>                              | IONOS SE              |                           40,33€ |
 
 <!-- **Vorabkosten (Entwicklungskosten):** 3000 € *einmalig*   -->
 **Gesamtsumme:** 946,41 € *monatlich*
@@ -73,11 +73,31 @@ Gemeinkosten: Büro -->
 
 Vorabkosten:
 
-- Materialkosten: 946,41 €
-- Fertigungslöhne: *3000 €* <!--Fiktiv ca. 7 * 9,16 * IT KV Lohn-->
+```math
+\begin{aligned}
+&\text{Fertigungsmaterial:} && 946.41 \, € \\
+&\text{Fertigungslöhne/Monat:} && 3175 \, € \\
+&\text{Fertigungslöhne/Stunde:} && 19.03 \, € \\
+&\text{Fertigungslöhne/Woche:} && 19.03 \, € \times 9.16 = 174.32 \, € \\
+&\text{Fertigungslöhne/Gesamt:} && 174.32 \, € \times 8 = 1394.52 \, € \times 2 = 2789.04 \, €
+\end{aligned}
+```
 
-Fertigungsmaterial: 946,41€
-Fertigungslöhne:  
+|                 | Differenzierende Zuschlagskalkulation |         Beträge |
+| :-------------: | ------------------------------------- | --------------: |
+|                 | Fertigungsmaterial                    |        946,41 € |
+|      +14%       | Materialgemeinkosten                  |        132,50 € |
+|        =        | **Materialkosten**                    |  **1.078,91 €** |
+|        =        | **[Fertigungslöhne](#L82)**           |  **2.789,04 €** |
+|     + 124%      | Fertigungsgemeinkosten                |      3.458,41 € |
+|                 | **Herstellungskosten**                |  **7.326,36 €** |
+|      + 54%      | Verwaltungs- und Vertriebskosten      |      3.956,23 € |
+|                 | **= Selbstkosten**                    | **11.282,59 €** |
+| to be continued | **= Selbstkosten**                    | **11.282,59 €** |
+|                 | **= Selbstkosten**                    | **11.282,59 €** |
+|                 | **= Selbstkosten**                    | **11.282,59 €** |
+|                 | **= Selbstkosten**                    | **11.282,59 €** |
+|                 | **= Selbstkosten**                    | **11.282,59 €** |
 
 ## Angebot an Kunde
 
@@ -111,3 +131,14 @@ Fertigungslöhne:
 - Herausforderungen im AWL-Projekt (Gelungenes/Verbesserungspotential)
 - Zeiteinteilung passend?
 - Persönliche Erkenntnisse -->
+
+Es war leider insgesamt sehr wenig Zeit, um das Projekt in vollem Ausmaß durchfürehn zu könnnen.  
+Man musste sehr viele Abkürzungen nehmen, damit man am Ende des Lehrgangs überhaupt ein präsentierbares Produkt erreicht.  
+Die Projektdokumentation schneidet hier auch ziemlich in die Projektumsetzung ein. Auch die verschiedenen Lehrer hatten verschiedene Vorstellungen, wie das Projekt aussehen muss, somit mussten wir teilweise Dokumente neu oder anders erstellen als erwartet.
+
+Das hat die Folge, dass manche Dokumente erst sehr spät besprochen wurden und/oder die Reiehnfolge dieser Dokumente nicht der Realität entspricht.  
+Einige Themen könnte man theoretisch bereits im dritten Lehrjahr besprechen, dass man im 4. Lehrjahr nur noch die Umsetzung (Programmieren & Projektdokumentation) machen muss.
+
+Das AWL Projekt war relativ klein. Es war jedoch sehr auf physische Materialien ausgelegt, welche in der Programmierung nur begrenzt vor kommen, deshalb war die Komponentenliste schwierig zum Erstellen.
+
+Die Teamarbeit war bei uns sehr erfolgreich. Wir haben jedoch die Teamregeln erst relativ spät durch DTS festgelegt.
