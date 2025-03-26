@@ -7,7 +7,7 @@
 
 ## Datum
 
-- **Eingereicht am:** 24. März 2025  
+- **Eingereicht am:** 25. März 2025  
 
 ---
 
@@ -17,11 +17,11 @@
 
 ## Beschreibung der aktuellen Situation
 
-Derzeit umfassen unsere Anforderungen den Einsatz von Views, Stored Procedures, Triggers und Functions. Nach eingehender Prüfung hat sich jedoch gezeigt, dass der Einsatz von Functions in unserem spezifischen Anwendungsfall nicht erforderlich ist.  
+Derzeit umfassen unsere Anforderungen den Einsatz von Views, Stored Procedures, Triggers oder Functions. Nach eingehender Prüfung hat sich jedoch gezeigt, dass der Einsatz von Functions in unserem spezifischen Anwendungsfall nicht erforderlich ist.  
 
 ## Änderungsbedarf
 
-- **Begründung:** Functions sind für unsere Anwendungsfälle nicht notwendig. Stattdessen möchten wir verstärkt auf Triggers setzen, um eine bessere Integration in die bestehenden Abläufe zu gewährleisten.  
+- **Begründung:** Functions sind für unsere Anwendungsfälle nicht notwendig. Stattdessen möchten wir Triggers einsetzen, um eine bessere Integration in die bestehenden Abläufe zu gewährleisten.  
 - **Ziel:** Nutzung von Stored Procedures, Triggers und Views für eine optimierte Datenbankarchitektur.  
 
 ## Vorgeschlagene Änderung
