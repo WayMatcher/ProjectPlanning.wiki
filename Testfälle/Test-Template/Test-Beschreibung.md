@@ -1,8 +1,6 @@
-# Testvorschrift für [Name der Software]
+# Testvorschrift für WayMatcher
 
-**Version:** [Version der Software]
-
-![Logo](logo.png)
+**Version:** 1
 
 **Bearbeiter:** [Ersteller des Dokuments]
 
@@ -10,7 +8,7 @@
 
 ## Inhalt
 
-- [Testvorschrift für \[Name der Software\]](#testvorschrift-für-name-der-software)
+- [Testvorschrift für WayMatcher](#testvorschrift-für-waymatcher)
   - [Inhalt](#inhalt)
   - [1. Einführung](#1-einführung)
   - [2. Zielsetzung](#2-zielsetzung)
