@@ -83,21 +83,22 @@ Vorabkosten:
 \end{aligned}
 ```
 
-|                 | Differenzierende Zuschlagskalkulation |         Beträge |
-| :-------------: | ------------------------------------- | --------------: |
-|                 | Fertigungsmaterial                    |        946,41 € |
-|      +14%       | Materialgemeinkosten                  |        132,50 € |
-|        =        | **Materialkosten**                    |  **1.078,91 €** |
-|        =        | **[Fertigungslöhne](#L82)**           |  **2.789,04 €** |
-|     + 124%      | Fertigungsgemeinkosten                |      3.458,41 € |
-|                 | **Herstellungskosten**                |  **7.326,36 €** |
-|      + 54%      | Verwaltungs- und Vertriebskosten      |      3.956,23 € |
-|                 | **= Selbstkosten**                    | **11.282,59 €** |
-| to be continued | **= Selbstkosten**                    | **11.282,59 €** |
-|                 | **= Selbstkosten**                    | **11.282,59 €** |
-|                 | **= Selbstkosten**                    | **11.282,59 €** |
-|                 | **= Selbstkosten**                    | **11.282,59 €** |
-|                 | **= Selbstkosten**                    | **11.282,59 €** |
+|        | Differenzierende Zuschlagskalkulation |         Beträge |
+| :----: | ------------------------------------- | --------------: |
+|   +    | Fertigungsmaterial                    |        946,41 € |
+|  +14%  | Materialgemeinkosten                  |        132,50 € |
+|   =    | **Materialkosten**                    |  **1.078,91 €** |
+|   +    | Fertigungslöhne                       |  **2.789,04 €** |
+| + 124% | Fertigungsgemeinkosten                |      3.458,41 € |
+|   =    | **Herstellungskosten**                |  **7.326,36 €** |
+| + 54%  | Verwaltungs- und Vertriebskosten      |      3.956,23 € |
+|   =    | **Selbstkosten**                      | **11.282,59 €** |
+|  +30%  | Gewinnzuschlag                        |      3.384,78 € |
+|   =    | **Ergebnis**                          | **14.667,37 €** |
+|  +2%   | Skonto                                |        299,33 € |
+|   =    | **Ergebnis**                          | **14.966,70 €** |
+|  +20%  | Umsatzsteuer                          |      2.993,34 € |
+|   =    | **Gesamtkosten**                      | **17.960,04 €** |
 
 ## Angebot an Kunde
 
