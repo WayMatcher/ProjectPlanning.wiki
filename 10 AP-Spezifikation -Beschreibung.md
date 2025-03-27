@@ -1,7 +1,5 @@
 # [1.1.14] Datenbank Entitäten erstellen
 
-
-
 Alle Datenbank Entitäten erstellen
 
 ## **Arbeitspaket-Titel:**
