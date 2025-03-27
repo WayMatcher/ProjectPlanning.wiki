@@ -1,7 +1,7 @@
 # **WayMatcher - Risikoanalyse**
 
 - [**WayMatcher - Risikoanalyse**](#waymatcher---risikoanalyse)
-  - [Tabelle](#tabelle)
+  - [Tabelle1](#tabelle1)
   - [Berechnung](#berechnung)
   - [Legende](#legende)
 
