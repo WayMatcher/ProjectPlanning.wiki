@@ -69,7 +69,7 @@ Um eine reibungslose Kommunikation zwischen Backend und Frontend sicherzustellen
 1. Starte das **WayMatcher**-Programm in **Visual Studio 2022**.
 2. Führe in **Postman** folgenden GET-Request aus:
 
-```postman
+```plaintext
 http://localhost:5197/api/user/GetStatus
 ```
 
@@ -86,7 +86,7 @@ Um eine reibungslose Kommunikation zwischen Backend und Frontend sicherzustellen
 1. Starte das **WayMatcher**-Programm in **Visual Studio 2022**.
 2. Führe in **Postman** folgenden GET-Request mit Inhalt aus:
 
-```postman
+```plaintext
 http://localhost:5197/api/Event/GetEventList?isPilot=true
 ```
 
@@ -96,43 +96,54 @@ Der Server sollte den Statuscode `200 OK` zurückgeben. Zusätzlich sollte im Bo
 ### 4.2 Erreichen der API über HTTP-POST-Reqeust
 
 **Testfall 1:**
-Um eine reibungslose Kommunikation zwischen Backend und Frontend sicherzustellen, testen wir die API des UserControllers im Backend. Hierbei versuchen wir, den HTTP-POST-Request **MfAInput** erfolgreich zu erreichen.
+Um eine reibungslose Kommunikation zwischen Backend und Frontend sicherzustellen, testen wir die API des UserControllers im Backend. Hierbei versuchen wir, den HTTP-POST-Request **RequestEventInvite** erfolgreich zu erreichen.
 
 **Schritte:**
 
 1. Starte das **WayMatcher**-Programm in **Visual Studio 2022**.
 2. Führe in **Postman** folgenden POST-Request aus:
 
-```postman
+```plaintext
 http://localhost:5197/api/Event/RequestEventInvite
 ```
 
 ```json
 {
-  "token": "b346a1b3ea9188978a5ae72f38f1eafefe2939fe7afa3cad1fa8e38e2c2c56b9",
-  "userid": 4
+    "UserId": 4,
+    "EventId": 4,
+    "IsPilot": false,
+    "Message": "ich möchte beitreten"
 }
 ```
 
 **Erwartetes Ergebnis:**
-Der Server sollte den Statuscode `200 OK` oder `400 Bad Request` zurückgeben, was auf eine erfolgreiche Verbindung hinweist.
+Der Server sollte den Statuscode `200 OK` und im Body soll Invite sent stehen.
 
 ---
 
 **Testfall 2:**
-Um eine reibungslose Kommunikation zwischen Backend und Frontend sicherzustellen, testen wir die API des EventControllers im Backend. Hierbei versuchen wir, den HTTP-GET-Request **GetEventList** erfolgreich zu erreichen.
+Um eine reibungslose Kommunikation zwischen Backend und Frontend sicherzustellen, testen wir die API des EventControllers im Backend. Hierbei versuchen wir, den HTTP-POST-Request **SendEventInvite** erfolgreich zu erreichen.
 
 **Schritte:**
 
 1. Starte das **WayMatcher**-Programm in **Visual Studio 2022**.
-2. Führe in **Postman** folgenden GET-Request mit Inhalt aus:
+2. Führe in **Postman** folgenden POST-Request mit Inhalt aus:
 
-```postman
-http://localhost:5197/api/Event/GetEventList?isPilot=true
+```plaintext
+http://localhost:4000/api/event/SendEventInvite
+```
+
+```json
+{
+    "UserId": 37,
+    "EventId": 4,
+    "IsPilot": false,
+    "Message": "Fahr doch mit :D"
+}
 ```
 
 **Erwartetes Ergebnis:**
-Der Server sollte den Statuscode `200 OK` zurückgeben. Zusätzlich sollte im Body ein JSON-String mit einer Event-Liste enthalten sein, was auf eine erfolgreiche Verbindung hinweist.
+Der Server sollte den Statuscode `200 OK` und im Body soll Invite sent stehen.
 
 ## 6. Testdaten
 
