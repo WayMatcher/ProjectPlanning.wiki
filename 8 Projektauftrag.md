@@ -19,19 +19,21 @@
 
 ## **2. Projektbeschreibung**
 
-### **Ausgangssituation / Projektbegründung**
+### **2.1 Ausgangssituation / Projektbegründung**
 
-### **Projektgesamtziel (Output)**
+Eine Web-App für die Planung von Fahrgemeinschaften, welche die Kommunikation und Organisation vereinfachen soll. Die Software soll im regionalen Bereich (öffentlich verfügbar) und im Unternehmenskontext gemeinsam mit Arbeitskollegen (für Unternehmen individualisiert) verwendet werden können.
 
-<Welches Gesamtziel soll erreicht werden? An welchen Ergebnissen kann der spätere Erfolg gemessen werden?>
+### **2.2 Projektgesamtziel (Output)**
 
-### **Nicht-Ziele / Nicht-Inhalte**
+Eine Website auf der es möglich sein wird, Fahrgemeinschaften zu planen, Fahrer zu Bewerten und Fahrgemeinschaften beizutreten.
 
-<Was ist dezidiert ausgeklammert?>
+### **2.3 Nicht-Ziele / Nicht-Inhalte**
 
-### **Projektnutzen (Outcome)**
+Diese Projekt soll keine Taxi, Social Media oder Autoverleih App werden und dient rein zur planung von Fahrgemeinschaften.
 
-<Welcher Nutzen soll dem Auftraggeber bzw. den Projektmitgliedern durch das Projekt erwachsen?>
+### **2.4 Projektnutzen (Outcome)**
+
+Im Sinne eines Unternehmens sparrt man sich Parkplätze, der Ökologische Fußabdruck wird kleiner und Kosten minimieren sich.
 
 ---
 

@@ -24,22 +24,22 @@
 
 **Projektziel:** Fahrgemeinschaftsapp
 
-| Teilziel                                  | Adaptierte Ziele per 21.02.2025 |
-| ----------------------------------------- | ------------------------------- |
-| Chat-Funktion                             |                                 |
-| Karte                                     |                                 |
-| Intelligente Pfadfindung der Reisetermine |                                 |
-| Designpatterns                            |                                 |
-| Detailierte Benutzerprofile               |                                 |
-| MfA                                       |                                 |
-| Github Dokumentation                      |                                 |
-| Clouddienste                              |                                 |
-| E-Mail Versand                            |                                 |
-| Suche Filter                              |                                 |
-| Benutzerverwaltung                        |                                 |
-| Passagierformular                         |                                 |
-| Einladungen zu Reisetermine               |                                 |
-| Reisetermine                              |                                 |
+| Teilziel                                  |                 Adaptierte Ziele per 27.03.2025                 |
+| ----------------------------------------- | :-------------------------------------------------------------: |
+| Chat-Funktion                             |                                                                 |
+| Karte                                     |                         Google Maps API                         |
+| Intelligente Pfadfindung der Reisetermine |                                                                 |
+| Designpatterns                            |                    Singleton Design Pattern                     |
+| Detailierte Benutzerprofile               |                                                                 |
+| MfA                                       |       User bekommt E-Mail mit 4-stelligen Code nach Login       |
+| Github Dokumentation                      |                   Wird mit Markdown umgesetzt                   |
+| Clouddienste                              |                                                                 |
+| E-Mail Versand                            | SMTP-Client im Backend versendet E-Mails zu bestimmten Aktionen |
+| Suche Filter                              |             Wird mit Views und im Frontend geregelt             |
+| Benutzerverwaltung                        |                                                                 |
+| Passagierformular                         |                                                                 |
+| Einladungen zu Reisetermine               |                                                                 |
+| Reisetermine                              |                                                                 |
 
 ### **1.1 Chat-Funktion**
 
