@@ -1,9 +1,6 @@
 # Testvorschrift für Login und Registrierung
 
-**Version:** 1.0.0
-
-![Logo](logo.png)
-
+**Version:** 1.0.0  
 **Bearbeiter:** Wonnebauer Niklas
 
 ---
