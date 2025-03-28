@@ -1,9 +1,8 @@
 # Testvorschrift für Login und Registrierung
 
-**Version:** 1.0.0
+![Logo](images/WM-Logo-Cars.png)
 
-![Logo](logo.png)
-
+**Version:** 1.0.0  
 **Bearbeiter:** Wonnebauer Niklas
 
 ---
