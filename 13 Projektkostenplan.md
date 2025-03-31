@@ -48,15 +48,85 @@ Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Untern
 
 ### Wonnebauer Niklas
 
-| Datum      | Beginn | Ende  | Art der Tätigkeit | Arbeitszeit/min | Arbeitszeit/h |
-| ---------- | ------ | ----- | ----------------- | --------------- | ------------- |
-| 20.03.2025 | 15:00  | 15:50 | Protokollieren    | 50              | 0,83          |
+| Datum      | Beginn | Ende  | Art der Tätigkeit          | Arbeitszeit in Minuten | Arbeitszeit in Stunden |
+| ---------- | ------ | ----- | -------------------------- | ---------------------- | ---------------------- |
+| 04.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 05.02.2025 | 09:50  | 12:20 | Projekt Planung            | 150                    | 2,5                    |
+| 07.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 18.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 19.02.2025 | 09:50  | 12:20 | Projekt Planung            | 150                    | 2,5                    |
+| 21.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 25.02.2025 | 12:20  | 15:50 | Datenbank aufsetzen        | 200                    | 3,33                   |
+| 26.02.2025 | 09:50  | 12:20 | Datenbank aufsetzen        | 150                    | 2,5                    |
+| 28.02.2025 | 12:20  | 15:50 | Datenbank aufsetzen        | 200                    | 3,33                   |
+| 04.03.2025 | 12:20  | 15:50 | Programmieren starten      | 200                    | 3,33                   |
+| 05.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 07.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 11.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 12.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 12.03.2025 | 18:30  | 23:00 | Linux Server aufsetzen     | 330                    | 5,5                    |
+| 14.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 18.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 19.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 20.03.2025 | 18:30  | 22:00 | Programmieren              | 270                    | 4,5                    |
+| 21.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 21.03.2025 | 18:30  | 22:00 | Programmieren              | 270                    | 4,5                    |
+| 22.03.2025 | 14:30  | 23:00 | Programmieren              | 570                    | 9,5                    |
+| 23.03.2025 | 08:00  | 13:00 | Programmieren              | 300                    | 5                      |
+| 24.03.2025 | 18:30  | 22:00 | Programmieren              | 210                    | 3,5                    |
+| 25.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 25.03.2025 | 18:00  | 23:00 | Programmieren              | 300                    | 5                      |
+| 26.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 26.03.2025 | 18:00  | 23:00 | Programmieren              | 300                    | 5                      |
+| 27.03.2025 | 10:00  | 12:45 | Programmieren              | 165                    | 2,75                   |
+| 27.03.2025 | 19:00  | 23:59 | Programmieren              | 300                    | 5                      |
+| 28.03.2025 | 00:00  | 01:30 | Programmieren              | 90                     | 1,5                    |
+| 28.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 30.03.2025 | 18:30  | 23:30 | Programmieren              | 300                    | 5                      |
+| 02.04.2025 | 09:50  | 16:40 | Dokumentieren & ausdrucken | 350                    | 5,83                   |
+| 04.04.2025 | 12:20  | 15:50 | Präsentation               | 200                    | 3,33                   |
+| -          | -      | -     | **Gesamt**                 | **7805** min.          | **130,03** std.        |
 
 ### Rudigier Christian
 
-| Datum      | Beginn | Ende  | Art der Tätigkeit | Arbeitszeit/min | Arbeitszeit/h |
-| ---------- | ------ | ----- | ----------------- | --------------- | ------------- |
-| 20.03.2025 | 15:00  | 15:50 | Protokollieren    | 50              | 0,83          |
+| Datum      | Beginn | Ende  | Art der Tätigkeit          | Arbeitszeit in Minuten | Arbeitszeit in Stunden |
+| ---------- | ------ | ----- | -------------------------- | ---------------------- | ---------------------- |
+| 04.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 05.02.2025 | 09:50  | 12:20 | Projekt Planung            | 150                    | 2,5                    |
+| 07.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 18.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 19.02.2025 | 09:50  | 12:20 | Projekt Planung            | 150                    | 2,5                    |
+| 21.02.2025 | 12:20  | 15:50 | Projekt Planung            | 200                    | 3,33                   |
+| 25.02.2025 | 12:20  | 15:50 | Datenbank aufsetzen        | 200                    | 3,33                   |
+| 26.02.2025 | 09:50  | 12:20 | Datenbank aufsetzen        | 150                    | 2,5                    |
+| 28.02.2025 | 12:20  | 15:50 | Datenbank aufsetzen        | 200                    | 3,33                   |
+| 04.03.2025 | 12:20  | 15:50 | Programmieren starten      | 200                    | 3,33                   |
+| 05.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 07.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 11.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 12.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 12.03.2025 | 18:30  | 23:00 | Linux Server aufsetzen     | 330                    | 5,5                    |
+| 14.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 18.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 19.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 20.03.2025 | 18:30  | 22:00 | Programmieren              | 270                    | 4,5                    |
+| 21.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 21.03.2025 | 18:30  | 22:00 | Programmieren              | 270                    | 4,5                    |
+| 22.03.2025 | 14:30  | 23:00 | Programmieren              | 570                    | 9,5                    |
+| 23.03.2025 | 08:00  | 13:00 | Programmieren              | 300                    | 5                      |
+| 24.03.2025 | 18:30  | 22:00 | Programmieren              | 210                    | 3,5                    |
+| 25.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 25.03.2025 | 18:00  | 23:00 | Programmieren              | 300                    | 5                      |
+| 26.03.2025 | 09:50  | 12:20 | Programmieren              | 150                    | 2,5                    |
+| 26.03.2025 | 18:00  | 23:00 | Programmieren              | 300                    | 5                      |
+| 27.03.2025 | 10:00  | 12:45 | Programmieren              | 165                    | 2,75                   |
+| 27.03.2025 | 19:00  | 23:59 | Programmieren              | 300                    | 5                      |
+| 28.03.2025 | 00:00  | 01:30 | Programmieren              | 90                     | 1,5                    |
+| 28.03.2025 | 12:20  | 15:50 | Programmieren              | 200                    | 3,33                   |
+| 30.03.2025 | 18:30  | 23:30 | Programmieren              | 300                    | 5                      |
+| 02.04.2025 | 09:50  | 16:40 | Dokumentieren & ausdrucken | 350                    | 5,83                   |
+| 04.04.2025 | 12:20  | 15:50 | Präsentation               | 200                    | 3,33                   |
+| -          | -      | -     | **Gesamt**                 | **7805** min.          | **130,03** std.        |
 
 ## Preiskalkulation
 
@@ -78,8 +148,8 @@ Vorabkosten:
 &\text{Fertigungsmaterial:} && 946.41 \, € \\
 &\text{Fertigungslöhne/Monat:} && 3175 \, € \\
 &\text{Fertigungslöhne/Stunde:} && 19.03 \, € \\
-&\text{Fertigungslöhne/Woche:} && 19.03 \, € \times 9.16 = 174.32 \, € \\
-&\text{Fertigungslöhne/Gesamt:} && 174.32 \, € \times 8 = 1394.52 \, € \times 2 = 2789.04 \, €
+&\text{Fertigungslöhne/Woche:} && 19.03 \, € \times 9.16 = 309.31 \, € \\
+&\text{Fertigungslöhne/Gesamt:} && 19.03 \, € \times 130.03 = 2474.47 \, € \times 2 = 4948.94 \, €
 \end{aligned}
 ```
 
@@ -117,9 +187,16 @@ Vorabkosten:
 <!-- Erläutern Sie in Textform folgende Aspekte:
 
 - Welche Kunden sprechen Sie mit Ihrem Unternehmen an? Wer ist Ihre Zielgruppe?
+Unsere Zielgruppe besteht aus: Studierenden, Leute ohne Führerschein/Auto, Unternehmen welche den Co2 ausstoß vermindern wollen und ihre Mitarbeiter zu dieser WebApp aufzwingen.
+
 - Gibt es ähnliche Unternehmen am Markt? Ist der Markt hart umkämpft? Nennen Sie 2-3 Mitbewerber.
+BlaBlaCar, Domino Österreich
+
 - Bestehen vergleichbare Produkte am Markt?
+BlaBlaCar, Domino Österreich
+  
 - Vergleichen Sie die im Projekt errechneten Lohnkosten mit dem Kollektivvertrag Ihrer Branche. Berechnen Sie die Abweichung in %.
+
 - Hinterfragen Sie Ihren Preis kritisch. Sind Sie konkurrenzfähig? (Nehmen Sie Stellung und führen Sie mögliche Gründe für das Warum?/Warum nicht? an.) Vergleichen Sie den Preis Ihres Projektes mit ähnlichen Angeboten am Markt. Falls Sie keine Marktdaten eruieren können, nehmen Sie die Daten einer anderen Projektgruppe aus Ihrer Klasse oder fragen Sie eine Fachkraft in Ihrem Betrieb über die geschätzten Kosten für dieses Projekt. -->
 
 ## Schlussbemerkung
