@@ -1,0 +1,10 @@
+return {
+ ["enginebanner"]="This is LuaTeX, Version 1.23.1 (TeX Live 2026/dev)",
+ ["formatbanner"]="2025.04.01 12:45",
+ ["formatid"]=0,
+ ["functionality"]=7677,
+ ["luaformat"]=0,
+ ["luaversion"]=0x1.5333333333333p+2,
+ ["sourcefile"]="context.mkiv",
+ ["sourcehash"]="ab412926c9cdb8f13a5a6876d2969e7a",
+}

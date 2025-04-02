@@ -1,0 +1,25 @@
+return {
+ ["content"]={
+  ["files"]={
+   ["context.exe"]="bin",
+   ["context.lua"]="bin",
+   ["luametatex.exe"]="bin",
+   ["luatex.exe"]="bin",
+   ["mtxrun.exe"]="bin",
+   ["mtxrun.lua"]="bin",
+  },
+  ["metadata"]={
+   ["directories"]=1,
+   ["files"]=6,
+   ["path"]="selfautoparent:texmf-win64",
+   ["remappings"]=0,
+  },
+  ["remap"]={},
+ },
+ ["date"]="2025-04-02",
+ ["root"]="selfautoparent:texmf-win64",
+ ["time"]="23:07:59",
+ ["type"]="files",
+ ["uuid"]="eb7498ac-462b-93da-9650-e2287fe818bc",
+ ["version"]="1.100",
+}
