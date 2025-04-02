@@ -24,22 +24,22 @@
 
 **Projektziel:** Fahrgemeinschaftsapp
 
-| Teilziel                                  |                 Adaptierte Ziele per 27.03.2025                 |
-| ----------------------------------------- | :-------------------------------------------------------------: |
-| Chat-Funktion                             |                                                                 |
-| Karte                                     |                         Google Maps API                         |
-| Intelligente Pfadfindung der Reisetermine |                                                                 |
-| Designpatterns                            |                    Singleton Design Pattern                     |
-| Detailierte Benutzerprofile               |                                                                 |
-| MfA                                       |       User bekommt E-Mail mit 4-stelligen Code nach Login       |
-| Github Dokumentation                      |                   Wird mit Markdown umgesetzt                   |
-| Clouddienste                              |                                                                 |
-| E-Mail Versand                            | SMTP-Client im Backend versendet E-Mails zu bestimmten Aktionen |
-| Suche Filter                              |             Wird mit Views und im Frontend geregelt             |
-| Benutzerverwaltung                        |                                                                 |
-| Passagierformular                         |                                                                 |
-| Einladungen zu Reisetermine               |                                                                 |
-| Reisetermine                              |                                                                 |
+| Teilziel                                  |                                     Adaptierte Ziele per 27.03.2025                                      |
+| ----------------------------------------- | :------------------------------------------------------------------------------------------------------: |
+| Chat-Funktion                             | Wurde nicht umgesetzt, jedoch können sich Benutzer über Benachrichtigungen (E-Mail & Inbox) verständigen |
+| Karte                                     |                                             Google Maps API                                              |
+| Intelligente Pfadfindung der Reisetermine |                           Wurde aufgrund der hohen Komplexität nicht umgesetzt                           |
+| Designpatterns                            |                                         Singleton Design Pattern                                         |
+| Detailierte Benutzerprofile               |                            Benutzer Profil kann angezeigt und bewertet werden                            |
+| MfA                                       |                         Benutzer bekommt E-Mail mit 4-stelligen Code nach Login                          |
+| Github Dokumentation                      |                                       Wird mit Markdown umgesetzt                                        |
+| Clouddienste                              |                                Azure Database und VPS von IONOS umgesetzt                                |
+| E-Mail Versand                            |                     SMTP-Client im Backend versendet E-Mails zu bestimmten Aktionen                      |
+| Suche Filter                              |                                 Wird mit Views und im Frontend geregelt                                  |
+| Benutzerverwaltung                        |                               Benutzer kann sein Benutzerprofil bearbeiten                               |
+| Passagierformular                         |                   Passagier Formulare können erstellt werden und sind funktionstüchtig                   |
+| Einladungen zu Reisetermine               |                                  Einladungen und Anfragen funktionieren                                  |
+| Reisetermine                              |                    Piloten Formulare können erstellt werden und sind funktionstüchtig                    |
 
 ### **1.1 Chat-Funktion**
 
