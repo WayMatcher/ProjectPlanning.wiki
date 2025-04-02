@@ -1,25 +1,237 @@
-# [1.1.14] Datenbank Entitäten erstellen
+# **WayMatcher - Arbeitspaket-Spezifikation und Beschreibung**
+
+- [**WayMatcher - Arbeitspaket-Spezifikation und Beschreibung**](#waymatcher---arbeitspaket-spezifikation-und-beschreibung)
+  - [\[1.1.14\] Datenbank Entitäten erstellen](#1114-datenbank-entitäten-erstellen)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket)
+      - [**Zeitliche Planung**](#zeitliche-planung)
+      - [**Ressourcenplanung**](#ressourcenplanung)
+      - [**Ergebnisse**](#ergebnisse)
+      - [**Tätigkeiten**](#tätigkeiten)
+      - [**Voraussetzungen**](#voraussetzungen)
+  - [\[1.1.11\] Datenbank Dokumentation](#1111-datenbank-dokumentation)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-1)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-1)
+      - [**Zeitliche Planung**](#zeitliche-planung-1)
+      - [**Ressourcenplanung**](#ressourcenplanung-1)
+      - [**Ergebnisse**](#ergebnisse-1)
+      - [**Tätigkeiten**](#tätigkeiten-1)
+      - [**Voraussetzungen**](#voraussetzungen-1)
+  - [\[1.1.10\] Views \& Stored Procedures](#1110-views--stored-procedures)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-2)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-2)
+      - [**Zeitliche Planung**](#zeitliche-planung-2)
+      - [**Ressourcenplanung**](#ressourcenplanung-2)
+      - [**Ergebnisse**](#ergebnisse-2)
+      - [**Tätigkeiten**](#tätigkeiten-2)
+      - [**Voraussetzungen**](#voraussetzungen-2)
+  - [\[1.1.9\] Test-Data](#119-test-data)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-3)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-3)
+      - [**Zeitliche Planung**](#zeitliche-planung-3)
+      - [**Ressourcenplanung**](#ressourcenplanung-3)
+      - [**Ergebnisse**](#ergebnisse-3)
+      - [**Tätigkeiten**](#tätigkeiten-3)
+      - [**Voraussetzungen**](#voraussetzungen-3)
+  - [\[1.1.8\] ER-Diagram](#118-er-diagram)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-4)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-4)
+      - [**Zeitliche Planung**](#zeitliche-planung-4)
+      - [**Ressourcenplanung**](#ressourcenplanung-4)
+      - [**Ergebnisse**](#ergebnisse-4)
+      - [**Tätigkeiten**](#tätigkeiten-4)
+      - [**Voraussetzungen**](#voraussetzungen-4)
+  - [\[1.1.7\] Azure Database Setup](#117-azure-database-setup)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-5)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-5)
+      - [**Zeitliche Planung**](#zeitliche-planung-5)
+      - [**Ressourcenplanung**](#ressourcenplanung-5)
+      - [**Ergebnisse**](#ergebnisse-5)
+      - [**Tätigkeiten**](#tätigkeiten-5)
+      - [**Voraussetzungen**](#voraussetzungen-5)
+  - [\[1.2.7\] Linux Server Setup](#127-linux-server-setup)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-6)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-6)
+      - [**Zeitliche Planung**](#zeitliche-planung-6)
+      - [**Ressourcenplanung**](#ressourcenplanung-6)
+      - [**Ergebnisse**](#ergebnisse-6)
+      - [**Tätigkeiten**](#tätigkeiten-6)
+      - [**Voraussetzungen**](#voraussetzungen-6)
+  - [\[1.2.5\] API-Interface](#125-api-interface)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-7)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-7)
+      - [**Zeitliche Planung**](#zeitliche-planung-7)
+      - [**Ressourcenplanung**](#ressourcenplanung-7)
+      - [**Ergebnisse**](#ergebnisse-7)
+      - [**Tätigkeiten**](#tätigkeiten-7)
+      - [**Voraussetzungen**](#voraussetzungen-7)
+  - [\[1.2.3\] User-Service](#123-user-service)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-8)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-8)
+      - [**Zeitliche Planung**](#zeitliche-planung-8)
+      - [**Ressourcenplanung**](#ressourcenplanung-8)
+      - [**Ergebnisse**](#ergebnisse-8)
+      - [**Tätigkeiten**](#tätigkeiten-8)
+      - [**Voraussetzungen**](#voraussetzungen-8)
+  - [\[1.2.4\] Event-Service](#124-event-service)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-9)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-9)
+      - [**Zeitliche Planung**](#zeitliche-planung-9)
+      - [**Ressourcenplanung**](#ressourcenplanung-9)
+      - [**Ergebnisse**](#ergebnisse-9)
+      - [**Tätigkeiten**](#tätigkeiten-9)
+      - [**Voraussetzungen**](#voraussetzungen-9)
+  - [\[1.2.2\] E-Mail-Service](#122-e-mail-service)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-10)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-10)
+      - [**Zeitliche Planung**](#zeitliche-planung-10)
+      - [**Ressourcenplanung**](#ressourcenplanung-10)
+      - [**Ergebnisse**](#ergebnisse-10)
+      - [**Tätigkeiten**](#tätigkeiten-10)
+      - [**Voraussetzungen**](#voraussetzungen-10)
+  - [\[1.2.6\] IDE-Setup](#126-ide-setup)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-11)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-11)
+      - [**Zeitliche Planung**](#zeitliche-planung-11)
+      - [**Ressourcenplanung**](#ressourcenplanung-11)
+      - [**Ergebnisse**](#ergebnisse-11)
+      - [**Tätigkeiten**](#tätigkeiten-11)
+      - [**Voraussetzungen**](#voraussetzungen-11)
+  - [\[1.2.1\] Database-Service](#121-database-service)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-12)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-12)
+      - [**Zeitliche Planung**](#zeitliche-planung-12)
+      - [**Ressourcenplanung**](#ressourcenplanung-12)
+      - [**Ergebnisse**](#ergebnisse-12)
+      - [**Tätigkeiten**](#tätigkeiten-12)
+      - [**Voraussetzungen**](#voraussetzungen-12)
+  - [\[1.3.3\] Event-Page](#133-event-page)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-13)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-13)
+      - [**Zeitliche Planung**](#zeitliche-planung-13)
+      - [**Ressourcenplanung**](#ressourcenplanung-13)
+      - [**Ergebnisse**](#ergebnisse-13)
+      - [**Tätigkeiten**](#tätigkeiten-13)
+      - [**Voraussetzungen**](#voraussetzungen-13)
+  - [\[1.3.7\] Search](#137-search)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-14)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-14)
+      - [**Zeitliche Planung**](#zeitliche-planung-14)
+      - [**Ressourcenplanung**](#ressourcenplanung-14)
+      - [**Ergebnisse**](#ergebnisse-14)
+      - [**Tätigkeiten**](#tätigkeiten-14)
+      - [**Voraussetzungen**](#voraussetzungen-14)
+  - [\[1.3.9\] Linux Server Setup Frontend](#139-linux-server-setup-frontend)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-15)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-15)
+      - [**Zeitliche Planung**](#zeitliche-planung-15)
+      - [**Ressourcenplanung**](#ressourcenplanung-15)
+      - [**Ergebnisse**](#ergebnisse-15)
+      - [**Tätigkeiten**](#tätigkeiten-15)
+      - [**Voraussetzungen**](#voraussetzungen-15)
+  - [\[1.3.8\] IDE Setup](#138-ide-setup)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-16)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-16)
+      - [**Zeitliche Planung**](#zeitliche-planung-16)
+      - [**Ressourcenplanung**](#ressourcenplanung-16)
+      - [**Ergebnisse**](#ergebnisse-16)
+      - [**Tätigkeiten**](#tätigkeiten-16)
+      - [**Voraussetzungen**](#voraussetzungen-16)
+  - [\[1.3.6\] Landing-Page](#136-landing-page)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-17)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-17)
+      - [**Zeitliche Planung**](#zeitliche-planung-17)
+      - [**Ressourcenplanung**](#ressourcenplanung-17)
+      - [**Ergebnisse**](#ergebnisse-17)
+      - [**Tätigkeiten**](#tätigkeiten-17)
+      - [**Voraussetzungen**](#voraussetzungen-17)
+  - [\[1.3.5\] Messages/Notifications](#135-messagesnotifications)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-18)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-18)
+      - [**Zeitliche Planung**](#zeitliche-planung-18)
+      - [**Ressourcenplanung**](#ressourcenplanung-18)
+      - [**Ergebnisse**](#ergebnisse-18)
+      - [**Tätigkeiten**](#tätigkeiten-18)
+      - [**Voraussetzungen**](#voraussetzungen-18)
+  - [\[1.3.4\] Map-View](#134-map-view)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-19)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-19)
+      - [**Zeitliche Planung**](#zeitliche-planung-19)
+      - [**Ressourcenplanung**](#ressourcenplanung-19)
+      - [**Ergebnisse**](#ergebnisse-19)
+      - [**Tätigkeiten**](#tätigkeiten-19)
+      - [**Voraussetzungen**](#voraussetzungen-19)
+  - [\[1.3.2\] Event-Planning](#132-event-planning)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-20)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-20)
+      - [**Zeitliche Planung**](#zeitliche-planung-20)
+      - [**Ressourcenplanung**](#ressourcenplanung-20)
+      - [**Ergebnisse**](#ergebnisse-20)
+      - [**Tätigkeiten**](#tätigkeiten-20)
+      - [**Voraussetzungen**](#voraussetzungen-20)
+  - [\[1.3.1\] User-Management](#131-user-management)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-21)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-21)
+      - [**Zeitliche Planung**](#zeitliche-planung-21)
+      - [**Ressourcenplanung**](#ressourcenplanung-21)
+      - [**Ergebnisse**](#ergebnisse-21)
+      - [**Tätigkeiten**](#tätigkeiten-21)
+      - [**Voraussetzungen**](#voraussetzungen-21)
+  - [\[1.4.10\] Bedienungsanleitung](#1410-bedienungsanleitung)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-22)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-22)
+      - [**Zeitliche Planung**](#zeitliche-planung-22)
+      - [**Ressourcenplanung**](#ressourcenplanung-22)
+      - [**Ergebnisse**](#ergebnisse-22)
+      - [**Tätigkeiten**](#tätigkeiten-22)
+      - [**Voraussetzungen**](#voraussetzungen-22)
+  - [\[1.4.8\] Quellcodedokumentation](#148-quellcodedokumentation)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-23)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-23)
+      - [**Zeitliche Planung**](#zeitliche-planung-23)
+      - [**Ressourcenplanung**](#ressourcenplanung-23)
+      - [**Ergebnisse**](#ergebnisse-23)
+      - [**Tätigkeiten**](#tätigkeiten-23)
+      - [**Voraussetzungen**](#voraussetzungen-23)
+  - [\[1.4.7\] Technische Dokumentation](#147-technische-dokumentation)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-24)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-24)
+      - [**Zeitliche Planung**](#zeitliche-planung-24)
+      - [**Ressourcenplanung**](#ressourcenplanung-24)
+      - [**Ergebnisse**](#ergebnisse-24)
+      - [**Tätigkeiten**](#tätigkeiten-24)
+  - [\[1.4.1\] Projekthandbuch](#141-projekthandbuch)
+    - [**Arbeitspaket-Titel:**](#arbeitspaket-titel-25)
+    - [**Verantwortlich für das Arbeitspaket:**](#verantwortlich-für-das-arbeitspaket-25)
+      - [**Zeitliche Planung**](#zeitliche-planung-25)
+      - [**Ressourcenplanung**](#ressourcenplanung-25)
+      - [**Ergebnisse**](#ergebnisse-25)
+      - [**Tätigkeiten**](#tätigkeiten-25)
+      - [**Voraussetzungen**](#voraussetzungen-24)
+
+
+## [1.1.14] Datenbank Entitäten erstellen
 
 Alle Datenbank Entitäten erstellen
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.1.14] Datenbank Entitäten erstellen
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 24.02.2025
 - **Ende (Datum):** 28.02.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -28,17 +240,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Am Ende dieses Arbeitspaketes soll eine Datenbank mit sämtlichen Entitäten, Beziehungen und Attributen erstellt sein.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Erstelle alle Datenbank Tabellen mit deren Attributen
 - #1  
@@ -50,7 +262,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -60,29 +272,29 @@ Rudigier Christian
 
 ---
 
-# [1.1.11] Datenbank Dokumentation
+## [1.1.11] Datenbank Dokumentation
 
 
 
 Die Datenbankdokumentation findet im [Database Repository](https://github.com/WayMatcher/Database) statt.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 [1.1.11] Datenbank Dokumentation
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -91,17 +303,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Das Ziel ist eine umfassende Dokumentation unserer Datenbank.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Es sollten alle Beziehungen, Tabellen und Attribute aufgelistet und erklärt werden.
 - Wir verwenden die [Wiki Funktion von GitHub](https://github.com/WayMatcher/Database/wiki)
@@ -109,7 +321,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -119,30 +331,30 @@ Rudigier Christian
 
 ---
 
-# [1.1.10] Views & Stored Procedures
+## [1.1.10] Views & Stored Procedures
 
 
 
 Wir müssen für das Minium der Anforderungen Views, Stored Procedures und Funktionen in der Datenbank anlegen.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.1.10] Views & Stored Procedures
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -150,23 +362,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Es sollten Views & Stored Procedures erstellt worden sein, welche dann für das Backend eingesetzt werden können.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 - Erstelle Views und Stored Procedures für benötigte Backend abfragen.
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -176,30 +388,30 @@ Rudigier Christian
 
 ---
 
-# [1.1.9] Test-Data
+## [1.1.9] Test-Data
 
 
 
 Wir müssen Test-Daten erstellen um unsere Applikation während dem Entwickeln testen zu können
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.1.9] Test-Data
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 24.02.2025
 - **Ende (Datum):** 28.02.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -207,23 +419,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Es sollten Testdaten in jeder Tabelle der Datenbank stehen.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 - Mithilfe eines LLM werden Testdaten generiert
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -233,30 +445,30 @@ Rudigier Christian
 
 ---
 
-# [1.1.8] ER-Diagram
+## [1.1.8] ER-Diagram
 
 
 
 Wir erstellen ein ER-Digramm, welches alle Entitäten und deren Relationen beschreibt.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.1.8] ER-Diagram
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 24.02.2025
 - **Ende (Datum):** 28.02.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -265,23 +477,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Wir wollen ein ER-Diagramm erstellen welches am Ende die 2. Normalform einsetzt, wobei auch Instanzen der 3. Normalform gegeben werden soll.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Eine Draw.io Datei erstellen mit allen benötigten Tabellen, samt Attribute und Relationen.
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -291,30 +503,30 @@ Rudigier Christian
 
 ---
 
-# [1.1.7] Azure Database Setup
+## [1.1.7] Azure Database Setup
 
 
 
 In diesem Arbeitspaket werden wir das Datenbank-Management-System aufsetzen.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.1.7] Azure Database Setup
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 24.02.2025
 - **Ende (Datum):** 28.02.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -323,23 +535,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Am Ende dieses Arbeitspaketes soll eine Datenbank, bereit für das Erstellen von Tabellen sein.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 - Eine Azure Datenbank erstellen, indem man auf Azure eine neue Datenbank anlegt.
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -350,30 +562,30 @@ Rudigier Christian
 ---
 
 
-# [1.2.7] Linux Server Setup
+## [1.2.7] Linux Server Setup
 
 
 
 Linux Server wird auf der Cloud aufgesetzt, um das ganze Backend zu hosten.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.7] Linux Server Setup
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 10.03.2025
 - **Ende (Datum):** 14.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -381,23 +593,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist ein funktionstüchtiger Linux Server welcher auf einem Cloud Service läuft und unser Backend ausführen kann.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Es soll ein Linux Server erstellt werden welcher auf der Cloud läuft
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -407,30 +619,30 @@ Rudigier Christian
 
 ---
 
-# [1.2.5] API-Interface
+## [1.2.5] API-Interface
 
 
 
 Für die Anbindung des Frontends soll ein API-Interface entwickelt werden. Dieses ermöglicht eine strukturierte Kommunikation und stellt alle erforderlichen Endpunkte zur Verfügung.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.5] API-Interface
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 10.03.2025
 - **Ende (Datum):** 14.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -438,17 +650,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist es das Frontend mit dem Backend zu erreichen.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 - Es muss eine API erstellt werden, welche alle nötigen Methoden aus dem Backend zum Frontend projiziert.
   - Entwicklung einer REST API.
@@ -457,7 +669,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -467,30 +679,30 @@ Rudigier Christian
 
 ---
 
-# [1.2.3] User-Service
+## [1.2.3] User-Service
 
 
 
 Erstelle einen User-Service welcher alle Aktionen eines Users behandelt.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.1] Database-Service
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -498,17 +710,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist es den User über Funktionen zu erstellen, bearbeiten und löschen können.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Es sollten folgende Methoden erstellt werden:
   - Verwaltung von CRUD Aufrufen #1 
@@ -518,7 +730,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -528,30 +740,30 @@ Rudigier Christian
 
 ---
 
-# [1.2.4] Event-Service
+## [1.2.4] Event-Service
 
 
 
 Erstelle einen Event Service welcher ein Event erstellen kann, Distanz, Treibstoffverbrauch und Zeit ausrechnet.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.1] Database-Service
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 10.03.2025
 - **Ende (Datum):** 14.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -559,17 +771,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist es einen Service zu besitzen welcher alle nötigen Event Methoden beinhaltet.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Es sollten folgende Methoden erstellt werden:
   - CalculateDistanz: rechnet die Distanz der Strecke mit allen Zwischenstopps aus.
@@ -581,7 +793,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -591,30 +803,30 @@ Rudigier Christian
 
 ---
  
-# [1.2.2] E-Mail-Service
+## [1.2.2] E-Mail-Service
 
 
 
 Ein Service zur Anbindung an einen E-Mail-Server, um automatisierte E-Mails zu versenden.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.2] E-Mail-Service
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -622,17 +834,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist ein Service, um E-Mails versenden zu können.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 - E-Mail Server erstellt werden (smpt)
 - E-Mail Objekt erstellen
@@ -641,7 +853,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -651,30 +863,30 @@ Rudigier Christian
 
 ---
 
-# [1.2.6] IDE-Setup
+## [1.2.6] IDE-Setup
 
 
 
 Erstellen eines Visual Studio Projektes mit allen benötigten Ressourcen.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.6] IDE-Setup
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -682,27 +894,27 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist, eine Entwicklungsumgebung, mit welcher wir dann den Backend Code schreiben können.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Es werden folgende Sachen benötigt:
   - Visual Studio 2022 (Sprachpaket Englisch)
-  - Sprache: C# .net 9
+  - Sprache: Cƒ .net 9
   - asp.net Projekt
 - Es wird ein Admin benötigt, um diese Sachen zu installieren. 
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -712,30 +924,30 @@ Rudigier Christian
 
 ---
  
-# [1.2.1] Database-Service
+## [1.2.1] Database-Service
 
 
 
 Erstelle einen Datenbanken Service welche Entity Framework nutzt, um auf die Datenbank zu gelangen und Daten zu bearbeiten.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.2.1] Database-Service
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**  
+#### **Zeitliche Planung**  
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**  
+#### **Ressourcenplanung**  
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -743,17 +955,17 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
-#### **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
+Œ **(Was genau soll bei diesem Arbeitspaket herauskommen?)**
 
 - Ziel ist die Entwicklung eines Service, der sämtliche CRUD-Operationen auf die Attribute der Datenbank ausführen kann.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
-#### **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
+Œ **(Was genau muss bei diesem Arbeitspaket unternommen werden? Welche Prozessschnittstellen müssen berücksichtigt werden? Verbindung(en) zu anderen APs, Personen, Projekten?)**
 
 -  Es sollten Methoden erstellt werden, welche mithilfe des EntityFrameworks, die Daten auf der Datenbank bearbeiten können.
 - CRUD-Operations: 
@@ -765,7 +977,7 @@ Rudigier Christian
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 **(Welche AP müssen abgeschlossen sein? Welche AP folgen? Welche Ressourcen benötigen wir?)**  
 
@@ -775,31 +987,31 @@ Rudigier Christian
 
 ---
 
-# [1.3.3] Event-Page
+## [1.3.3] Event-Page
 
 
 
 Die Event-Page soll eine Suche und Filter beinhalten sowie alle oder gefilterte Events anzeigen.
 Auf diese Events soll man klicken können damit man sie öffnet.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.3] Event-Page
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 17.03.2025
 - **Ende (Datum):** 21.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -807,25 +1019,25 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Eine Event-Seite welche eine Suche und Filter beinhaltet sowie alle oder gefilterte Events anzeigt.
 Auf diese Events soll man klicken können damit man sie öffnet.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 - Neue Seite für Events erstellen
 - Suche und Filter auf der Events Seite integrieren
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Die Website Basis muss existieren, damit man die Event-Seite erstellen zu können.
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - #1
 - #2
@@ -833,30 +1045,30 @@ Die Website Basis muss existieren, damit man die Event-Seite erstellen zu könne
 - WayMatcher/Backend#1
 - WayMatcher/Database#12
 
-# [1.3.7] Search
+## [1.3.7] Search
 
 
 
 Dieses Arbeitspaket ist für die Suche im Frontend
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.7] Search
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 17.03.2025
 - **Ende (Datum):** 21.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -864,54 +1076,54 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Eine Suche, welche Filtermöglichkeiten beinhaltet im Frontend.
 Diese Suche soll dem User es ermöglichen Events nach bestimmten Kriterieren zu suchen
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 - Suche im Frontend erstellen
 - Filter im Frontend erstellen
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 - Suche/Filter im Backend abfragbar
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - WayMatcher/Database#10
 - #13 
 - #1 
 
-# [1.3.9] Linux Server Setup Frontend
+## [1.3.9] Linux Server Setup Frontend
 
 
 
 In diesem Arbeitspaket soll der Linux Server so aufgesetzt werden, dass er das Frontend laufen lassen kann.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.9] Linux Server Setup Frontend
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 10.03.2025
 - **Ende (Datum):** 14.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -919,14 +1131,14 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ein funktionierender Webserver via NodeJS für ReactJS.
 Evtl. gestützt durch [PM2](https://pm2.io/)
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 - NodeJS installieren
 - Prod. Repository auf Server klonen
@@ -935,39 +1147,39 @@ Evtl. gestützt durch [PM2](https://pm2.io/)
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Dafür muss ein Linux Server bereits existieren (vermutlich über VPS Ionos Cloud)
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 Parallel:
 - WayMatcher/Backend#25
 
-# [1.3.8] IDE Setup
+## [1.3.8] IDE Setup
 
 
 
 In diesem Arbeitspaket geht es darum, die IDE für das Frontend zu initialisieren.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.8] IDE Setup
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 25.02.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -975,13 +1187,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Es soll möglich sein, dass sich jeder Contributer die IDE (VS Code) genau gleich aufsetzen kann und damit mit einem Clone sich das Frontend selbst bauen kann.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 - VS Code installieren
 - NodeJS installieren/aktualisieren
@@ -995,40 +1207,40 @@ Es soll möglich sein, dass sich jeder Contributer die IDE (VS Code) genau gleic
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Keine
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 Nachfolgende:
 - #13
 - #14
 
-# [1.3.6] Landing-Page
+## [1.3.6] Landing-Page
 
 
 
 Hier soll eine Home-/Landing-Page erstellt werden, welche der User sieht, wenn er die Website initial öffnet.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.6] Landing-Page
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1037,13 +1249,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Wenn die URL aufgerufen wird (ohne Pfade o.ä.) soll die Startseite aufgerufen werden. Dabei soll man mit dem Namen der Applikation sowie auch dem Login/Registrierungs-Button begrüßt werden.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 - Ansprechende Homepage erstellen
 - Buttons für Login & Registrierung hinzufügen
@@ -1051,38 +1263,38 @@ Wenn die URL aufgerufen wird (ohne Pfade o.ä.) soll die Startseite aufgerufen w
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 - Ein Website-Grundgerüst
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - 
 
-# [1.3.5] Messages/Notifications
+## [1.3.5] Messages/Notifications
 
 
 
 Dieses Arbeitspaket ist für die Ansicht der Benachrichtigungen und Nachrichten.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.4] Messages/Notifications
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 24.03.2025
 - **Ende (Datum):** 28.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1090,13 +1302,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Es soll den Usern ermöglichen Benachrichtigungen in einer Art Inbox zu bekommen, sowie (optional) Chat-Nachrichten empfangen und versenden zu können.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Es soll ein Frontend erstellt werden um:
 - Usern zu ermöglichen, Benachrichtigungen zu bekommen #7
@@ -1106,11 +1318,11 @@ Es soll ein Frontend erstellt werden um:
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Dabei muss das Backend unterstützten, dass Benachrichtigen an Usern geschickt werden können.
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - WayMatcher/Database#8
 - WayMatcher/Database#12
@@ -1118,30 +1330,30 @@ Dabei muss das Backend unterstützten, dass Benachrichtigen an Usern geschickt w
 - WayMatcher/Backend#23
 - WayMatcher/Backend#24
 - WayMatcher/Backend#3
-# [1.3.4] Map-View
+## [1.3.4] Map-View
 
 
 
 Die Map-View ermöglicht das Einsehen von Start und evtl. Endort inkl. Route eines Events über eine Karte
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.4] Map-View
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 24.03.2025
 - **Ende (Datum):** 28.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1149,13 +1361,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ein Frontend um auf einer Karte die Route bzw. die Stopps anzuzeigen.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Es soll ein Frontend erstellt werden um:
 - Als User in seinem eigenen und in anderen Terminen die Stopps visuell sehen zu können
@@ -1163,11 +1375,11 @@ Es soll ein Frontend erstellt werden um:
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Hierfür müssen die Events im Backend und in der Datenbank vollständig implementiert sein und im Frontend die Termine sichtbar sein 
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - WayMatcher/Database#7
 - WayMatcher/Database#8
@@ -1176,30 +1388,30 @@ Hierfür müssen die Events im Backend und in der Datenbank vollständig impleme
 - WayMatcher/Backend#1
 - WayMatcher/Backend#22
 - WayMatcher/Backend#24
-# [1.3.2] Event-Planning
+## [1.3.2] Event-Planning
 
 
 
 Ein Frontend um Events planen und bearbeiten zu können.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.2] Event-Planning
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 10.03.2025
 - **Ende (Datum):** 14.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1207,13 +1419,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ein funktionelles und ansprechendes Frontend für die Event-Verwaltung (= Event-Planning)
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Es soll ein Frontend erstellt werden um:
 - Als User einen Termin (= Event) planen zu können
@@ -1223,11 +1435,11 @@ Es soll ein Frontend erstellt werden um:
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Die Datenbank für Events muss existieren und via dem Backend verfügbar sein.
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - WayMatcher/Database#7
 - WayMatcher/Database#8
@@ -1235,30 +1447,30 @@ Die Datenbank für Events muss existieren und via dem Backend verfügbar sein.
 - WayMatcher/Backend#22
 - WayMatcher/Backend#24
 - WayMatcher/Backend#3
-# [1.3.1] User-Management
+## [1.3.1] User-Management
 
 
 
 Ein Frontend für die User-Verwaltung
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.3.1] User-Management
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 03.03.2025
 - **Ende (Datum):** 07.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1266,13 +1478,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ein funktionelles und ansprechendes Frontend für die User-Verwaltung (= User-Management)
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Es soll ein Frontend erstellt werden um:
 - Als User einen neuen User anlegen zu können
@@ -1281,36 +1493,36 @@ Es soll ein Frontend erstellt werden um:
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Die Datenbank für die User muss existieren und via dem Backend verfügbar sein.
 Diese Arbeitspakete müssen davor erledigt sein:
 - WayMatcher/Database#1
 - WayMatcher/Backend#23
-# [1.4.10] Bedienungsanleitung
+## [1.4.10] Bedienungsanleitung
 
 
 
 Erstelle eine Bedienungsanleitung, welche das Projekt erklärt.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.4.10] Bedienungsanleitung
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 24.03.2025
 - **Ende (Datum):** 28.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1318,23 +1530,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ziel ist es dem Benutzer eine klare Übersicht auf das Programm zu geben, um somit mögliche Fragen zu klären.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Mithilfe einer Vorlage, Methoden und der Website wird diese Bedienungsanleitung erstellt
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 - Fertiges Programm
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - Vorausgehende Arbeitspakete: - 
 - Folgende Arbeitspakete: -
@@ -1342,30 +1554,30 @@ Mithilfe einer Vorlage, Methoden und der Website wird diese Bedienungsanleitung 
 
 
 
-# [1.4.8] Quellcodedokumentation
+## [1.4.8] Quellcodedokumentation
 
 
 
 Erstelle eine Quellcodedokumentation welche den ganzen Code erklärt.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.4.8] Quellcodedokumentation
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Rudigier Christian
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 24.03.2025
 - **Ende (Datum):** 28.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1373,23 +1585,23 @@ Rudigier Christian
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ziel ist es die Quellcode Methoden, verständlich und mit einfachen Wörtern zu erklären.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Mithilfe eines Tools 
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 - WayMatcher/Backend#24
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - Vorausgehende Arbeitspakete:  WayMatcher/Backend#24
 - Folgende Arbeitspakete: -
@@ -1397,30 +1609,30 @@ Mithilfe eines Tools
 
 
 
-# [1.4.7] Technische Dokumentation
+## [1.4.7] Technische Dokumentation
 
 
 
 Erstelle eine Technische Dokumentation mit allen nötigen Informationen.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.4.7] Technische Dokumentation
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 24.04.2025
 - **Ende (Datum):** 28.04.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1428,19 +1640,19 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Ziel ist es eine Übersicht über alle verwendeten Technologien zu bekommen.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 Mithilfe der vorgegebene Vorlage.
 
 ---
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 - Vorausgehende Arbeitspakete: - 
 - Folgende Arbeitspakete: -
@@ -1448,30 +1660,30 @@ Mithilfe der vorgegebene Vorlage.
 
 
 
-# [1.4.1] Projekthandbuch
+## [1.4.1] Projekthandbuch
 
 
 
 Durch dieses Arbeitspaket soll ein Projekthandbuch erstellt werden.
 
-## **Arbeitspaket-Titel:**
+### **Arbeitspaket-Titel:**
 
 [1.4.1] Projekthandbuch
 
-## **Verantwortlich für das Arbeitspaket:**
+### **Verantwortlich für das Arbeitspaket:**
 
 Wonnebauer Niklas
 
 ---
 
-### **Zeitliche Planung**
+#### **Zeitliche Planung**
 
 - **Beginn (Datum):** 03.02.2025
 - **Ende (Datum):** 28.03.2025
 
 ---
 
-### **Ressourcenplanung**
+#### **Ressourcenplanung**
 
 | **Durchführende(r)** | **Aufwand (P-Stunden/-Tage)** | **Kosten (€)** |
 | -------------------- | ----------------------------- | -------------- |
@@ -1480,13 +1692,13 @@ Wonnebauer Niklas
 
 ---
 
-### **Ergebnisse**
+#### **Ergebnisse**
 
 Durch dieses Arbeitspaket soll ein Projekthandbuch erstellt werden. Dieses Projekthandbuch soll die Projekt-Doku sowie eine Übersicht vom Projekt beinhalten.
 
 ---
 
-### **Tätigkeiten**
+#### **Tätigkeiten**
 
 - Projekthandbuch im [Wiki unter dem ProjectPlanning Repository](https://github.com/WayMatcher/ProjectPlanning/wiki) anlegen
 - Dokumentation führen
@@ -1500,11 +1712,11 @@ Es ist ein laufender Prozess in der Berufsschule
 
 ---
 
-### **Voraussetzungen**
+#### **Voraussetzungen**
 
 Das Lastenheft und Pflichtenheft wurde bereits erstellt
 
-#### Arbeitspakete
+Œ Arbeitspakete
 
 Nachfolgende
 - 1.4.12 Projektpräsentation
