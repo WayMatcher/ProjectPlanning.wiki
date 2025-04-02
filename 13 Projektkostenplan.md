@@ -4,13 +4,22 @@
   - [1. Kurzbeschreibung](#1-kurzbeschreibung)
   - [2. Komponentenliste](#2-komponentenliste)
   - [3. Screenshots](#3-screenshots)
+    - [Landing Page](#landing-page)
+    - [Login](#login)
+    - [Registrierung](#registrierung)
+    - ["Ways" Seite](#ways-seite)
+    - ["Way" Detailsseite](#way-detailsseite)
+    - [Neuer "Way" Seite](#neuer-way-seite)
   - [4. Arbeitszeitaufzeichnung](#4-arbeitszeitaufzeichnung)
-    - [Wonnebauer Niklas](#wonnebauer-niklas)
-    - [Rudigier Christian](#rudigier-christian)
+    - [Teammitglied: Wonnebauer Niklas](#teammitglied-wonnebauer-niklas)
+    - [Teammitglied: Rudigier Christian](#teammitglied-rudigier-christian)
   - [Preiskalkulation](#preiskalkulation)
   - [Angebot an Kunde](#angebot-an-kunde)
   - [Rechnung an Kunde](#rechnung-an-kunde)
   - [Zusatz: Marktanalyse](#zusatz-marktanalyse)
+    - [Zielgruppe](#zielgruppe)
+    - [Marktumfeld](#marktumfeld)
+    - [Preiskonkurrenz](#preiskonkurrenz)
   - [Schlussbemerkung](#schlussbemerkung)
 
 ---
@@ -26,27 +35,63 @@ Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Untern
 
 | Position | Anzahl (Stk./m) | Artikelbezeichnung                                             | Artikelnummer/-URL                                                      | Lieferant             | Stück-Einkaufs- preis exkl. USt. |
 | -------: | --------------: | -------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------- | -------------------------------: |
-|        1 |          1 Stk. | Software (WayMatcher)                                          | <https://waymatcher.hobedere.com/>                                      | WayMatcher            |                                ? |
-|        2 |       monatlich | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | <https://azure.microsoft.com/en-us/pricing/calculator/>                 | MICROSOFT CORPORATION |                          140,08€ |
-|        3 |       monatlich | Cloudflare (Business)                                          | <https://www.cloudflare.com/plans/application-services/>                | Cloudflare            |                          200,00€ |
-|        4 |       monatlich | Visual Studio Lizenz (Enterprise monthly)                      | <https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions> | MICROSOFT CORPORATION |                          500,00€ |
-|        5 |       monatlich | GitHub Copilot (Business)                                      | <https://github.com/features/copilot/plans>                             | MICROSOFT CORPORATION |                           38,00€ |
-|        6 |       monatlich | Postman Lizenz (Basic)                                         | <https://www.postman.com/pricing/>                                      | Postman, Inc.         |                           28,00€ |
-|        7 |       monatlich | Server (IaaS)                                                  | <https://www.ionos.at/server/vps#packages>                              | IONOS SE              |                           40,33€ |
+|        1 |          1 Stk. | Software (WayMatcher)                                          | <https://waymatcher.hobedere.com/>                                      | WayMatcher            |  (260,06 Std. x 19,03) 4948,94 € |
+|        2 |       monatlich | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | <https://azure.microsoft.com/en-us/pricing/calculator/>                 | MICROSOFT CORPORATION |                         140,08 € |
+|        3 |       monatlich | Cloudflare (Business)                                          | <https://www.cloudflare.com/plans/application-services/>                | Cloudflare            |                         200,00 € |
+|        4 |       monatlich | Visual Studio Lizenz (Enterprise monthly)                      | <https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions> | MICROSOFT CORPORATION |                         500,00 € |
+|        5 |       monatlich | GitHub Copilot (Business)                                      | <https://github.com/features/copilot/plans>                             | MICROSOFT CORPORATION |                          38,00 € |
+|        6 |       monatlich | Postman Lizenz (Basic)                                         | <https://www.postman.com/pricing/>                                      | Postman, Inc.         |                          28,00 € |
+|        7 |       monatlich | Server (IaaS)                                                  | <https://www.ionos.at/server/vps#packages>                              | IONOS SE              |                          40,33 € |
+|        8 |            2 PT | Installations-Kosten                                           | <https://waymatcher.hobedere.com/>                                      | WayMatcher            |    (2 PT x 7,7 x 19,03) 290,00 € |
+|        - |               - | Gesamt                                                         | -                                                                       | -                     |                    **6185,35 €** |
 
-<!-- **Vorabkosten (Entwicklungskosten):** 3000 € *einmalig*   -->
-**Gesamtsumme:** 946,41 € *monatlich*
+**Initiale Kosten**: 6185,35 €
+**Laufende (monatliche) Kosten**: 946,41 €
 
 ## 3. Screenshots
 
 <!-- Sechs Fotos bzw. Screenshots geben einen guten Überblick zur Entstehung des Projektes. Der Projektverlauf ist in Textform zu beschreiben (zu jedem Bild 3-5 ganze Sätze). Die Arbeitsschritte sind für Laien verständlich darzustellen. --->
-![Landing-Page Screenshot](images/Screenshot-Landing-Page.png)
+### Landing Page
+
+Die Landing Page ist die Seite, welche aufgerufen wird, wenn man die Haupt-URL öffnet.
+
+![Landing-Page Screenshot](images/landing-page-screenshot.png)
+
+Von dort kann der User sich einloggen oder registrieren:
+
+### Login
+
+Hier kann man sich mit einem existierenden User anmelden, damit man danach auf Funktionen zugreifen kann, welche einen eingeloggten Benutzer benötigen.
+![Login Page](images/login-page.png)
+
+### Registrierung
+
+Diese Seite dient zur Erstellung eines neuen User-Accounts. Mit diesem erstellen User kann man sich dann daraufhin anmelden:
+![Register Page](images/register-page.png)
+
+### "Ways" Seite
+
+Auf dieser Seite sieht man alle Fahrgemeinschaften aka. "Ways" welche es aktuell gibt inkl. Filtermöglichkeiten:
+![Events Page](images/events-page.png)
+
+### "Way" Detailsseite
+
+Unter den Details eines "Ways" gibt es alle Infos (oder Details) zu einem Way, welche ihn beschreiben.
+![Event Details](images/event-details-page.png)
+![Owner Event Details](images/owner-event-details-page.png)
+
+Wenn man angemeldet ist und einem das Event gehört, sieht diese Ansicht etwas anders aus und man kann es bearbeiten.
+
+### Neuer "Way" Seite
+
+Hier kann man neue "Ways" erstellen. Dabei muss man "Stops" definieren, welche dann in den Event-Details angezeigt werden.
+![Neuer Way](images/new-way-page.png)
 
 ## 4. Arbeitszeitaufzeichnung
 
 <!-- Die Arbeitsaufzeichnung ist die Grundlage für die Kalkulation der Lohneinzelkosten. Aufgezeichnet wird pro Teammitglied: -->
 
-### Wonnebauer Niklas
+### Teammitglied: Wonnebauer Niklas
 
 | Datum      | Beginn | Ende  | Art der Tätigkeit          | Arbeitszeit in Minuten | Arbeitszeit in Stunden |
 | ---------- | ------ | ----- | -------------------------- | ---------------------- | ---------------------- |
@@ -87,7 +132,7 @@ Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Untern
 | 04.04.2025 | 12:20  | 15:50 | Präsentation               | 200                    | 3,33                   |
 | -          | -      | -     | **Gesamt**                 | **7805** min.          | **130,03** std.        |
 
-### Rudigier Christian
+### Teammitglied: Rudigier Christian
 
 | Datum      | Beginn | Ende  | Art der Tätigkeit          | Arbeitszeit in Minuten | Arbeitszeit in Stunden |
 | ---------- | ------ | ----- | -------------------------- | ---------------------- | ---------------------- |
@@ -184,20 +229,23 @@ Vorabkosten:
 
 ## Zusatz: Marktanalyse
 
-<!-- Erläutern Sie in Textform folgende Aspekte:
+### Zielgruppe
 
-- Welche Kunden sprechen Sie mit Ihrem Unternehmen an? Wer ist Ihre Zielgruppe?
-Unsere Zielgruppe besteht aus: Studierenden, Leute ohne Führerschein/Auto, Unternehmen welche den Co2 ausstoß vermindern wollen und ihre Mitarbeiter zu dieser WebApp aufzwingen.
+Unsere App zuelt hauptsächlich Studenten und Personen ohne ein eigenes Auto oder Führerschein an.
+Auch Firmen sind eine Zielgruppe, wenn sie weniger CO2 ausstoßen möchten. Sie könnten die App nutzen, damit ihre Mitarbeiter zusammen fahren.
 
-- Gibt es ähnliche Unternehmen am Markt? Ist der Markt hart umkämpft? Nennen Sie 2-3 Mitbewerber.
-BlaBlaCar, Domino Österreich
+### Marktumfeld
 
-- Bestehen vergleichbare Produkte am Markt?
-BlaBlaCar, Domino Österreich
-  
-- Vergleichen Sie die im Projekt errechneten Lohnkosten mit dem Kollektivvertrag Ihrer Branche. Berechnen Sie die Abweichung in %.
+Es gibt in diesem Marktumfeld bereits Konkurrenz für die Privatperson.  
+Bekannte Konkurrenten sind zum Beispiel [BlaBlaCar](https://www.blablacar.de/) oder [Domino Österreich](https://domino-app.at/).
 
-- Hinterfragen Sie Ihren Preis kritisch. Sind Sie konkurrenzfähig? (Nehmen Sie Stellung und führen Sie mögliche Gründe für das Warum?/Warum nicht? an.) Vergleichen Sie den Preis Ihres Projektes mit ähnlichen Angeboten am Markt. Falls Sie keine Marktdaten eruieren können, nehmen Sie die Daten einer anderen Projektgruppe aus Ihrer Klasse oder fragen Sie eine Fachkraft in Ihrem Betrieb über die geschätzten Kosten für dieses Projekt. -->
+Jedoch gibt es für Unternehmen keine uns bekannte Alternativen.
+
+### Preiskonkurrenz
+
+Da es eine Anwendung spezifisch auf Firmen nicht existiert, gibt es keinen echten Preisvergleich.
+
+Die Fahrgemeinschafts-Apps im Privaten Bereich arbeiten auf einer "Free-to-Use" basis, und haben somit keine direkten Kosten für Kunden.
 
 ## Schlussbemerkung
 
