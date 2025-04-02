@@ -1,5 +1,7 @@
 # **WayMatcher - Home**
 
+[Link zum druckbaren Deckblatt](https://github.com/WayMatcher/ProjectPlanning/blob/main/DECKBLATT.pdf)
+
 - [**WayMatcher - Home**](#waymatcher---home)
   - [**1. Ziele:**](#1-ziele)
   - [**2. Features:**](#2-features)
