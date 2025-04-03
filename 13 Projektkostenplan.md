@@ -1,6 +1,26 @@
 # **WayMatcher - Projektkostenplan**
 
+- **Datum**: 03.04.2025
+- **Projektname**: WayMatcher
+- **Teammitglieder**: Christian Rudigier, Wonnebauer Niklas
+- **Klasse & Schuljahr**: 4Id 2025
+- **Berufsschule**: Landesberufsschule 4, Salzburg
+
+---
+
+![WayMatcher Logo](images/WayMatcher-Logo-Cropped.png)  
+**WayMatcher**  
+LBS 4  
+Schießstattstraße 4  
+5020 Salzburg  
+Österreich
+
+---
+
+## Inhaltsverzeichnis
+
 - [**WayMatcher - Projektkostenplan**](#waymatcher---projektkostenplan)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Kurzbeschreibung](#1-kurzbeschreibung)
   - [2. Komponentenliste](#2-komponentenliste)
   - [3. Screenshots](#3-screenshots)
@@ -19,6 +39,7 @@
   - [Zusatz: Marktanalyse](#zusatz-marktanalyse)
     - [Zielgruppe](#zielgruppe)
     - [Marktumfeld](#marktumfeld)
+    - [Lohnkosten vergleich mit unserer Branche](#lohnkosten-vergleich-mit-unserer-branche)
     - [Preiskonkurrenz](#preiskonkurrenz)
   - [Schlussbemerkung](#schlussbemerkung)
 
@@ -33,20 +54,17 @@ Die Software soll im regionalen Bereich (*öffentlich verfügbar*) und im Untern
 
 ## 2. Komponentenliste
 
-| Position | Anzahl (Stk./m) | Artikelbezeichnung                                             | Artikelnummer/-URL                                                      | Lieferant             | Stück-Einkaufs- preis exkl. USt. |
-| -------: | --------------: | -------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------- | -------------------------------: |
-|        1 |          1 Stk. | Software (WayMatcher)                                          | <https://waymatcher.hobedere.com/>                                      | WayMatcher            |  (260,06 Std. x 19,03) 4948,94 € |
-|        2 |       monatlich | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | <https://azure.microsoft.com/en-us/pricing/calculator/>                 | MICROSOFT CORPORATION |                         140,08 € |
-|        3 |       monatlich | Cloudflare (Business)                                          | <https://www.cloudflare.com/plans/application-services/>                | Cloudflare            |                         200,00 € |
-|        4 |       monatlich | Visual Studio Lizenz (Enterprise monthly)                      | <https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions> | MICROSOFT CORPORATION |                         500,00 € |
-|        5 |       monatlich | GitHub Copilot (Business)                                      | <https://github.com/features/copilot/plans>                             | MICROSOFT CORPORATION |                          38,00 € |
-|        6 |       monatlich | Postman Lizenz (Basic)                                         | <https://www.postman.com/pricing/>                                      | Postman, Inc.         |                          28,00 € |
-|        7 |       monatlich | Server (IaaS)                                                  | <https://www.ionos.at/server/vps#packages>                              | IONOS SE              |                          40,33 € |
-|        8 |            2 PT | Installations-Kosten                                           | <https://waymatcher.hobedere.com/>                                      | WayMatcher            |    (2 PT x 7,7 x 19,03) 290,00 € |
-|        - |               - | Gesamt                                                         | -                                                                       | -                     |                    **6185,35 €** |
+| Position | Anzahl (Stk./m) | Artikelbezeichnung                                             | Artikelnummer/-URL                                                    | Lieferant             | Stück-Einkaufs- preis exkl. USt. |
+| -------: | --------------: | -------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------- | -------------------------------: |
+|        1 |          1 Stk. | Software (WayMatcher)                                          | (03.04.2025) <https://waymatcher.hobedere.com/>                       | WayMatcher            | (260,06 Std. x 19,03) 4.948,94 € |
+|        2 |       monatlich | Azure Datenbank (1x Datenbank mit Storage, Backup und Service) | (03.04.2025) <https://azure.microsoft.com/en-us/pricing/calculator/>  | MICROSOFT CORPORATION |                         140,08 € |
+|        3 |       monatlich | Cloudflare (Business)                                          | (03.04.2025) <https://www.cloudflare.com/plans/application-services/> | Cloudflare            |                         200,00 € |
+|        4 |       monatlich | Server (IaaS)                                                  | (03.04.2025) <https://www.ionos.at/server/vps#packages>               | IONOS SE              |                          40,33 € |
+|        5 |            2 PT | Installations-Kosten                                           | (03.04.2025) <https://waymatcher.hobedere.com/>                       | WayMatcher            |    (2 PT x 7,7 x 19,03) 290,00 € |
+|        - |               - | Gesamt                                                         | -                                                                     | -                     |                   **5.619,35 €** |
 
-**Initiale Kosten**: 6185,35 €
-**Laufende (monatliche) Kosten**: 946,41 €
+**Initiale Kosten**: 5619,35 €  
+**Laufende (monatliche) Kosten**: 380,41 €
 
 ## 3. Screenshots
 
@@ -78,6 +96,8 @@ Auf dieser Seite sieht man alle Fahrgemeinschaften aka. "Ways" welche es aktuell
 
 Unter den Details eines "Ways" gibt es alle Infos (oder Details) zu einem Way, welche ihn beschreiben.
 ![Event Details](images/event-details-page.png)
+
+in Bearbeitung:
 ![Owner Event Details](images/owner-event-details-page.png)
 
 Wenn man angemeldet ist und einem das Event gehört, sieht diese Ansicht etwas anders aus und man kann es bearbeiten.
@@ -188,64 +208,76 @@ Gemeinkosten: Büro -->
 
 Vorabkosten:
 
-```math
+<!-- ```math
 \begin{aligned}
-&\text{Fertigungsmaterial:} && 946.41 \, € \\
+&\text{Fertigungsmaterial:} && 380.41 \, € \\
 &\text{Fertigungslöhne/Monat:} && 3175 \, € \\
 &\text{Fertigungslöhne/Stunde:} && 19.03 \, € \\
 &\text{Fertigungslöhne/Woche:} && 19.03 \, € \times 9.16 = 309.31 \, € \\
 &\text{Fertigungslöhne/Gesamt:} && 19.03 \, € \times 130.03 = 2474.47 \, € \times 2 = 4948.94 \, €
 \end{aligned}
-```
+``` -->
+
+![Berechnung AWL](images/berechnung-awl.png)
 
 |        | Differenzierende Zuschlagskalkulation |         Beträge |
 | :----: | ------------------------------------- | --------------: |
-|   +    | Fertigungsmaterial                    |        946,41 € |
-|  +14%  | Materialgemeinkosten                  |        132,50 € |
-|   =    | **Materialkosten**                    |  **1.078,91 €** |
-|   +    | Fertigungslöhne                       |  **2.789,04 €** |
-| + 124% | Fertigungsgemeinkosten                |      3.458,41 € |
-|   =    | **Herstellungskosten**                |  **7.326,36 €** |
-| + 54%  | Verwaltungs- und Vertriebskosten      |      3.956,23 € |
-|   =    | **Selbstkosten**                      | **11.282,59 €** |
-|  +30%  | Gewinnzuschlag                        |      3.384,78 € |
-|   =    | **Ergebnis**                          | **14.667,37 €** |
-|  +2%   | Skonto                                |        299,33 € |
-|   =    | **Ergebnis**                          | **14.966,70 €** |
-|  +20%  | Umsatzsteuer                          |      2.993,34 € |
-|   =    | **Gesamtkosten**                      | **17.960,04 €** |
+|   +    | Fertigungsmaterial                    |        380,41 € |
+|  +14%  | Materialgemeinkosten                  |         53,26 € |
+|   =    | **Materialkosten**                    |    **433,76 €** |
+|   +    | Fertigungslöhne                       |  **4.948,94 €** |
+| + 124% | Fertigungsgemeinkosten                |      6.136,69 € |
+|   =    | **Herstellungskosten**                | **11.519,39 €** |
+| + 54%  | Verwaltungs- und Vertriebskosten      |      6.220,47 € |
+|   =    | **Selbstkosten**                      | **17.739,86 €** |
+|  +30%  | Gewinnzuschlag                        |      5.321,96 € |
+|   =    | **Ergebnis**                          | **23.061,82 €** |
+|  +2%   | Skonto                                |        470,65 € |
+|   =    | **Ergebnis**                          | **23.532,47 €** |
+|  +20%  | Umsatzsteuer                          |      4.706,50 € |
+|   =    | **Gesamtkosten**                      | **28.238,97 €** |
 
 ## Angebot an Kunde
 
 <!-- Erstellen Sie ein verbindliches Angebot in Briefform mit Ihrem kalkulierten Preis auf € 10,00 gerundet. Erwähnen Sie darin auch, Zahlungsbedingungen sowie die Gültigkeitsdauer des Angebotes. -->
 
-*siehe [Angebot](https://github.com/WayMatcher/ProjectPlanning/blob/main/Angebot.md)*
+siehe separates "WayMatch - Angebot.pdf" Dokument
 
 ## Rechnung an Kunde
 
 <!-- Inklusive sämtlicher Rechnungsbestandteile laut Umsatzsteuer-Gesetz. Denken Sie auch an die Angabe einer realistischen Bankverbindung (IBAN, BIC). -->
 
-*siehe [Rechnung](https://github.com/WayMatcher/ProjectPlanning/blob/main/Rechnung.md)*
+siehe separates "Waymatcher - Rechnung.pdf" Dokument
 
 ## Zusatz: Marktanalyse
 
 ### Zielgruppe
 
 Unsere App zuelt hauptsächlich Studenten und Personen ohne ein eigenes Auto oder Führerschein an.
-Auch Firmen sind eine Zielgruppe, wenn sie weniger CO2 ausstoßen möchten. Sie könnten die App nutzen, damit ihre Mitarbeiter zusammen fahren.
+Auch Firmen sind eine Zielgruppe, wenn sie weniger CO2 ausstoßen möchten. Sie könnten die Web-App nutzen, damit ihre Mitarbeiter zusammen fahren.
 
 ### Marktumfeld
 
 Es gibt in diesem Marktumfeld bereits Konkurrenz für die Privatperson.  
 Bekannte Konkurrenten sind zum Beispiel [BlaBlaCar](https://www.blablacar.de/) oder [Domino Österreich](https://domino-app.at/).
 
-Jedoch gibt es für Unternehmen keine uns bekannte Alternativen.
+Jedoch gibt es für Unternehmen keine uns bekannte Konkurrenten.
+
+### Lohnkosten vergleich mit unserer Branche
+
+Als Basis verwenden wir den Metaller KV 2025 Verwendungsgruppe II Stufe 1: **2.151,81 €**  
+Der Mindesgehalt im IT-KV 2025 für die Einstiegsstufe ST1 beträgt: **3.175,00 €**
+
+Das beträgt eine Differenz von **32,23%**
 
 ### Preiskonkurrenz
 
-Da es eine Anwendung spezifisch auf Firmen nicht existiert, gibt es keinen echten Preisvergleich.
+Da es eine Anwendung spezifisch auf Firmen noch nicht existiert, gibt es keinen wirklich Preisvergleich.
 
 Die Fahrgemeinschafts-Apps im Privaten Bereich arbeiten auf einer "Free-to-Use" basis, und haben somit keine direkten Kosten für Kunden.
+
+Da ein einmaliges Investment von ca. 28 Tsd. € (unserer Meinung nach) für Unternehmen angemessener Preis ist, denken wir, dass wir damit auch konkurrenzfähig sind.  
+Jedoch kann es sein, dass die ca. 300 € monatlich zu wenig Vorteile für kleine Unternehmen bietet.
 
 ## Schlussbemerkung
 

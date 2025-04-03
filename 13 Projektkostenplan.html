@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>13 Projektkostenplan.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="waymatcher---projektkostenplan"><strong>WayMatcher - Projektkostenplan</strong></h1>
+<ul>
+<li><strong>Datum</strong>: 03.04.2025</li>
+<li><strong>Projektname</strong>: WayMatcher</li>
+<li><strong>Teammitglieder</strong>: Christian Rudigier, Wonnebauer Niklas</li>
+<li><strong>Klasse &amp; Schuljahr</strong>: 4Id 2025</li>
+<li><strong>Berufsschule</strong>: Landesberufsschule 4, Salzburg</li>
+</ul>
+<hr>
+<p><img src="images/WayMatcher-Logo-Cropped.png" alt="WayMatcher Logo"><br>
+<strong>WayMatcher</strong><br>
+LBS 4<br>
+Schießstattstraße 4<br>
+5020 Salzburg<br>
+Österreich</p>
+<hr>
+<h2 id="inhaltsverzeichnis">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#waymatcher---projektkostenplan"><strong>WayMatcher - Projektkostenplan</strong></a>
+<ul>
+<li><a href="#inhaltsverzeichnis">Inhaltsverzeichnis</a></li>
+<li><a href="#1-kurzbeschreibung">1. Kurzbeschreibung</a></li>
+<li><a href="#2-komponentenliste">2. Komponentenliste</a></li>
+<li><a href="#3-screenshots">3. Screenshots</a>
+<ul>
+<li><a href="#landing-page">Landing Page</a></li>
+<li><a href="#login">Login</a></li>
+<li><a href="#registrierung">Registrierung</a></li>
+<li><a href="#ways-seite">&quot;Ways&quot; Seite</a></li>
+<li><a href="#way-detailsseite">&quot;Way&quot; Detailsseite</a></li>
+<li><a href="#neuer-way-seite">Neuer &quot;Way&quot; Seite</a></li>
+</ul>
+</li>
+<li><a href="#4-arbeitszeitaufzeichnung">4. Arbeitszeitaufzeichnung</a>
+<ul>
+<li><a href="#teammitglied-wonnebauer-niklas">Teammitglied: Wonnebauer Niklas</a></li>
+<li><a href="#teammitglied-rudigier-christian">Teammitglied: Rudigier Christian</a></li>
+</ul>
+</li>
+<li><a href="#preiskalkulation">Preiskalkulation</a></li>
+<li><a href="#angebot-an-kunde">Angebot an Kunde</a></li>
+<li><a href="#rechnung-an-kunde">Rechnung an Kunde</a></li>
+<li><a href="#zusatz-marktanalyse">Zusatz: Marktanalyse</a>
+<ul>
+<li><a href="#zielgruppe">Zielgruppe</a></li>
+<li><a href="#marktumfeld">Marktumfeld</a></li>
+<li><a href="#lohnkosten-vergleich-mit-unserer-branche">Lohnkosten vergleich mit unserer Branche</a></li>
+<li><a href="#preiskonkurrenz">Preiskonkurrenz</a></li>
+</ul>
+</li>
+<li><a href="#schlussbemerkung">Schlussbemerkung</a></li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="1-kurzbeschreibung">1. Kurzbeschreibung</h2>
+<!-- Beschreiben Sie in einigen (maximal sechs) selbst verfassten aussagekräftigen Sätzen Ihr Projektvorhaben. Verwenden Sie die dafür geeigneten Fachausdrücke, achten Sie auf Verständlichkeit. - -->
+<p>Eine Web-App für die Planung von Fahrgemeinschaften, welche die Kommunikation und Organisation vereinfachen soll.<br>
+Die Software soll im regionalen Bereich (<em>öffentlich verfügbar</em>) und im Unternehmenskontext gemeinsam mit Arbeitskollegen (<em>für Unternehmen individualisiert</em>) verwendet werden können.</p>
+<h2 id="2-komponentenliste">2. Komponentenliste</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Position</th>
+<th style="text-align:right">Anzahl (Stk./m)</th>
+<th>Artikelbezeichnung</th>
+<th>Artikelnummer/-URL</th>
+<th>Lieferant</th>
+<th style="text-align:right">Stück-Einkaufs- preis exkl. USt.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1 Stk.</td>
+<td>Software (WayMatcher)</td>
+<td>(03.04.2025) <a href="https://waymatcher.hobedere.com/">https://waymatcher.hobedere.com/</a></td>
+<td>WayMatcher</td>
+<td style="text-align:right">(260,06 Std. x 19,03) 4.948,94 €</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">monatlich</td>
+<td>Azure Datenbank (1x Datenbank mit Storage, Backup und Service)</td>
+<td>(03.04.2025) <a href="https://azure.microsoft.com/en-us/pricing/calculator/">https://azure.microsoft.com/en-us/pricing/calculator/</a></td>
+<td>MICROSOFT CORPORATION</td>
+<td style="text-align:right">140,08 €</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">monatlich</td>
+<td>Cloudflare (Business)</td>
+<td>(03.04.2025) <a href="https://www.cloudflare.com/plans/application-services/">https://www.cloudflare.com/plans/application-services/</a></td>
+<td>Cloudflare</td>
+<td style="text-align:right">200,00 €</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">monatlich</td>
+<td>Server (IaaS)</td>
+<td>(03.04.2025) <a href="https://www.ionos.at/server/vps#packages">https://www.ionos.at/server/vps#packages</a></td>
+<td>IONOS SE</td>
+<td style="text-align:right">40,33 €</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">2 PT</td>
+<td>Installations-Kosten</td>
+<td>(03.04.2025) <a href="https://waymatcher.hobedere.com/">https://waymatcher.hobedere.com/</a></td>
+<td>WayMatcher</td>
+<td style="text-align:right">(2 PT x 7,7 x 19,03) 290,00 €</td>
+</tr>
+<tr>
+<td style="text-align:right">-</td>
+<td style="text-align:right">-</td>
+<td>Gesamt</td>
+<td>-</td>
+<td>-</td>
+<td style="text-align:right"><strong>5.619,35 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Initiale Kosten</strong>: 5619,35 €<br>
+<strong>Laufende (monatliche) Kosten</strong>: 380,41 €</p>
+<h2 id="3-screenshots">3. Screenshots</h2>
+<!-- Sechs Fotos bzw. Screenshots geben einen guten Überblick zur Entstehung des Projektes. Der Projektverlauf ist in Textform zu beschreiben (zu jedem Bild 3-5 ganze Sätze). Die Arbeitsschritte sind für Laien verständlich darzustellen. --->
+<h3 id="landing-page">Landing Page</h3>
+<p>Die Landing Page ist die Seite, welche aufgerufen wird, wenn man die Haupt-URL öffnet.</p>
+<p><img src="images/landing-page-screenshot.png" alt="Landing-Page Screenshot"></p>
+<p>Von dort kann der User sich einloggen oder registrieren:</p>
+<h3 id="login">Login</h3>
+<p>Hier kann man sich mit einem existierenden User anmelden, damit man danach auf Funktionen zugreifen kann, welche einen eingeloggten Benutzer benötigen.
+<img src="images/login-page.png" alt="Login Page"></p>
+<h3 id="registrierung">Registrierung</h3>
+<p>Diese Seite dient zur Erstellung eines neuen User-Accounts. Mit diesem erstellen User kann man sich dann daraufhin anmelden:
+<img src="images/register-page.png" alt="Register Page"></p>
+<h3 id="%22ways%22-seite">&quot;Ways&quot; Seite</h3>
+<p>Auf dieser Seite sieht man alle Fahrgemeinschaften aka. &quot;Ways&quot; welche es aktuell gibt inkl. Filtermöglichkeiten:
+<img src="images/events-page.png" alt="Events Page"></p>
+<h3 id="%22way%22-detailsseite">&quot;Way&quot; Detailsseite</h3>
+<p>Unter den Details eines &quot;Ways&quot; gibt es alle Infos (oder Details) zu einem Way, welche ihn beschreiben.
+<img src="images/event-details-page.png" alt="Event Details"></p>
+<p>in Bearbeitung:
+<img src="images/owner-event-details-page.png" alt="Owner Event Details"></p>
+<p>Wenn man angemeldet ist und einem das Event gehört, sieht diese Ansicht etwas anders aus und man kann es bearbeiten.</p>
+<h3 id="neuer-%22way%22-seite">Neuer &quot;Way&quot; Seite</h3>
+<p>Hier kann man neue &quot;Ways&quot; erstellen. Dabei muss man &quot;Stops&quot; definieren, welche dann in den Event-Details angezeigt werden.
+<img src="images/new-way-page.png" alt="Neuer Way"></p>
+<h2 id="4-arbeitszeitaufzeichnung">4. Arbeitszeitaufzeichnung</h2>
+<!-- Die Arbeitsaufzeichnung ist die Grundlage für die Kalkulation der Lohneinzelkosten. Aufgezeichnet wird pro Teammitglied: -->
+<h3 id="teammitglied-wonnebauer-niklas">Teammitglied: Wonnebauer Niklas</h3>
+<table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Beginn</th>
+<th>Ende</th>
+<th>Art der Tätigkeit</th>
+<th>Arbeitszeit in Minuten</th>
+<th>Arbeitszeit in Stunden</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>04.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>05.02.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Projekt Planung</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>07.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>18.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>19.02.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Projekt Planung</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>21.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>25.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Datenbank aufsetzen</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>26.02.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Datenbank aufsetzen</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>28.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Datenbank aufsetzen</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>04.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren starten</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>05.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>07.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>11.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>12.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>12.03.2025</td>
+<td>18:30</td>
+<td>23:00</td>
+<td>Linux Server aufsetzen</td>
+<td>330</td>
+<td>5,5</td>
+</tr>
+<tr>
+<td>14.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>18.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>19.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>20.03.2025</td>
+<td>18:30</td>
+<td>22:00</td>
+<td>Programmieren</td>
+<td>270</td>
+<td>4,5</td>
+</tr>
+<tr>
+<td>21.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>21.03.2025</td>
+<td>18:30</td>
+<td>22:00</td>
+<td>Programmieren</td>
+<td>270</td>
+<td>4,5</td>
+</tr>
+<tr>
+<td>22.03.2025</td>
+<td>14:30</td>
+<td>23:00</td>
+<td>Programmieren</td>
+<td>570</td>
+<td>9,5</td>
+</tr>
+<tr>
+<td>23.03.2025</td>
+<td>08:00</td>
+<td>13:00</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>24.03.2025</td>
+<td>18:30</td>
+<td>22:00</td>
+<td>Programmieren</td>
+<td>210</td>
+<td>3,5</td>
+</tr>
+<tr>
+<td>25.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>25.03.2025</td>
+<td>18:00</td>
+<td>23:00</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>26.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>26.03.2025</td>
+<td>18:00</td>
+<td>23:00</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>27.03.2025</td>
+<td>10:00</td>
+<td>12:45</td>
+<td>Programmieren</td>
+<td>165</td>
+<td>2,75</td>
+</tr>
+<tr>
+<td>27.03.2025</td>
+<td>19:00</td>
+<td>23:59</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>28.03.2025</td>
+<td>00:00</td>
+<td>01:30</td>
+<td>Programmieren</td>
+<td>90</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>28.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>30.03.2025</td>
+<td>18:30</td>
+<td>23:30</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>02.04.2025</td>
+<td>09:50</td>
+<td>16:40</td>
+<td>Dokumentieren &amp; ausdrucken</td>
+<td>350</td>
+<td>5,83</td>
+</tr>
+<tr>
+<td>04.04.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Präsentation</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><strong>Gesamt</strong></td>
+<td><strong>7805</strong> min.</td>
+<td><strong>130,03</strong> std.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="teammitglied-rudigier-christian">Teammitglied: Rudigier Christian</h3>
+<table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Beginn</th>
+<th>Ende</th>
+<th>Art der Tätigkeit</th>
+<th>Arbeitszeit in Minuten</th>
+<th>Arbeitszeit in Stunden</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>04.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>05.02.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Projekt Planung</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>07.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>18.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>19.02.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Projekt Planung</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>21.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Projekt Planung</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>25.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Datenbank aufsetzen</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>26.02.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Datenbank aufsetzen</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>28.02.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Datenbank aufsetzen</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>04.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren starten</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>05.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>07.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>11.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>12.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>12.03.2025</td>
+<td>18:30</td>
+<td>23:00</td>
+<td>Linux Server aufsetzen</td>
+<td>330</td>
+<td>5,5</td>
+</tr>
+<tr>
+<td>14.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>18.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>19.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>20.03.2025</td>
+<td>18:30</td>
+<td>22:00</td>
+<td>Programmieren</td>
+<td>270</td>
+<td>4,5</td>
+</tr>
+<tr>
+<td>21.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>21.03.2025</td>
+<td>18:30</td>
+<td>22:00</td>
+<td>Programmieren</td>
+<td>270</td>
+<td>4,5</td>
+</tr>
+<tr>
+<td>22.03.2025</td>
+<td>14:30</td>
+<td>23:00</td>
+<td>Programmieren</td>
+<td>570</td>
+<td>9,5</td>
+</tr>
+<tr>
+<td>23.03.2025</td>
+<td>08:00</td>
+<td>13:00</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>24.03.2025</td>
+<td>18:30</td>
+<td>22:00</td>
+<td>Programmieren</td>
+<td>210</td>
+<td>3,5</td>
+</tr>
+<tr>
+<td>25.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>25.03.2025</td>
+<td>18:00</td>
+<td>23:00</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>26.03.2025</td>
+<td>09:50</td>
+<td>12:20</td>
+<td>Programmieren</td>
+<td>150</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>26.03.2025</td>
+<td>18:00</td>
+<td>23:00</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>27.03.2025</td>
+<td>10:00</td>
+<td>12:45</td>
+<td>Programmieren</td>
+<td>165</td>
+<td>2,75</td>
+</tr>
+<tr>
+<td>27.03.2025</td>
+<td>19:00</td>
+<td>23:59</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>28.03.2025</td>
+<td>00:00</td>
+<td>01:30</td>
+<td>Programmieren</td>
+<td>90</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>28.03.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Programmieren</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>30.03.2025</td>
+<td>18:30</td>
+<td>23:30</td>
+<td>Programmieren</td>
+<td>300</td>
+<td>5</td>
+</tr>
+<tr>
+<td>02.04.2025</td>
+<td>09:50</td>
+<td>16:40</td>
+<td>Dokumentieren &amp; ausdrucken</td>
+<td>350</td>
+<td>5,83</td>
+</tr>
+<tr>
+<td>04.04.2025</td>
+<td>12:20</td>
+<td>15:50</td>
+<td>Präsentation</td>
+<td>200</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><strong>Gesamt</strong></td>
+<td><strong>7805</strong> min.</td>
+<td><strong>130,03</strong> std.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="preiskalkulation">Preiskalkulation</h2>
+<!-- Preiskalkulation in Form einer differenzierenden Zuschlagskalkulation (S 373/S 374 bzw. S 273) durchführen:
+
+- Materialgemeinkostenzuschlag 14%
+- Lohngemeinkostenzuschlag 124 %
+- Verwaltungs- und Vertriebsgemeinkostenzuschlag 54 %
+- Gewinnzuschlag 30 %
+- Skonto 2 %
+- Umsatzsteuer 20 %
+
+Gemeinkosten: Büro -->
+<p>Vorabkosten:</p>
+<!-- ```math
+\begin{aligned}
+&\text{Fertigungsmaterial:} && 380.41 \, € \\
+&\text{Fertigungslöhne/Monat:} && 3175 \, € \\
+&\text{Fertigungslöhne/Stunde:} && 19.03 \, € \\
+&\text{Fertigungslöhne/Woche:} && 19.03 \, € \times 9.16 = 309.31 \, € \\
+&\text{Fertigungslöhne/Gesamt:} && 19.03 \, € \times 130.03 = 2474.47 \, € \times 2 = 4948.94 \, €
+\end{aligned}
+``` -->
+<p><img src="images/berechnung-awl.png" alt="Berechnung AWL"></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center"></th>
+<th>Differenzierende Zuschlagskalkulation</th>
+<th style="text-align:right">Beträge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">+</td>
+<td>Fertigungsmaterial</td>
+<td style="text-align:right">380,41 €</td>
+</tr>
+<tr>
+<td style="text-align:center">+14%</td>
+<td>Materialgemeinkosten</td>
+<td style="text-align:right">53,26 €</td>
+</tr>
+<tr>
+<td style="text-align:center">=</td>
+<td><strong>Materialkosten</strong></td>
+<td style="text-align:right"><strong>433,76 €</strong></td>
+</tr>
+<tr>
+<td style="text-align:center">+</td>
+<td>Fertigungslöhne</td>
+<td style="text-align:right"><strong>4.948,94 €</strong></td>
+</tr>
+<tr>
+<td style="text-align:center">+ 124%</td>
+<td>Fertigungsgemeinkosten</td>
+<td style="text-align:right">6.136,69 €</td>
+</tr>
+<tr>
+<td style="text-align:center">=</td>
+<td><strong>Herstellungskosten</strong></td>
+<td style="text-align:right"><strong>11.519,39 €</strong></td>
+</tr>
+<tr>
+<td style="text-align:center">+ 54%</td>
+<td>Verwaltungs- und Vertriebskosten</td>
+<td style="text-align:right">6.220,47 €</td>
+</tr>
+<tr>
+<td style="text-align:center">=</td>
+<td><strong>Selbstkosten</strong></td>
+<td style="text-align:right"><strong>17.739,86 €</strong></td>
+</tr>
+<tr>
+<td style="text-align:center">+30%</td>
+<td>Gewinnzuschlag</td>
+<td style="text-align:right">5.321,96 €</td>
+</tr>
+<tr>
+<td style="text-align:center">=</td>
+<td><strong>Ergebnis</strong></td>
+<td style="text-align:right"><strong>23.061,82 €</strong></td>
+</tr>
+<tr>
+<td style="text-align:center">+2%</td>
+<td>Skonto</td>
+<td style="text-align:right">470,65 €</td>
+</tr>
+<tr>
+<td style="text-align:center">=</td>
+<td><strong>Ergebnis</strong></td>
+<td style="text-align:right"><strong>23.532,47 €</strong></td>
+</tr>
+<tr>
+<td style="text-align:center">+20%</td>
+<td>Umsatzsteuer</td>
+<td style="text-align:right">4.706,50 €</td>
+</tr>
+<tr>
+<td style="text-align:center">=</td>
+<td><strong>Gesamtkosten</strong></td>
+<td style="text-align:right"><strong>28.238,97 €</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="angebot-an-kunde">Angebot an Kunde</h2>
+<!-- Erstellen Sie ein verbindliches Angebot in Briefform mit Ihrem kalkulierten Preis auf € 10,00 gerundet. Erwähnen Sie darin auch, Zahlungsbedingungen sowie die Gültigkeitsdauer des Angebotes. -->
+<p>siehe separates &quot;WayMatch - Angebot.pdf&quot; Dokument</p>
+<h2 id="rechnung-an-kunde">Rechnung an Kunde</h2>
+<!-- Inklusive sämtlicher Rechnungsbestandteile laut Umsatzsteuer-Gesetz. Denken Sie auch an die Angabe einer realistischen Bankverbindung (IBAN, BIC). -->
+<p>siehe separates &quot;Waymatcher - Rechnung.pdf&quot; Dokument</p>
+<h2 id="zusatz-marktanalyse">Zusatz: Marktanalyse</h2>
+<h3 id="zielgruppe">Zielgruppe</h3>
+<p>Unsere App zuelt hauptsächlich Studenten und Personen ohne ein eigenes Auto oder Führerschein an.
+Auch Firmen sind eine Zielgruppe, wenn sie weniger CO2 ausstoßen möchten. Sie könnten die Web-App nutzen, damit ihre Mitarbeiter zusammen fahren.</p>
+<h3 id="marktumfeld">Marktumfeld</h3>
+<p>Es gibt in diesem Marktumfeld bereits Konkurrenz für die Privatperson.<br>
+Bekannte Konkurrenten sind zum Beispiel <a href="https://www.blablacar.de/">BlaBlaCar</a> oder <a href="https://domino-app.at/">Domino Österreich</a>.</p>
+<p>Jedoch gibt es für Unternehmen keine uns bekannte Konkurrenten.</p>
+<h3 id="lohnkosten-vergleich-mit-unserer-branche">Lohnkosten vergleich mit unserer Branche</h3>
+<p>Als Basis verwenden wir den Metaller KV 2025 Verwendungsgruppe II Stufe 1: <strong>2.151,81 €</strong><br>
+Der Mindesgehalt im IT-KV 2025 für die Einstiegsstufe ST1 beträgt: <strong>3.175,00 €</strong></p>
+<p>Das beträgt eine Differenz von <strong>32,23%</strong></p>
+<h3 id="preiskonkurrenz">Preiskonkurrenz</h3>
+<p>Da es eine Anwendung spezifisch auf Firmen noch nicht existiert, gibt es keinen wirklich Preisvergleich.</p>
+<p>Die Fahrgemeinschafts-Apps im Privaten Bereich arbeiten auf einer &quot;Free-to-Use&quot; basis, und haben somit keine direkten Kosten für Kunden.</p>
+<p>Da ein einmaliges Investment von ca. 28 Tsd. € (unserer Meinung nach) für Unternehmen angemessener Preis ist, denken wir, dass wir damit auch konkurrenzfähig sind.<br>
+Jedoch kann es sein, dass die ca. 300 € monatlich zu wenig Vorteile für kleine Unternehmen bietet.</p>
+<h2 id="schlussbemerkung">Schlussbemerkung</h2>
+<!-- Reflektieren Sie die Arbeit am AWL-Projekt und beschreiben Sie folgende Punkte:
+
+- Aufteilung der Aufgaben im Projekt
+- Bewertung der Teamarbeit
+- Bei Einzelarbeit: Inwiefern wäre eine Teamarbeit besser gewesen? Wo liegen die Vorteile/Nachteile der Einzelarbeit? Gehen Sie auf Ihre Lage ein!
+- Herausforderungen im AWL-Projekt (Gelungenes/Verbesserungspotential)
+- Zeiteinteilung passend?
+- Persönliche Erkenntnisse -->
+<p>Es war leider insgesamt sehr wenig Zeit, um das Projekt in vollem Ausmaß durchfürehn zu könnnen.<br>
+Man musste sehr viele Abkürzungen nehmen, damit man am Ende des Lehrgangs überhaupt ein präsentierbares Produkt erreicht.<br>
+Die Projektdokumentation schneidet hier auch ziemlich in die Projektumsetzung ein. Auch die verschiedenen Lehrer hatten verschiedene Vorstellungen, wie das Projekt aussehen muss, somit mussten wir teilweise Dokumente neu oder anders erstellen als erwartet.</p>
+<p>Das hat die Folge, dass manche Dokumente erst sehr spät besprochen wurden und/oder die Reiehnfolge dieser Dokumente nicht der Realität entspricht.<br>
+Einige Themen könnte man theoretisch bereits im dritten Lehrjahr besprechen, dass man im 4. Lehrjahr nur noch die Umsetzung (Programmieren &amp; Projektdokumentation) machen muss.</p>
+<p>Das AWL Projekt war relativ klein. Es war jedoch sehr auf physische Materialien ausgelegt, welche in der Programmierung nur begrenzt vor kommen, deshalb war die Komponentenliste schwierig zum Erstellen.</p>
+<p>Die Teamarbeit war bei uns sehr erfolgreich. Wir haben jedoch die Teamregeln erst relativ spät durch DTS festgelegt.</p>
+
+</body>
+</html>
